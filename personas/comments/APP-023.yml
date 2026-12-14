@@ -1,0 +1,29 @@
+persona_pid: APP-023
+persona_name: The Dovetail UX Researcher
+persona_file: apps/dovetail-primary-user.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-11-14T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      To use Dovetail as the central system that lets them make past research findable so it's used
+      rather than repeated. As an UX researcher or research ops manager, their deeper intention is
+      turning raw interview data into structured insights that survive beyond the project that
+      produced them.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: alex-supp
+    date: 2025-12-24T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      When Dovetail is working well for them, making past research findable so it's used rather than
+      repeated becomes second nature rather than a struggle. The frustration of research that gets
+      done, presented, and forgotten — the insight graveyard problem is no longer part of their
+      daily experience, and they can focus on turning raw interview data into structured insights
+      that survive beyond the project that produced them.
+    verified: false
+    upvotes: 0

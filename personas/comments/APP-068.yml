@@ -1,0 +1,67 @@
+persona_pid: APP-068
+persona_name: The Resend Transactional Email Developer
+persona_file: apps/resend-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-11-06T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      To use Resend as the central system that lets them send transactional email with an API that
+      requires no ceremony to call. As a full-stack or backend developer, their deeper intention is
+      building email templates that look consistent with the rest of their product design.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-11-29T00:00:00.000Z
+    type: correct
+    field: worldview
+    content: >-
+      When Resend is working well for them, sending transactional email with an API that requires no
+      ceremony to call becomes second nature rather than a struggle. The frustration of
+      deliverability issues on shared sending infrastructure that they can't diagnose or control
+      without moving to a dedicated IP — which requires volume they don't have yet is no longer part
+      of their daily experience, and they can focus on building email templates that look consistent
+      with the rest of their product design.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: sarah-cx
+    date: 2025-12-13T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      They remember exactly when it happened — trying to send transactional email with an API that
+      requires no ceremony to call while fighting deliverability issues on shared sending
+      infrastructure that they can't diagnose or control without moving to a dedicated IP — which
+      requires volume they don't have yet. Resend resolved both tensions at once. From that point
+      on, the question shifted from "should we keep using this?" to "how do we build more of our
+      process around it?".
+    verified: false
+    upvotes: 7
+  - id: c004
+    author: priya-growth
+    date: 2026-01-20T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      When I'm needing to determine if the email was sent, whether, I want to send transactional
+      email with an API that requires no ceremony to call, so I can build email templates that look
+      consistent with the rest of their product design.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: apisara
+    date: 2026-02-02T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      The clearest signal is frequency and depth: they are in Resend daily, and their usage has
+      expanded beyond the initial use case. They consistently send transactional email with an API
+      that requires no ceremony to call, and they have started knowing when an email was delivered,
+      bounced, or opened without building a logging system. When someone asks how they manage their
+      workflow, Resend is the first thing they mention.
+    verified: false
+    upvotes: 0

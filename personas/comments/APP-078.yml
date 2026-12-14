@@ -1,0 +1,82 @@
+persona_pid: APP-078
+persona_name: The Storybook Frontend Developer
+persona_file: apps/storybook-primary-user.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-11T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      To use Storybook as the central system that lets them develop UI components in isolation
+      without running the full application. As a frontend developer or design systems engineer,
+      their deeper intention is providing designers and PMs with a living reference for what
+      components exist and how they behave.
+    verified: false
+    upvotes: 11
+  - id: c002
+    author: tqa-rachel
+    date: 2025-10-28T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When the product delivers, a frontend developer or design systems engineer can develop UI
+      components in isolation without running the full application as a matter of course. The
+      problems they used to face — especially storybook configuration that fights the build tooling
+      when the team's setup is non-standard — have been replaced by a workflow where providing
+      designers and PMs with a living reference for what components exist and how they behave is the
+      default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: freelance-dani
+    date: 2025-11-21T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      Before Storybook, storybook configuration that fights the build tooling when the team's setup
+      is non-standard was a recurring problem that a frontend developer or design systems engineer
+      simply absorbed as a cost of the job. The turning point came during a routine workflow: they
+      realized Storybook could let them develop UI components in isolation without running the full
+      application, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 6
+  - id: c004
+    author: priya-growth
+    date: 2025-12-30T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      When I'm looking at the spec, I want to develop UI components in isolation without running the
+      full application, so I can stop worrying about storybook configuration that fights the build
+      tooling when the team's and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: modcarlos
+    date: 2026-01-20T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      You know it is working when they stop looking for alternatives. As a frontend developer or
+      design systems engineer, the proof is in behavior: they develop UI components in isolation
+      without running the full application on a predictable cadence, and they have configured
+      Storybook to help with providing designers and PMs with a living reference for what components
+      exist and how they behave. Their investment in the tool deepens over time rather than
+      plateauing.
+    verified: false
+    upvotes: 9
+  - id: c006
+    author: alex-supp
+    date: 2026-02-19T00:00:00.000Z
+    type: correct
+    field: outcome
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when storybook
+      configuration that fights the build tooling when the team's setup is non-standard happens for
+      the third time in a month and nothing has improved. Their worldview is clear: a component
+      without a story is a component that will be reimplemented in three months by someone who
+      didn't know it existed. When Storybook violates that principle repeatedly, they start
+      evaluating alternatives not out of curiosity but out of necessity.
+    verified: false
+    upvotes: 15

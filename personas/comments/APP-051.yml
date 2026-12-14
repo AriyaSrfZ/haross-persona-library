@@ -1,0 +1,76 @@
+persona_pid: APP-051
+persona_name: The Mixpanel Product Manager
+persona_file: apps/mixpanel-primary-user.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-10-26T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      When I'm preparing for a product review, I want to understand where users drop out of key
+      flows and why, so I can know whether a new feature is being adopted and by whom.
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: danfigma
+    date: 2025-12-17T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      When things are working, you see them understanding where users drop out of key flows and why
+      without hesitation — it has become routine, not effortful. They are actively knowing whether a
+      new feature is being adopted and by whom, and they reference Mixpanel in conversations with
+      teammates as the way things get done. Their usage is consistent and expanding into adjacent
+      workflows.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2026-01-07T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      The realization came at scale. When it was just them, the friction of funnel reports that show
+      a drop-off but can't tell them what the user did instead was manageable. But once the team
+      grew and the stakes increased, Mixpanel was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 1
+  - id: c004
+    author: liu-design
+    date: 2026-02-06T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      To use Mixpanel as the central system that lets them understand where users drop out of key
+      flows and why. As a product manager or growth lead, their deeper intention is knowing whether
+      a new feature is being adopted and by whom.
+    verified: false
+    upvotes: 11
+  - id: c005
+    author: devmarques
+    date: 2026-02-15T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      When the product delivers, a product manager or growth lead can understand where users drop
+      out of key flows and why as a matter of course. The problems they used to face — especially
+      funnel reports that show a drop-off but can't tell them what the user did instead — have been
+      replaced by a workflow where knowing whether a new feature is being adopted and by whom is the
+      default, not the aspiration.
+    verified: true
+    upvotes: 0
+  - id: c006
+    author: apisara
+    date: 2026-02-17T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Mixpanel
+      because it was supposed to prevent exactly this: funnel reports that show a drop-off but can't
+      tell them what the user did instead. When that keeps happening, and their core belief that the
+      question "what are users doing?" should have a self-service answer is violated repeatedly, the
+      switching cost starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0

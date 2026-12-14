@@ -1,0 +1,41 @@
+persona_pid: APP-092
+persona_name: The Zoom-Fatigued Remote Manager
+persona_file: apps/zoom-primary-user.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-10-11T00:00:00.000Z
+    type: correct
+    field: success_signal
+    content: >-
+      Before Zoom, audio issues that eat the first three minutes of every call was a recurring
+      problem that a manager or team lead simply absorbed as a cost of the job. The turning point
+      came during a routine workflow: they realized Zoom could let them run meetings that actually
+      need to be meetings — and end on time, and that changed how they approached the entire
+      process.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: kiran-ops
+    date: 2025-11-12T00:00:00.000Z
+    type: correct
+    field: identity
+    content: >-
+      To use Zoom as the central system that lets them run meetings that actually need to be
+      meetings — and end on time. As a manager or team lead, their deeper intention is having
+      meeting context carry forward so they're not re-reading notes before every call.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: sarah-cx
+    date: 2026-02-09T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When Zoom is working well for them, running meetings that actually need to be meetings — and
+      end on time becomes second nature rather than a struggle. The frustration of audio issues that
+      eat the first three minutes of every call is no longer part of their daily experience, and
+      they can focus on having meeting context carry forward so they're not re-reading notes before
+      every call.
+    verified: false
+    upvotes: 0

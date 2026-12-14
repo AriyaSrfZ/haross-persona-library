@@ -1,0 +1,83 @@
+persona_pid: APP-106
+persona_name: The Basecamp Small Agency Owner
+persona_file: apps/basecamp-primary-user.md
+comments:
+  - id: c001
+    author: freelance-dani
+    date: 2025-10-25T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      To use Basecamp as the central system that lets them run client projects with a clear,
+      consistent structure that doesn't require explanation. As a small agency owner, studio
+      founder, or remote team lead, their deeper intention is keeping client communication in one
+      place instead of across email, Slack, and documents.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-11-26T00:00:00.000Z
+    type: correct
+    field: goals
+    content: >-
+      Success looks like a small agency owner, studio founder, or remote team lead who no longer
+      thinks about the tool itself. Running client projects with a clear, consistent structure that
+      doesn't require explanation has become part of their natural rhythm, and they have started
+      keeping client communication in one place instead of across email, Slack, and documents — a
+      sign the product has graduated from experiment to infrastructure. You would also notice them
+      onboarding others into Basecamp, which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: devmarques
+    date: 2026-01-03T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      Before Basecamp, the gap between Basecamp's intentional simplicity and the features
+      competitors have added was a recurring problem that a small agency owner, studio founder, or
+      remote team lead simply absorbed as a cost of the job. The turning point came during a routine
+      workflow: they realized Basecamp could let them run client projects with a clear, consistent
+      structure that doesn't require explanation, and that changed how they approached the entire
+      process.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: jmartinez42
+    date: 2026-01-05T00:00:00.000Z
+    type: correct
+    field: impact
+    content: >-
+      When I'm kicking off Monday, I want to run client projects with a clear, consistent structure
+      that doesn't require explanation, so I can stop worrying about the gap between Basecamp's
+      intentional simplicity and the features competitors and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: modcarlos
+    date: 2026-01-08T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      The evaluation of alternatives begins when client-facing areas that occasionally confuse
+      clients who expect a tool that looks like Asana intersects with a high-stakes moment in their
+      workflow. They fundamentally believe that a tool that's calm by design produces calmer work —
+      and calmer clients. If Basecamp fails them at exactly the wrong time — when the pressure
+      around the gap between Basecamp's intentional simplicity and the is highest — the trust damage
+      is difficult to repair.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: morganwrites
+    date: 2026-01-24T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      The tangible end-state: a small agency owner, studio founder, or remote team lead who can run
+      client projects with a clear, consistent structure that doesn't require explanation reliably
+      and without workarounds. Basecamp has absorbed the friction that used to come from the gap
+      between Basecamp's intentional simplicity and the features competitors have added, freeing
+      them to spend their energy on keeping client communication in one place instead of across
+      email, Slack, and documents.
+    verified: true
+    upvotes: 3

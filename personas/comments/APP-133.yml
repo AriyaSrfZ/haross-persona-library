@@ -1,0 +1,53 @@
+persona_pid: APP-133
+persona_name: The Retool Internal Tools Developer
+persona_file: apps/retool-developer.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-11T00:00:00.000Z
+    type: correct
+    field: frustrations
+    content: >-
+      The aha moment happened the first time they used Retool and discovered they no longer had to
+      deal with version control is awkward — changes feel risky without proper git-like workflows.
+      What used to require manual workarounds suddenly had a direct solution. That was the moment
+      Retool stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2026-01-14T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      When I'm needing a tool to look up customer accounts, view, I want to build admin panels and
+      dashboards in days instead of weeks, so I can stop worrying about version control is awkward —
+      changes feel risky without proper and focus on the work that matters.
+    verified: true
+    upvotes: 6
+  - id: c003
+    author: devmarques
+    date: 2026-01-22T00:00:00.000Z
+    type: context
+    field: scenario
+    content: >-
+      You know it is working when they stop looking for alternatives. As a full-stack developer or
+      engineering lead tasked, the proof is in behavior: they build admin panels and dashboards in
+      days instead of weeks on a predictable cadence, and they have configured Retool to help with
+      connecting directly to production databases with read-only safety. Their investment in the
+      tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: jmartinez42
+    date: 2026-01-26T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      The evaluation of alternatives begins when performance degrades with complex queries on large
+      datasets intersects with a high-stakes moment in their workflow. They fundamentally believe
+      that internal tools are infrastructure — if they break, teams can't do their jobs. If Retool
+      fails them at exactly the wrong time — when the pressure around version control is awkward —
+      changes feel risky is highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 1

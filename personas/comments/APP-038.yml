@@ -1,0 +1,78 @@
+persona_pid: APP-038
+persona_name: The Hex Data Analyst
+persona_file: apps/hex-primary-user.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-23T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      They had tried to build analyses that colleagues can interact with without running code
+      themselves with other tools before, but every alternative still left them dealing with
+      computation time on large queries that breaks the exploration rhythm. The first time Hex
+      handled that scenario cleanly, they understood the difference between a tool that technically
+      works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2025-10-27T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When Hex is working well for them, building analyses that colleagues can interact with without
+      running code themselves becomes second nature rather than a struggle. The frustration of
+      computation time on large queries that breaks the exploration rhythm is no longer part of
+      their daily experience, and they can focus on documenting the logic of an analysis alongside
+      the code that produces it.
+    verified: true
+    upvotes: 5
+  - id: c003
+    author: morganwrites
+    date: 2025-12-27T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      You know it is working when they stop looking for alternatives. As a data analyst or analytics
+      engineer, the proof is in behavior: they build analyses that colleagues can interact with
+      without running code themselves on a predictable cadence, and they have configured Hex to help
+      with documenting the logic of an analysis alongside the code that produces it. Their
+      investment in the tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: emmaT-data
+    date: 2026-02-01T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      When I'm themselving without filing a data request, I want to build analyses that colleagues
+      can interact with without running code themselves, so I can stop worrying about computation
+      time on large queries that breaks the exploration rhythm and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: bensells
+    date: 2026-02-07T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      To use Hex as the central system that lets them build analyses that colleagues can interact
+      with without running code themselves. As a data analyst or analytics engineer, their deeper
+      intention is documenting the logic of an analysis alongside the code that produces it.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: k8s-nerd
+    date: 2026-02-11T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Hex
+      because it was supposed to prevent exactly this: computation time on large queries that breaks
+      the exploration rhythm. When that keeps happening, and their core belief that the analysis and
+      the documentation of the analysis should live in the same place is violated repeatedly, the
+      switching cost starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,54 @@
+persona_pid: APP-032
+persona_name: The Ghost Independent Publisher
+persona_file: apps/ghost-primary-user.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-11-19T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Ghost unprompted to manage free and paid membership tiers with clean reader experience and
+      clear economics. Before that, theme customization that requires Handlebars knowledge most
+      writers don't have was just accepted as normal. Seeing the tool eliminate that friction for
+      someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: devmarques
+    date: 2025-12-19T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      When Ghost is working well for them, publishing with full design and structural control
+      without custom development becomes second nature rather than a struggle. The frustration of
+      theme customization that requires Handlebars knowledge most writers don't have is no longer
+      part of their daily experience, and they can focus on managing free and paid membership tiers
+      with clean reader experience and clear economics.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: bensells
+    date: 2025-12-21T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      When I'm launching a paid membership tier, I want to publish with full design and structural
+      control without custom development, so I can stop worrying about theme customization that
+      requires Handlebars knowledge most writers don't have and focus on the work that matters.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: alex-supp
+    date: 2025-12-28T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      To use Ghost as the central system that lets them publish with full design and structural
+      control without custom development. As an independent journalist, researcher, media
+      entrepreneur, or content organization that chose Ghost because platform ownership matters to
+      them. They're running a publication, their deeper intention is managing free and paid
+      membership tiers with clean reader experience and clear economics.
+    verified: false
+    upvotes: 0

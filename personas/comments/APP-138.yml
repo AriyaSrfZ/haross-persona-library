@@ -1,0 +1,54 @@
+persona_pid: APP-138
+persona_name: The Twilio Communications Builder
+persona_file: apps/twilio-developer.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-10-19T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      They remember exactly when it happened — trying to send transactional SMS that actually arrive
+      on time across all carriers while fighting carrier filtering silently blocks messages with no
+      clear feedback on why. Twilio resolved both tensions at once. From that point on, the question
+      shifted from "should we keep using this?" to "how do we build more of our process around it?".
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: apisara
+    date: 2025-11-17T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      When I'm shiping a phone verification flow, I want to send transactional SMS that actually
+      arrive on time across all carriers, so I can implement phone verification flows that work
+      internationally.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2025-12-08T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      The clearest signal is frequency and depth: they are in Twilio daily, and their usage has
+      expanded beyond the initial use case. They consistently send transactional SMS that actually
+      arrive on time across all carriers, and they have started handling delivery failures
+      gracefully without silent drops. When someone asks how they manage their workflow, Twilio is
+      the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: agile-mj
+    date: 2025-12-21T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      The evaluation of alternatives begins when international number provisioning has different
+      rules for every country intersects with a high-stakes moment in their workflow. They
+      fundamentally believe that communication features are table stakes — users expect texts and
+      calls to work like electricity. If Twilio fails them at exactly the wrong time — when the
+      pressure around carrier filtering silently blocks messages with no clear is highest — the
+      trust damage is difficult to repair.
+    verified: true
+    upvotes: 0

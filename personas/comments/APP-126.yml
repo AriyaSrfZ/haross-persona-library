@@ -1,0 +1,40 @@
+persona_pid: APP-126
+persona_name: The Datadog SRE
+persona_file: apps/datadog-sre.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-12T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      The aha moment happened the first time they used Datadog and discovered they no longer had to
+      deal with alert fatigue — too many alerts means none of them get taken seriously. What used to
+      require manual workarounds suddenly had a direct solution. That was the moment Datadog stopped
+      being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 11
+  - id: c002
+    author: jmartinez42
+    date: 2025-11-30T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When I'm opening Datadog on their phone, I want to build alerts that fire for real problems
+      and stay quiet for everything else, so I can stop worrying about alert fatigue — too many
+      alerts means none of them and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2025-12-03T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      You know it is working when they stop looking for alternatives. As a site reliability engineer
+      or DevOps engineer, the proof is in behavior: they build alerts that fire for real problems
+      and stay quiet for everything else on a predictable cadence, and they have configured Datadog
+      to help with creating dashboards that help during incidents, not just look good in reviews.
+      Their investment in the tool deepens over time rather than plateauing.
+    verified: true
+    upvotes: 0

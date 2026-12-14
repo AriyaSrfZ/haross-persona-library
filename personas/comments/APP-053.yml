@@ -1,0 +1,82 @@
+persona_pid: APP-053
+persona_name: The Notion AI Knowledge Worker
+persona_file: apps/notion-ai-primary-user.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-05T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      When I'm they've just finished a 90-minute discovery call. Their notes are, I want to draft
+      documents, summaries, and action items faster without leaving their workspace, so I can ask
+      questions of existing notes and pages without re-reading everything.
+    verified: false
+    upvotes: 5
+  - id: c002
+    author: nfounder
+    date: 2025-12-12T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      Churn starts the day they build a workaround for AI that generates plausible-sounding content
+      but misses the specific context in their workspace pages because the retrieval is imprecise.
+      Workarounds are tolerable for a quarter — after that, they become proof that Notion Ai does
+      not understand the use case. Given their belief that the best AI is the AI that knows your
+      context — not general intelligence, contextual intelligence, a persistent gap here is
+      existential for the relationship.
+    verified: false
+    upvotes: 5
+  - id: c003
+    author: modcarlos
+    date: 2026-01-06T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      To use Notion Ai as the central system that lets them draft documents, summaries, and action
+      items faster without leaving their workspace. As a product manager, writer, or operations
+      lead, their deeper intention is asking questions of existing notes and pages without
+      re-reading everything.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: sarah-cx
+    date: 2026-01-20T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Notion Ai unprompted to ask questions of existing notes and pages without re-reading
+      everything. Before that, AI that generates plausible-sounding content but misses the specific
+      context in their workspace pages because the retrieval is imprecise was just accepted as
+      normal. Seeing the tool eliminate that friction for someone else confirmed it was not just a
+      personal preference.
+    verified: false
+    upvotes: 9
+  - id: c005
+    author: priya-growth
+    date: 2026-01-28T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      When Notion Ai is working well for them, drafting documents, summaries, and action items
+      faster without leaving their workspace becomes second nature rather than a struggle. The
+      frustration of AI that generates plausible-sounding content but misses the specific context in
+      their workspace pages because the retrieval is imprecise is no longer part of their daily
+      experience, and they can focus on asking questions of existing notes and pages without
+      re-reading everything.
+    verified: true
+    upvotes: 2
+  - id: c006
+    author: emmaT-data
+    date: 2026-02-06T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The clearest signal is frequency and depth: they are in Notion Ai daily, and their usage has
+      expanded beyond the initial use case. They consistently draft documents, summaries, and action
+      items faster without leaving their workspace, and they have started reducing the time between
+      "information captured" and "something useful written from it. When someone asks how they
+      manage their workflow, Notion Ai is the first thing they mention.
+    verified: true
+    upvotes: 0

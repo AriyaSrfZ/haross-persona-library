@@ -1,0 +1,79 @@
+persona_pid: APP-087
+persona_name: The Vercel Frontend Developer
+persona_file: apps/vercel-primary-user.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-10-20T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      They had tried to go from `git push` to a shareable preview URL in under 90 seconds with other
+      tools before, but every alternative still left them dealing with build times that climb as the
+      project grows — especially Next.js cold builds. The first time Vercel handled that scenario
+      cleanly, they understood the difference between a tool that technically works and a tool that
+      actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 9
+  - id: c002
+    author: tqa-rachel
+    date: 2025-11-01T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When I'm staging branch, I want to go from `git push` to a shareable preview URL in under 90
+      seconds, so I can stop worrying about build times that climb as the project grows — especially
+      and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: apisara
+    date: 2025-11-25T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when build times
+      that climb as the project grows — especially Next.js cold builds happens for the third time in
+      a month and nothing has improved. Their worldview is clear: deployment should be invisible —
+      push code, get a URL, done. When Vercel violates that principle repeatedly, they start
+      evaluating alternatives not out of curiosity but out of necessity.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: sarah-cx
+    date: 2026-01-03T00:00:00.000Z
+    type: correct
+    field: frustrations
+    content: >-
+      To use Vercel as the central system that lets them go from `git push` to a shareable preview
+      URL in under 90 seconds. As a frontend or full-stack developer, their deeper intention is
+      knowing immediately when a deployment fails and why — before anyone else notices.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: devmarques
+    date: 2026-01-11T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      Success looks like a frontend or full-stack developer who no longer thinks about the tool
+      itself. Going from `git push` to a shareable preview URL in under 90 seconds has become part
+      of their natural rhythm, and they have started knowing immediately when a deployment fails and
+      why — before anyone else notices — a sign the product has graduated from experiment to
+      infrastructure. You would also notice them onboarding others into Vercel, which is the
+      strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: emmaT-data
+    date: 2026-02-04T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      When the product delivers, a frontend or full-stack developer can go from `git push` to a
+      shareable preview URL in under 90 seconds as a matter of course. The problems they used to
+      face — especially build times that climb as the project grows — especially Next.js cold builds
+      — have been replaced by a workflow where knowing immediately when a deployment fails and why —
+      before anyone else notices is the default, not the aspiration.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,80 @@
+persona_pid: APP-050
+persona_name: The Miro Remote Facilitator
+persona_file: apps/miro-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-15T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      Success looks like an UX designer, product strategist, design researcher, or Agile coach who
+      no longer thinks about the tool itself. Running sessions where participants engage rather than
+      observe has become part of their natural rhythm, and they have started building reusable board
+      templates that let them focus on facilitation, not setup — a sign the product has graduated
+      from experiment to infrastructure. You would also notice them onboarding others into Miro,
+      which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: agile-mj
+    date: 2025-10-24T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      To use Miro as the central system that lets them run sessions where participants engage rather
+      than observe. As an UX designer, product strategist, design researcher, or Agile coach, their
+      deeper intention is building reusable board templates that let them focus on facilitation, not
+      setup.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2025-11-02T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm joining — six know Miro, six don't, I want to run sessions where participants engage
+      rather than observe, so I can stop worrying about new participants who spend the first 10
+      minutes learning Miro and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: tqa-rachel
+    date: 2025-12-01T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when new
+      participants who spend the first 10 minutes learning Miro instead of the topic happens for the
+      third time in a month and nothing has improved. Their worldview is clear: a good workshop
+      produces decisions, not just discussion. When Miro violates that principle repeatedly, they
+      start evaluating alternatives not out of curiosity but out of necessity.
+    verified: true
+    upvotes: 6
+  - id: c005
+    author: liu-design
+    date: 2025-12-05T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When Miro is working well for them, running sessions where participants engage rather than
+      observe becomes second nature rather than a struggle. The frustration of new participants who
+      spend the first 10 minutes learning Miro instead of the topic is no longer part of their daily
+      experience, and they can focus on building reusable board templates that let them focus on
+      facilitation, not setup.
+    verified: false
+    upvotes: 3
+  - id: c006
+    author: devmarques
+    date: 2026-02-06T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      Before Miro, new participants who spend the first 10 minutes learning Miro instead of the
+      topic was a recurring problem that an UX designer, product strategist, design researcher, or
+      Agile coach simply absorbed as a cost of the job. The turning point came during a routine
+      workflow: they realized Miro could let them run sessions where participants engage rather than
+      observe, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 5

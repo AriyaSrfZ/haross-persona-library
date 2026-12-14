@@ -1,0 +1,55 @@
+persona_pid: APP-123
+persona_name: The Zapier Power Automator
+persona_file: apps/zapier-power-automator.md
+comments:
+  - id: c001
+    author: k8s-nerd
+    date: 2025-10-07T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Zapier
+      because it was supposed to prevent exactly this: task limits that make complex Zaps expensive
+      — a 10-step Zap costs 10 tasks per run. When that keeps happening, and their core belief that
+      automation is infrastructure — it needs monitoring, maintenance, and documentation like any
+      system is violated repeatedly, the switching cost starts to look like an investment rather
+      than a barrier.
+    verified: false
+    upvotes: 7
+  - id: c002
+    author: devmarques
+    date: 2025-10-22T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      The clearest signal is frequency and depth: they are in Zapier daily, and their usage has
+      expanded beyond the initial use case. They consistently build multi-step automations that
+      handle edge cases without breaking, and they have started reducing the manual data entry and
+      copy-paste work across tools. When someone asks how they manage their workflow, Zapier is the
+      first thing they mention.
+    verified: false
+    upvotes: 1
+  - id: c003
+    author: modcarlos
+    date: 2025-11-22T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When I'm saling team: new leads from yesterday's webinar didn't make, I want to build
+      multi-step automations that handle edge cases without breaking, so I can monitor Zap health
+      and catch failures before they cascade downstream.
+    verified: false
+    upvotes: 9
+  - id: c004
+    author: agile-mj
+    date: 2026-01-03T00:00:00.000Z
+    type: context
+    field: frustrations
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Zapier unprompted to monitor Zap health and catch failures before they cascade downstream.
+      Before that, task limits that make complex Zaps expensive — a 10-step Zap costs 10 tasks per
+      run was just accepted as normal. Seeing the tool eliminate that friction for someone else
+      confirmed it was not just a personal preference.
+    verified: true
+    upvotes: 1

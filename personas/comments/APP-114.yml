@@ -1,0 +1,40 @@
+persona_pid: APP-114
+persona_name: The Figma-to-Code Developer
+persona_file: apps/figma-developer.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-10-20T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      The realization came at scale. When it was just them, the friction of designs that look
+      perfect at one screen size but have no responsive behavior defined was manageable. But once
+      the team grew and the stakes increased, Figma was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: kiran-ops
+    date: 2025-12-23T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      When I'm opening Dev Mode, I want to extract exact spacing, color, and typography values
+      without guessing, so I can understand component states and interactions that aren't explicitly
+      mocked.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: priya-growth
+    date: 2025-12-24T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      When things are working, you see them extracting exact spacing, color, and typography values
+      without guessing without hesitation — it has become routine, not effortful. They are actively
+      understanding component states and interactions that aren't explicitly mocked, and they
+      reference Figma in conversations with teammates as the way things get done. Their usage is
+      consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 1

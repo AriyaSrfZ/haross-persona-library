@@ -1,0 +1,54 @@
+persona_pid: APP-058
+persona_name: The Perplexity AI-Native Searcher
+persona_file: apps/perplexity-primary-user.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-10-13T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      To use Perplexity as the central system that lets them get a synthesized, cited answer to a
+      question without ten open tabs. As a researcher, analyst, consultant, or curious professional,
+      their deeper intention is researching a topic at depth without losing the thread across
+      separate search sessions.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: devmarques
+    date: 2025-10-27T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      The tangible end-state: a researcher, analyst, consultant, or curious professional who can get
+      a synthesized, cited answer to a question without ten open tabs reliably and without
+      workarounds. Perplexity has absorbed the friction that used to come from answers that are
+      confident about things that turn out to be wrong or outdated, freeing them to spend their
+      energy on researching a topic at depth without losing the thread across separate search
+      sessions.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: bensells
+    date: 2025-12-10T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      The realization came at scale. When it was just them, the friction of answers that are
+      confident about things that turn out to be wrong or outdated was manageable. But once the team
+      grew and the stakes increased, Perplexity was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: k8s-nerd
+    date: 2026-02-18T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      When I'm researching a niche regulatory question for a client: the current status of, I want
+      to get a synthesized, cited answer to a question without ten open tabs, so I can stop worrying
+      about answers that are confident about things that turn out to and focus on the work that
+      matters.
+    verified: false
+    upvotes: 12

@@ -1,0 +1,42 @@
+persona_pid: APP-124
+persona_name: The Vercel Agency Deployer
+persona_file: apps/vercel-agency-deployer.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2025-10-08T00:00:00.000Z
+    type: edge-case
+    field: frustrations
+    content: >-
+      Success looks like a developer who no longer thinks about the tool itself. Deploying client
+      projects with zero-config that just works on every push has become part of their natural
+      rhythm, and they have started managing domains, environment variables, and preview URLs across
+      many projects without confusion — a sign the product has graduated from experiment to
+      infrastructure. You would also notice them onboarding others into Vercel, which is the
+      strongest signal of all.
+    verified: false
+    upvotes: 11
+  - id: c002
+    author: agile-mj
+    date: 2025-10-27T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      They remember exactly when it happened — trying to deploy client projects with zero-config
+      that just works on every push while fighting no multi-project dashboard — managing 50 projects
+      means clicking into each one individually. Vercel resolved both tensions at once. From that
+      point on, the question shifted from "should we keep using this?" to "how do we build more of
+      our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2025-11-20T00:00:00.000Z
+    type: correct
+    field: identity
+    content: >-
+      When I'm showing an old version, I want to deploy client projects with zero-config that just
+      works on every push, so I can stop worrying about no multi-project dashboard — managing 50
+      projects means clicking into and focus on the work that matters.
+    verified: false
+    upvotes: 0

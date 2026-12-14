@@ -1,0 +1,54 @@
+persona_pid: APP-118
+persona_name: The Shopify App Developer
+persona_file: apps/shopify-developer.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-10-01T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when API
+      versioning deadlines that force migration work on their timeline, not the developer's happens
+      for the third time in a month and nothing has improved. Their worldview is clear: shopify's
+      platform success depends on developers, but the relationship feels one-directional. When
+      Shopify violates that principle repeatedly, they start evaluating alternatives not out of
+      curiosity but out of necessity.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: kiran-ops
+    date: 2025-11-15T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      When things are working, you see them building apps that pass Shopify's app review without
+      multiple rejections without hesitation — it has become routine, not effortful. They are
+      actively handling webhooks reliably so merchant data stays in sync, and they reference Shopify
+      in conversations with teammates as the way things get done. Their usage is consistent and
+      expanding into adjacent workflows.
+    verified: true
+    upvotes: 4
+  - id: c003
+    author: alex-supp
+    date: 2026-01-09T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm being deprecated in 90 days, I want to build apps that pass Shopify's app review
+      without multiple rejections, so I can handle webhooks reliably so merchant data stays in sync.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: freelance-dani
+    date: 2026-02-09T00:00:00.000Z
+    type: edge-case
+    field: worldview
+    content: >-
+      It clicked during a real work moment. As a developer or small agency building Shopify, they
+      had long struggled with API versioning deadlines that force migration work on their timeline,
+      not the developer's, and Shopify handled it in a way that made the old approach feel absurd.
+      That single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: true
+    upvotes: 0

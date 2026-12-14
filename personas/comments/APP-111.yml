@@ -1,0 +1,54 @@
+persona_pid: APP-111
+persona_name: The Height Engineering Team Lead
+persona_file: apps/height-primary-user.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-10-29T00:00:00.000Z
+    type: context
+    field: jtbd
+    content: >-
+      When I'm reviewing the backlog, I want to manage engineering tasks and sprints alongside
+      cross-functional project work without switching tools, so I can stop worrying about a smaller
+      ecosystem than Linear or Jira — fewer integrations and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-12-10T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      When the product delivers, an engineering team lead or technical PM can manage engineering
+      tasks and sprints alongside cross-functional project work without switching tools as a matter
+      of course. The problems they used to face — especially a smaller ecosystem than Linear or Jira
+      — fewer integrations, fewer community resources — have been replaced by a workflow where
+      giving leadership visibility into project status without requiring them to navigate the task
+      layer is the default, not the aspiration.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2026-01-12T00:00:00.000Z
+    type: context
+    field: jtbd
+    content: >-
+      To use Height as the central system that lets them manage engineering tasks and sprints
+      alongside cross-functional project work without switching tools. As an engineering team lead
+      or technical PM, their deeper intention is giving leadership visibility into project status
+      without requiring them to navigate the task layer.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: kiran-ops
+    date: 2026-01-14T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      It clicked during a real work moment. As an engineering team lead or technical PM, they had
+      long struggled with a smaller ecosystem than Linear or Jira — fewer integrations, fewer
+      community resources, and Height handled it in a way that made the old approach feel absurd.
+      That single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: false
+    upvotes: 0

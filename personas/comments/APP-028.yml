@@ -1,0 +1,52 @@
+persona_pid: APP-028
+persona_name: The Figma Dev Mode Engineer
+persona_file: apps/figma-dev-mode-primary-user.md
+comments:
+  - id: c001
+    author: freelance-dani
+    date: 2025-10-24T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      The tangible end-state: a frontend engineer who can get the values they need from a design
+      without a Slack message to the designer reliably and without workarounds. Figma Dev Mode has
+      absorbed the friction that used to come from CSS output that assumes a different architecture
+      than the codebase they're working in, freeing them to spend their energy on understanding the
+      intended behavior of interactive components without a separate spec document.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: bensells
+    date: 2025-10-25T00:00:00.000Z
+    type: correct
+    field: intention
+    content: >-
+      To use Figma Dev Mode as the central system that lets them get the values they need from a
+      design without a Slack message to the designer. As a frontend engineer, their deeper intention
+      is understanding the intended behavior of interactive components without a separate spec
+      document.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: sarah-cx
+    date: 2025-10-31T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When I'm implementing a new settings page, I want to get the values they need from a design
+      without a Slack message to the designer, so I can understand the intended behavior of
+      interactive components without a separate spec document.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: k8s-nerd
+    date: 2025-11-10T00:00:00.000Z
+    type: context
+    field: goals
+    content: >-
+      The aha moment happened the first time they used Figma Dev Mode and discovered they no longer
+      had to deal with CSS output that assumes a different architecture than the codebase they're
+      working in. What used to require manual workarounds suddenly had a direct solution. That was
+      the moment Figma Dev Mode stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 4

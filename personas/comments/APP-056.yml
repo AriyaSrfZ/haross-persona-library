@@ -1,0 +1,66 @@
+persona_pid: APP-056
+persona_name: The Obsidian PKM Builder
+persona_file: apps/obsidian-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-09T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      You know it is working when they stop looking for alternatives. As a researcher, writer,
+      software developer, or knowledge worker, the proof is in behavior: they capture ideas in a
+      format that connects them to related ideas automatically on a predictable cadence, and they
+      have configured Obsidian to help with building a knowledge base that compounds over time
+      rather than becoming a graveyard of notes. Their investment in the tool deepens over time
+      rather than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: modcarlos
+    date: 2025-10-10T00:00:00.000Z
+    type: correct
+    field: worldview
+    content: >-
+      When Obsidian is working well for them, capturing ideas in a format that connects them to
+      related ideas automatically becomes second nature rather than a struggle. The frustration of
+      mobile sync that's slower or less reliable than desktop — notes are everywhere, the tool
+      shouldn't be is no longer part of their daily experience, and they can focus on building a
+      knowledge base that compounds over time rather than becoming a graveyard of notes.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: k8s-nerd
+    date: 2025-12-18T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      When I'm opening both notes, I want to capture ideas in a format that connects them to related
+      ideas automatically, so I can stop worrying about mobile sync that's slower or less reliable
+      than desktop — and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: bensells
+    date: 2026-01-10T00:00:00.000Z
+    type: context
+    field: composability
+    content: >-
+      The aha moment happened the first time they used Obsidian and discovered they no longer had to
+      deal with mobile sync that's slower or less reliable than desktop — notes are everywhere, the
+      tool shouldn't be. What used to require manual workarounds suddenly had a direct solution.
+      That was the moment Obsidian stopped being another tool and became essential infrastructure.
+    verified: true
+    upvotes: 0
+  - id: c005
+    author: devmarques
+    date: 2026-02-11T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      To use Obsidian as the central system that lets them capture ideas in a format that connects
+      them to related ideas automatically. As a researcher, writer, software developer, or knowledge
+      worker, their deeper intention is building a knowledge base that compounds over time rather
+      than becoming a graveyard of notes.
+    verified: true
+    upvotes: 1

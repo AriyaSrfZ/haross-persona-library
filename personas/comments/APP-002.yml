@@ -1,0 +1,29 @@
+persona_pid: APP-002
+persona_name: The Amplitude Growth Analyst
+persona_file: apps/amplitude-primary-user.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-12-07T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      To use Amplitude as the central system that lets them answer product behavior questions fast
+      enough to be useful in the meeting, not after it. As a data analyst, growth analyst, or
+      analytics engineer, their deeper intention is building dashboards that stay accurate without
+      requiring manual maintenance.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-12-21T00:00:00.000Z
+    type: correct
+    field: scenario
+    content: >-
+      When Amplitude is working well for them, answering product behavior questions fast enough to
+      be useful in the meeting, not after it becomes second nature rather than a struggle. The
+      frustration of event schemas that were designed by engineers without analyst input and now
+      require workarounds to answer basic questions is no longer part of their daily experience, and
+      they can focus on building dashboards that stay accurate without requiring manual maintenance.
+    verified: false
+    upvotes: 0

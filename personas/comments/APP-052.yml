@@ -1,0 +1,43 @@
+persona_pid: APP-052
+persona_name: The Monday.com Team Lead
+persona_file: apps/monday-primary-user.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-10-06T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      To use Monday.com as the central system that lets them see the real status of work across
+      their team without a standup for every update. As a team lead or department head, their deeper
+      intention is building workflows that reduce the manual coordination overhead their team
+      currently handles in Slack.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: jmartinez42
+    date: 2025-12-03T00:00:00.000Z
+    type: correct
+    field: success_signal
+    content: >-
+      The tangible end-state: a team lead or department head who can see the real status of work
+      across their team without a standup for every update reliably and without workarounds.
+      Monday.com has absorbed the friction that used to come from boards that became outdated
+      because the workflow changed and nobody updated the structure, freeing them to spend their
+      energy on building workflows that reduce the manual coordination overhead their team currently
+      handles in Slack.
+    verified: false
+    upvotes: 5
+  - id: c003
+    author: priya-growth
+    date: 2026-01-31T00:00:00.000Z
+    type: correct
+    field: intention
+    content: >-
+      They had tried to see the real status of work across their team without a standup for every
+      update with other tools before, but every alternative still left them dealing with boards that
+      became outdated because the workflow changed and nobody updated the structure. The first time
+      Monday.com handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 7

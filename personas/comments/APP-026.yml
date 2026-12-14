@@ -1,0 +1,65 @@
+persona_pid: APP-026
+persona_name: The Excel Financial Analyst
+persona_file: apps/excel-primary-user.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-13T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      They remember exactly when it happened — trying to build models that are fast, accurate, and
+      can be handed off without a tutorial while fighting workbooks that slow down because of
+      volatile functions nobody removed. Excel resolved both tensions at once. From that point on,
+      the question shifted from "should we keep using this?" to "how do we build more of our process
+      around it?".
+    verified: true
+    upvotes: 8
+  - id: c002
+    author: jmartinez42
+    date: 2025-11-04T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When things are working, you see them building models that are fast, accurate, and can be
+      handed off without a tutorial without hesitation — it has become routine, not effortful. They
+      are actively refreshing data from source systems without rebuilding anything, and they
+      reference Excel in conversations with teammates as the way things get done. Their usage is
+      consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: nfounder
+    date: 2025-12-01T00:00:00.000Z
+    type: edge-case
+    field: context
+    content: >-
+      When I'm building a 3-year P&L model for a new product line, I want to build models that are
+      fast, accurate, and can be handed off without a tutorial, so I can refresh data from source
+      systems without rebuilding anything.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: liu-design
+    date: 2025-12-28T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When Excel is working well for them, building models that are fast, accurate, and can be
+      handed off without a tutorial becomes second nature rather than a struggle. The frustration of
+      workbooks that slow down because of volatile functions nobody removed is no longer part of
+      their daily experience, and they can focus on refreshing data from source systems without
+      rebuilding anything.
+    verified: true
+    upvotes: 0
+  - id: c005
+    author: emmaT-data
+    date: 2026-02-18T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      To use Excel as the central system that lets them build models that are fast, accurate, and
+      can be handed off without a tutorial. As a financial analyst, their deeper intention is
+      refreshing data from source systems without rebuilding anything.
+    verified: false
+    upvotes: 2

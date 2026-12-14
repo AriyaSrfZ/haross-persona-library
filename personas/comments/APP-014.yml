@@ -1,0 +1,67 @@
+persona_pid: APP-014
+persona_name: The Coda Ops and Strategy Builder
+persona_file: apps/coda-primary-user.md
+comments:
+  - id: c001
+    author: k8s-nerd
+    date: 2025-10-13T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      To use Coda as the central system that lets them build a single source of truth for a process
+      that currently lives across three tools. As an operations manager, strategy lead, or chief of
+      staff, their deeper intention is creating documents that update themselves rather than
+      requiring someone to update them.
+    verified: false
+    upvotes: 5
+  - id: c002
+    author: devmarques
+    date: 2025-11-10T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When Coda is working well for them, building a single source of truth for a process that
+      currently lives across three tools becomes second nature rather than a struggle. The
+      frustration of the learning curve that separates people who "get" Coda from people who bounce
+      off it is no longer part of their daily experience, and they can focus on creating documents
+      that update themselves rather than requiring someone to update them.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2025-11-24T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      The aha moment happened the first time they used Coda and discovered they no longer had to
+      deal with the learning curve that separates people who "get" Coda from people who bounce off
+      it. What used to require manual workarounds suddenly had a direct solution. That was the
+      moment Coda stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: modcarlos
+    date: 2025-12-18T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When I'm planning process currently involves four Google Docs, two spreadsheets, a, I want to
+      build a single source of truth for a process that currently lives across three tools, so I can
+      stop worrying about the learning curve that separates people who "get" Coda from and focus on
+      the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: apisara
+    date: 2026-01-19T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      Success looks like an operations manager, strategy lead, or chief of staff who no longer
+      thinks about the tool itself. Building a single source of truth for a process that currently
+      lives across three tools has become part of their natural rhythm, and they have started
+      creating documents that update themselves rather than requiring someone to update them — a
+      sign the product has graduated from experiment to infrastructure. You would also notice them
+      onboarding others into Coda, which is the strongest signal of all.
+    verified: false
+    upvotes: 2

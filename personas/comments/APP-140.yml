@@ -1,0 +1,43 @@
+persona_pid: APP-140
+persona_name: The Loom Async Communicator
+persona_file: apps/loom-team-communicator.md
+comments:
+  - id: c001
+    author: liu-design
+    date: 2025-10-08T00:00:00.000Z
+    type: edge-case
+    field: goals
+    content: >-
+      The aha moment happened the first time they used Loom and discovered they no longer had to
+      deal with video organization becomes a mess — finding a specific loom from three months ago
+      requires remembering the exact title. What used to require manual workarounds suddenly had a
+      direct solution. That was the moment Loom stopped being another tool and became essential
+      infrastructure.
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: k8s-nerd
+    date: 2025-10-27T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      When I'm recording a 4-minute Loom walking through a product decision, I want to replace
+      status update meetings with short recorded videos that people watch on their own time, so I
+      can stop worrying about video organization becomes a mess — finding a specific loom and focus
+      on the work that matters.
+    verified: false
+    upvotes: 1
+  - id: c003
+    author: alex-supp
+    date: 2025-11-21T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      You know it is working when they stop looking for alternatives. As a product manager,
+      engineering lead, or designer working on a remote or distributed team, the proof is in
+      behavior: they replace status update meetings with short recorded videos that people watch on
+      their own time on a predictable cadence, and they have configured Loom to help with giving
+      design and code feedback with screen recordings instead of written comments that get
+      misinterpreted. Their investment in the tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 1

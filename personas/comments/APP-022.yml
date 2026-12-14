@@ -1,0 +1,80 @@
+persona_pid: APP-022
+persona_name: The DocuSign Contracts Sender
+persona_file: apps/docusign-primary-user.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-10-07T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      To use DocuSign as the central system that lets them get contracts signed fast — ideally same
+      day. As a sales rep, account executive, or operations manager, their deeper intention is
+      knowing exactly where a contract is in the signing process without asking the recipient.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: liu-design
+    date: 2025-10-15T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      When things are working, you see them getting contracts signed fast — ideally same day without
+      hesitation — it has become routine, not effortful. They are actively knowing exactly where a
+      contract is in the signing process without asking the recipient, and they reference DocuSign
+      in conversations with teammates as the way things get done. Their usage is consistent and
+      expanding into adjacent workflows.
+    verified: true
+    upvotes: 3
+  - id: c003
+    author: k8s-nerd
+    date: 2025-11-28T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      The tangible end-state: a sales rep, account executive, or operations manager who can get
+      contracts signed fast — ideally same day reliably and without workarounds. DocuSign has
+      absorbed the friction that used to come from envelope setup that requires more steps than
+      should be necessary for a standard contract, freeing them to spend their energy on knowing
+      exactly where a contract is in the signing process without asking the recipient.
+    verified: false
+    upvotes: 6
+  - id: c004
+    author: kiran-ops
+    date: 2025-12-09T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      When I'm an enterprise deal is ready to close. Three signers are, I want to get contracts
+      signed fast — ideally same day, so I can know exactly where a contract is in the signing
+      process without asking the recipient.
+    verified: false
+    upvotes: 1
+  - id: c005
+    author: alex-supp
+    date: 2025-12-14T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      Before DocuSign, envelope setup that requires more steps than should be necessary for a
+      standard contract was a recurring problem that a sales rep, account executive, or operations
+      manager simply absorbed as a cost of the job. The turning point came during a routine
+      workflow: they realized DocuSign could let them get contracts signed fast — ideally same day,
+      and that changed how they approached the entire process.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: apisara
+    date: 2025-12-21T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      They will leave when envelope setup that requires more steps than should be necessary for a
+      standard contract becomes the norm rather than the exception. As a sales rep, account
+      executive, or operations manager who believes that a signed contract is a done deal —
+      everything before that is overhead, they have zero patience for tools that create more
+      problems than they solve. The trigger is specific: signers who receive the email and don't
+      sign — and no way to know if they saw it, combined with no sign that the product team is
+      addressing it.
+    verified: true
+    upvotes: 5

@@ -1,0 +1,55 @@
+persona_pid: APP-102
+persona_name: The Rive Interactive Animation Designer
+persona_file: apps/rive-primary-user.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-11-17T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      To use Rive as the central system that lets them build animations that respond to user
+      interaction and application state without rebuilding them for every platform. As a designer or
+      creative developer, their deeper intention is producing production-ready assets that
+      developers can consume with minimal integration work.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: modcarlos
+    date: 2025-11-18T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      When the product delivers, a designer or creative developer can build animations that respond
+      to user interaction and application state without rebuilding them for every platform as a
+      matter of course. The problems they used to face — especially state machine complexity that
+      grows quickly and becomes hard to audit for bugs — have been replaced by a workflow where
+      producing production-ready assets that developers can consume with minimal integration work is
+      the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: devmarques
+    date: 2026-01-12T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Rive unprompted to produce production-ready assets that developers can consume with minimal
+      integration work. Before that, state machine complexity that grows quickly and becomes hard to
+      audit for bugs was just accepted as normal. Seeing the tool eliminate that friction for
+      someone else confirmed it was not just a personal preference.
+    verified: true
+    upvotes: 10
+  - id: c004
+    author: morganwrites
+    date: 2026-01-14T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      When I'm building a loading animation for a fintech app, I want to build animations that
+      respond to user interaction and application state without rebuilding them for every platform,
+      so I can stop worrying about state machine complexity that grows quickly and becomes hard to
+      and focus on the work that matters.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,81 @@
+persona_pid: APP-010
+persona_name: The Canva Non-Designer
+persona_file: apps/canva-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-11-04T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      They had tried to create content that looks polished enough to publish without a professional
+      review with other tools before, but every alternative still left them dealing with brand kit
+      limitations that make it hard to lock their palette and fonts for the whole team. The first
+      time Canva handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: sarah-cx
+    date: 2025-11-17T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      To use Canva as the central system that lets them create content that looks polished enough to
+      publish without a professional review. As a marketing coordinator, social media manager, small
+      business owner, or teacher, their deeper intention is moving fast — a social post shouldn't
+      take more than 15 minutes.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: apisara
+    date: 2025-11-22T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      The tangible end-state: a marketing coordinator, social media manager, small business owner,
+      or teacher who can create content that looks polished enough to publish without a professional
+      review reliably and without workarounds. Canva has absorbed the friction that used to come
+      from brand kit limitations that make it hard to lock their palette and fonts for the whole
+      team, freeing them to spend their energy on moving fast — a social post shouldn't take more
+      than 15 minutes.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: morganwrites
+    date: 2025-12-08T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      When I'm three posts need to go out before noon — Instagram, I want to create content that
+      looks polished enough to publish without a professional review, so I can stop worrying about
+      brand kit limitations that make it hard to lock their and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c005
+    author: nfounder
+    date: 2026-01-15T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      Success looks like a marketing coordinator, social media manager, small business owner, or
+      teacher who no longer thinks about the tool itself. Creating content that looks polished
+      enough to publish without a professional review has become part of their natural rhythm, and
+      they have started moving fast — a social post shouldn't take more than 15 minutes — a sign the
+      product has graduated from experiment to infrastructure. You would also notice them onboarding
+      others into Canva, which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: liu-design
+    date: 2026-02-13T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Canva
+      because it was supposed to prevent exactly this: brand kit limitations that make it hard to
+      lock their palette and fonts for the whole team. When that keeps happening, and their core
+      belief that good enough and published beats perfect and pending is violated repeatedly, the
+      switching cost starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0

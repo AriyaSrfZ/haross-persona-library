@@ -1,0 +1,81 @@
+persona_pid: APP-094
+persona_name: The Sentry Error Monitor
+persona_file: apps/sentry-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-08T00:00:00.000Z
+    type: correct
+    field: context
+    content: >-
+      They had tried to know immediately when something breaks in production, before a user reports
+      it with other tools before, but every alternative still left them dealing with alert fatigue
+      from errors they've already triaged, resolved, and seen re-open. The first time Sentry handled
+      that scenario cleanly, they understood the difference between a tool that technically works
+      and a tool that actually fits. That distinction was the aha moment.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: morganwrites
+    date: 2025-12-03T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      The tangible end-state: a backend, frontend, or full-stack developer who can know immediately
+      when something breaks in production, before a user reports it reliably and without
+      workarounds. Sentry has absorbed the friction that used to come from alert fatigue from errors
+      they've already triaged, resolved, and seen re-open, freeing them to spend their energy on
+      tracing an error to the specific code, request, and user context that caused it.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: priya-growth
+    date: 2025-12-12T00:00:00.000Z
+    type: correct
+    field: jtbd
+    content: >-
+      To use Sentry as the central system that lets them know immediately when something breaks in
+      production, before a user reports it. As a backend, frontend, or full-stack developer, their
+      deeper intention is tracing an error to the specific code, request, and user context that
+      caused it.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: danfigma
+    date: 2025-12-29T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      Churn starts the day they build a workaround for alert fatigue from errors they've already
+      triaged, resolved, and seen re-open. Workarounds are tolerable for a quarter — after that,
+      they become proof that Sentry does not understand the use case. Given their belief that an
+      error that users hit before you do is an error you've already failed to catch, a persistent
+      gap here is existential for the relationship.
+    verified: false
+    upvotes: 1
+  - id: c005
+    author: emmaT-data
+    date: 2026-01-07T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      Success looks like a backend, frontend, or full-stack developer who no longer thinks about the
+      tool itself. Knowing immediately when something breaks in production, before a user reports it
+      has become part of their natural rhythm, and they have started tracing an error to the
+      specific code, request, and user context that caused it — a sign the product has graduated
+      from experiment to infrastructure. You would also notice them onboarding others into Sentry,
+      which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: k8s-nerd
+    date: 2026-02-02T00:00:00.000Z
+    type: correct
+    field: jtbd
+    content: >-
+      When I'm a Sentry alert fires: `TypeError: Cannot read properties of undefined`, I want to
+      know immediately when something breaks in production, before a user reports it, so I can stop
+      worrying about alert fatigue from errors they've already triaged, resolved, and seen and focus
+      on the work that matters.
+    verified: true
+    upvotes: 0

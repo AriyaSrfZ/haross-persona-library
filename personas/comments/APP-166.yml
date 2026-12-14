@@ -1,0 +1,57 @@
+persona_pid: APP-166
+persona_name: The Rippling HR Administrator
+persona_file: apps/rippling-hr-admin.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-20T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      Churn starts the day they build a workaround for the sheer number of settings and
+      configuration options makes initial setup overwhelming. Workarounds are tolerable for a
+      quarter — after that, they become proof that Rippling does not understand the use case. Given
+      their belief that HR technology should be infrastructure, not overhead — it should work in the
+      background and surface only when something needs attention, a persistent gap here is
+      existential for the relationship.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-11-14T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      They remember exactly when it happened — trying to onboard new employees with a single
+      workflow that provisions accounts, sets up payroll, and enrolls benefits while fighting the
+      sheer number of settings and configuration options makes initial setup overwhelming. Rippling
+      resolved both tensions at once. From that point on, the question shifted from "should we keep
+      using this?" to "how do we build more of our process around it?".
+    verified: true
+    upvotes: 7
+  - id: c003
+    author: agile-mj
+    date: 2025-11-20T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      You know it is working when they stop looking for alternatives. As a HR administrator, people
+      ops manager, or office manager, the proof is in behavior: they onboard new employees with a
+      single workflow that provisions accounts, sets up payroll, and enrolls benefits on a
+      predictable cadence, and they have configured Rippling to help with running payroll accurately
+      every cycle without manual data entry or cross-system reconciliation. Their investment in the
+      tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: liu-design
+    date: 2026-01-30T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      When I'm starting Monday, I want to onboard new employees with a single workflow that
+      provisions accounts, sets up payroll, and enrolls benefits, so I can stop worrying about the
+      sheer number of settings and configuration options makes initial and focus on the work that
+      matters.
+    verified: false
+    upvotes: 0

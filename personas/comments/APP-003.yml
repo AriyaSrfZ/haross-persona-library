@@ -1,0 +1,70 @@
+persona_pid: APP-003
+persona_name: The Apollo SDR
+persona_file: apps/apollo-primary-user.md
+comments:
+  - id: c001
+    author: liu-design
+    date: 2025-10-12T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      To use Apollo as the central system that lets them find qualified prospects that match their
+      ICP and contact them with a message that feels personal even at volume. As a sales development
+      rep or account executive, their deeper intention is knowing which sequences are working before
+      the pipeline review, not at it.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-12-05T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      When the product delivers, a sales development rep or account executive can find qualified
+      prospects that match their ICP and contact them with a message that feels personal even at
+      volume as a matter of course. The problems they used to face — especially contact data that's
+      outdated — the LinkedIn title is current, the Apollo email bounces — have been replaced by a
+      workflow where knowing which sequences are working before the pipeline review, not at it is
+      the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: danfigma
+    date: 2026-02-04T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      They had tried to find qualified prospects that match their ICP and contact them with a
+      message that feels personal even at volume with other tools before, but every alternative
+      still left them dealing with contact data that's outdated — the LinkedIn title is current, the
+      Apollo email bounces. The first time Apollo handled that scenario cleanly, they understood the
+      difference between a tool that technically works and a tool that actually fits. That
+      distinction was the aha moment.
+    verified: true
+    upvotes: 3
+  - id: c004
+    author: tqa-rachel
+    date: 2026-02-05T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      When I'm dealing with 40 new leads from a Clay-enriched list of companies that, I want to find
+      qualified prospects that match their ICP and contact them with a message that feels personal
+      even at volume, so I can stop worrying about contact data that's outdated — the LinkedIn title
+      is current and focus on the work that matters.
+    verified: false
+    upvotes: 3
+  - id: c005
+    author: kiran-ops
+    date: 2026-02-12T00:00:00.000Z
+    type: edge-case
+    field: frustrations
+    content: >-
+      Success looks like a sales development rep or account executive who no longer thinks about the
+      tool itself. Finding qualified prospects that match their ICP and contact them with a message
+      that feels personal even at volume has become part of their natural rhythm, and they have
+      started knowing which sequences are working before the pipeline review, not at it — a sign the
+      product has graduated from experiment to infrastructure. You would also notice them onboarding
+      others into Apollo, which is the strongest signal of all.
+    verified: false
+    upvotes: 0

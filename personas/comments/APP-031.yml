@@ -1,0 +1,67 @@
+persona_pid: APP-031
+persona_name: The Framer Interactive Designer
+persona_file: apps/framer-primary-user.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-20T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The tangible end-state: a product designer or creative developer who can prototype
+      interactions at a fidelity that accurately represents what will be built reliably and without
+      workarounds. Framer has absorbed the friction that used to come from the learning curve that's
+      steeper than Figma and different from Webflow in ways that matter, freeing them to spend their
+      energy on shipping marketing sites that look exactly like what they designed without a
+      developer.
+    verified: false
+    upvotes: 15
+  - id: c002
+    author: devmarques
+    date: 2025-10-25T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      When I'm wanting to test a new onboarding flow before committing, I want to prototype
+      interactions at a fidelity that accurately represents what will be built, so I can ship
+      marketing sites that look exactly like what they designed without a developer.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: jmartinez42
+    date: 2025-11-07T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      They had tried to prototype interactions at a fidelity that accurately represents what will be
+      built with other tools before, but every alternative still left them dealing with the learning
+      curve that's steeper than Figma and different from Webflow in ways that matter. The first time
+      Framer handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: apisara
+    date: 2025-12-05T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      To use Framer as the central system that lets them prototype interactions at a fidelity that
+      accurately represents what will be built. As a product designer or creative developer, their
+      deeper intention is shipping marketing sites that look exactly like what they designed without
+      a developer.
+    verified: false
+    upvotes: 15
+  - id: c005
+    author: emmaT-data
+    date: 2026-01-19T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      The clearest signal is frequency and depth: they are in Framer daily, and their usage has
+      expanded beyond the initial use case. They consistently prototype interactions at a fidelity
+      that accurately represents what will be built, and they have started building reusable
+      components that maintain design integrity across a project. When someone asks how they manage
+      their workflow, Framer is the first thing they mention.
+    verified: false
+    upvotes: 6

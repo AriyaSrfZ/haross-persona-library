@@ -1,0 +1,54 @@
+persona_pid: APP-021
+persona_name: The Descript Podcast Producer
+persona_file: apps/descript-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-12-16T00:00:00.000Z
+    type: correct
+    field: impact
+    content: >-
+      The aha moment happened the first time they used Descript and discovered they no longer had to
+      deal with transcription errors in technical vocabulary that require manual correction before
+      editing. What used to require manual workarounds suddenly had a direct solution. That was the
+      moment Descript stopped being another tool and became essential infrastructure.
+    verified: true
+    upvotes: 12
+  - id: c002
+    author: danfigma
+    date: 2026-01-22T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      To use Descript as the central system that lets them produce a polished episode or video in a
+      fraction of the time traditional editing requires. As a podcast producer, video content
+      creator, or marketing team member, their deeper intention is removing filler words, false
+      starts, and dead air without listening through every second.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: tqa-rachel
+    date: 2026-01-25T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When the product delivers, a podcast producer, video content creator, or marketing team member
+      can produce a polished episode or video in a fraction of the time traditional editing requires
+      as a matter of course. The problems they used to face — especially transcription errors in
+      technical vocabulary that require manual correction before editing — have been replaced by a
+      workflow where removing filler words, false starts, and dead air without listening through
+      every second is the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: emmaT-data
+    date: 2026-02-12T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      When I'm recording has just finished uploading, I want to produce a polished episode or video
+      in a fraction of the time traditional editing requires, so I can stop worrying about
+      transcription errors in technical vocabulary that require manual correction before and focus
+      on the work that matters.
+    verified: true
+    upvotes: 0

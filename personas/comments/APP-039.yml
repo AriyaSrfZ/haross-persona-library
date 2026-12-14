@@ -1,0 +1,79 @@
+persona_pid: APP-039
+persona_name: The HubSpot Marketing Manager
+persona_file: apps/hubspot-primary-user.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-10-04T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The evaluation of alternatives begins when workflows that work until a contact does something
+      unexpected and falls out of the automation intersects with a high-stakes moment in their
+      workflow. They fundamentally believe that marketing's job is to make sales' job easier — the
+      alignment problem is structural. If HubSpot fails them at exactly the wrong time — when the
+      pressure around attribution that changes depending on which report they is highest — the trust
+      damage is difficult to repair.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: tqa-rachel
+    date: 2025-10-17T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      When I'm saling wants to know why Q3 lead volume was, I want to generate leads that sales
+      actually wants to call, so I can understand which channels and campaigns are driving revenue,
+      not just clicks.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: priya-growth
+    date: 2025-11-01T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      HubSpot unprompted to understand which channels and campaigns are driving revenue, not just
+      clicks. Before that, attribution that changes depending on which report they look at was just
+      accepted as normal. Seeing the tool eliminate that friction for someone else confirmed it was
+      not just a personal preference.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: nfounder
+    date: 2025-11-09T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      The clearest signal is frequency and depth: they are in HubSpot daily, and their usage has
+      expanded beyond the initial use case. They consistently generate leads that sales actually
+      wants to call, and they have started automating enough of the nurture workflow that they're
+      not manually sending emails. When someone asks how they manage their workflow, HubSpot is the
+      first thing they mention.
+    verified: false
+    upvotes: 1
+  - id: c005
+    author: liu-design
+    date: 2026-01-07T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      To use HubSpot as the central system that lets them generate leads that sales actually wants
+      to call. As a marketing manager, their deeper intention is understanding which channels and
+      campaigns are driving revenue, not just clicks.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: modcarlos
+    date: 2026-02-14T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      When the product delivers, a marketing manager can generate leads that sales actually wants to
+      call as a matter of course. The problems they used to face — especially attribution that
+      changes depending on which report they look at — have been replaced by a workflow where
+      understanding which channels and campaigns are driving revenue, not just clicks is the
+      default, not the aspiration.
+    verified: false
+    upvotes: 6

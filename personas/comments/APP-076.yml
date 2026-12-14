@@ -1,0 +1,92 @@
+persona_pid: APP-076
+persona_name: The Slack-Drowning Knowledge Worker
+persona_file: apps/slack-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-10T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      The tangible end-state: a full-time knowledge worker — marketer, PM, ops, customer success —
+      who can stay across what actually matters without reading everything reliably and without
+      workarounds. Slack has absorbed the friction that used to come from threads that should have
+      been emails — and emails that became Slack threads, freeing them to spend their energy on
+      finding things they know exist but can't remember where they were said.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: morganwrites
+    date: 2025-11-11T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      It clicked during a real work moment. As a full-time knowledge worker — marketer, PM, ops,
+      customer success —, they had long struggled with threads that should have been emails — and
+      emails that became Slack threads, and Slack handled it in a way that made the old approach
+      feel absurd. That single interaction proved the tool understood their actual workflow, not
+      just a generic version of it.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: jmartinez42
+    date: 2026-01-03T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      To use Slack as the central system that lets them stay across what actually matters without
+      reading everything. As a full-time knowledge worker — marketer, PM, ops, customer success —,
+      their deeper intention is finding things they know exist but can't remember where they were
+      said.
+    verified: false
+    upvotes: 9
+  - id: c004
+    author: anonymous
+    date: 2026-01-06T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >
+      The 47 unreads scenario is accurate but understates the real number for many users. After a
+      long weekend or vacation, 200–400 unreads is normal. The psychological effect isn't just
+      anxiety — it's learned helplessness. After a certain volume, users stop reading and start
+      searching. The channel becomes a search index, not a communication thread.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: anonymous
+    date: 2026-01-19T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >
+      Missing: the information half-life problem. Something important was shared in Slack 3 weeks
+      ago. It's gone. Not deleted — just unfindable. Slack's search is not reliable enough for
+      institutional knowledge. Users know this and develop workarounds: screenshot and save to
+      Notion, duplicate the message to an email, pin things obsessively. The behavior indicates the
+      gap.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: anonymous
+    date: 2026-02-01T00:00:00.000Z
+    type: correct
+    field: worldview
+    content: >
+      The worldview "Slack is where work happens, not where work is documented" is the stated
+      worldview but not the actual behavior. In many companies Slack has become the de facto
+      documentation layer — decisions are made in threads, never written up, and considered
+      "documented" because they're in Slack. The gap between the ideal worldview and actual usage is
+      worth surfacing.
+    verified: false
+    upvotes: 0
+  - id: c007
+    author: anonymous
+    date: 2026-02-14T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >
+      At companies over 500 people, Slack's primary user experience is fundamentally different. The
+      channel count is in the hundreds. The notification problem is not about missing something —
+      it's about never being able to find the right channel to post to. The discoverability problem
+      is the primary frustration at scale, not the notification volume.
+    verified: false
+    upvotes: 0

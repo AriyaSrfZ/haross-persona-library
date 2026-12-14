@@ -1,0 +1,41 @@
+persona_pid: APP-079
+persona_name: The Stripe Integration Developer
+persona_file: apps/stripe-primary-user.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-10-22T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The tangible end-state: a full-stack or backend developer who can understand what happened
+      when a payment fails before the customer reaches support reliably and without workarounds.
+      Stripe has absorbed the friction that used to come from webhook events that arrive out of
+      order and require state reconciliation logic, freeing them to spend their energy on extending
+      the billing system with new pricing models without rebuilding the integration.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: priya-growth
+    date: 2025-11-11T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      The realization came at scale. When it was just them, the friction of webhook events that
+      arrive out of order and require state reconciliation logic was manageable. But once the team
+      grew and the stakes increased, Stripe was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2026-01-18T00:00:00.000Z
+    type: correct
+    field: churn_trigger
+    content: >-
+      To use Stripe as the central system that lets them understand what happened when a payment
+      fails before the customer reaches support. As a full-stack or backend developer, their deeper
+      intention is extending the billing system with new pricing models without rebuilding the
+      integration.
+    verified: true
+    upvotes: 0

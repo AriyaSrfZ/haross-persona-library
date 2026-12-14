@@ -1,0 +1,43 @@
+persona_pid: APP-046
+persona_name: The Loom Async Communicator
+persona_file: apps/loom-primary-user.md
+comments:
+  - id: c001
+    author: k8s-nerd
+    date: 2025-10-09T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      The tangible end-state: an individual contributor or people manager who can replace status
+      meetings and feedback sessions with videos that are actually watched reliably and without
+      workarounds. Loom has absorbed the friction that used to come from videos that never get
+      watched — the async promise only works if the other person opens it, freeing them to spend
+      their energy on giving feedback on designs, documents, and code in a way that's clear without
+      being a wall of text.
+    verified: false
+    upvotes: 5
+  - id: c002
+    author: kiran-ops
+    date: 2025-12-07T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Loom unprompted to give feedback on designs, documents, and code in a way that's clear without
+      being a wall of text. Before that, videos that never get watched — the async promise only
+      works if the other person opens it was just accepted as normal. Seeing the tool eliminate that
+      friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 4
+  - id: c003
+    author: tqa-rachel
+    date: 2025-12-09T00:00:00.000Z
+    type: correct
+    field: goals
+    content: >-
+      To use Loom as the central system that lets them replace status meetings and feedback sessions
+      with videos that are actually watched. As an individual contributor or people manager, their
+      deeper intention is giving feedback on designs, documents, and code in a way that's clear
+      without being a wall of text.
+    verified: false
+    upvotes: 0

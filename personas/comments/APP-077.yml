@@ -1,0 +1,52 @@
+persona_pid: APP-077
+persona_name: The Squarespace Small Business Owner
+persona_file: apps/squarespace-primary-user.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-12-22T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      To use Squarespace as the central system that lets them have a website that reflects their
+      professionalism and doesn't embarrass them. As a photographer, therapist, consultant,
+      restaurant owner, or small retailer, their deeper intention is updating content — new work,
+      new pricing, new hours — without breaking the layout.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: tqa-rachel
+    date: 2026-01-13T00:00:00.000Z
+    type: correct
+    field: churn_trigger
+    content: >-
+      The aha moment happened the first time they used Squarespace and discovered they no longer had
+      to deal with the style editor that's powerful but requires visual intuition to navigate
+      confidently. What used to require manual workarounds suddenly had a direct solution. That was
+      the moment Squarespace stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2026-01-30T00:00:00.000Z
+    type: correct
+    field: scenario
+    content: >-
+      When I'm a photographer, I want to have a website that reflects their professionalism and
+      doesn't embarrass them, so I can update content — new work, new pricing, new hours — without
+      breaking the layout.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: danfigma
+    date: 2026-02-13T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When Squarespace is working well for them, having a website that reflects their
+      professionalism and doesn't embarrass them becomes second nature rather than a struggle. The
+      frustration of the style editor that's powerful but requires visual intuition to navigate
+      confidently is no longer part of their daily experience, and they can focus on updating
+      content — new work, new pricing, new hours — without breaking the layout.
+    verified: false
+    upvotes: 0

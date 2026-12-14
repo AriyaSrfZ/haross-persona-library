@@ -1,0 +1,57 @@
+persona_pid: APP-160
+persona_name: The Excel Financial Modeler
+persona_file: apps/excel-financial-analyst.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2025-11-16T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The evaluation of alternatives begins when large models with complex dependencies become slow
+      and fragile — one wrong edit breaks everything downstream intersects with a high-stakes moment
+      in their workflow. They fundamentally believe that a financial model is a compressed worldview
+      — every assumption is a belief about the future, and the model tests those beliefs. If Excel
+      fails them at exactly the wrong time — when the pressure around collaboration in Excel is
+      still painful — merge is highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: morganwrites
+    date: 2025-11-18T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      It clicked during a real work moment. As a financial analyst, FP&A professional, or investment
+      banker, they had long struggled with collaboration in Excel is still painful — merge
+      conflicts, version confusion, and "who changed this cell" anxiety, and Excel handled it in a
+      way that made the old approach feel absurd. That single interaction proved the tool understood
+      their actual workflow, not just a generic version of it.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: jmartinez42
+    date: 2025-12-11T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      Success looks like a financial analyst, FP&A professional, or investment banker who no longer
+      thinks about the tool itself. Building models with clear assumption-driven structures that
+      separate inputs, calculations, and outputs has become part of their natural rhythm, and they
+      have started running multiple scenarios (base, bull, bear) quickly by changing assumptions,
+      not rebuilding formulas — a sign the product has graduated from experiment to infrastructure.
+      You would also notice them onboarding others into Excel, which is the strongest signal of all.
+    verified: true
+    upvotes: 5
+  - id: c004
+    author: nfounder
+    date: 2026-01-07T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      When I'm analysiing by tomorrow morning: what happens to cash flow, I want to build models
+      with clear assumption-driven structures that separate inputs, calculations, and outputs, so I
+      can stop worrying about collaboration in Excel is still painful — merge conflicts, version and
+      focus on the work that matters.
+    verified: false
+    upvotes: 7

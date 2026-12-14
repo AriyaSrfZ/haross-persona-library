@@ -1,0 +1,42 @@
+persona_pid: APP-017
+persona_name: The Craft Docs Intentional Writer
+persona_file: apps/craft-primary-user.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-12-15T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      To use Craft as the central system that lets them write in an environment that reduces
+      friction and increases focus. As a product manager, writer, consultant, or knowledge worker,
+      their deeper intention is structuring notes and documents in a way that's useful six months
+      after writing them.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2026-01-27T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When Craft is working well for them, writing in an environment that reduces friction and
+      increases focus becomes second nature rather than a struggle. The frustration of web clipper
+      and import features that don't match the polish of the core writing experience is no longer
+      part of their daily experience, and they can focus on structuring notes and documents in a way
+      that's useful six months after writing them.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: jmartinez42
+    date: 2026-02-18T00:00:00.000Z
+    type: correct
+    field: scenario
+    content: >-
+      They had tried to write in an environment that reduces friction and increases focus with other
+      tools before, but every alternative still left them dealing with web clipper and import
+      features that don't match the polish of the core writing experience. The first time Craft
+      handled that scenario cleanly, they understood the difference between a tool that technically
+      works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 5

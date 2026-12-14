@@ -1,0 +1,53 @@
+persona_pid: APP-189
+persona_name: The Cal.com Scheduling Power User
+persona_file: apps/calcom-scheduler.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-12-05T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      Churn starts the day they build a workaround for the self-hosted setup requires technical
+      knowledge that non-developers don't have. Workarounds are tolerable for a quarter — after
+      that, they become proof that Cal.com does not understand the use case. Given their belief that
+      scheduling is infrastructure — every minute spent on email ping-pong about meeting times is a
+      minute wasted, a persistent gap here is existential for the relationship.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: modcarlos
+    date: 2025-12-26T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      The clearest signal is frequency and depth: they are in Cal.com daily, and their usage has
+      expanded beyond the initial use case. They consistently set up event types for different
+      meeting purposes with custom availability and booking rules, and they have started accepting
+      payments for consultations with integrated Stripe billing. When someone asks how they manage
+      their workflow, Cal.com is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2026-01-03T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm needing different scheduling for three scenarios: free 15-minute discovery, I want to
+      set up event types for different meeting purposes with custom availability and booking rules,
+      so I can implement round-robin scheduling that distributes meetings fairly across the team.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: k8s-nerd
+    date: 2026-02-04T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      The aha moment happened the first time they used Cal.com and discovered they no longer had to
+      deal with the self-hosted setup requires technical knowledge that non-developers don't have.
+      What used to require manual workarounds suddenly had a direct solution. That was the moment
+      Cal.com stopped being another tool and became essential infrastructure.
+    verified: true
+    upvotes: 0

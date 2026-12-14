@@ -1,0 +1,41 @@
+persona_pid: APP-141
+persona_name: The Greenhouse Recruiting Coordinator
+persona_file: apps/greenhouse-recruiter.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-11-03T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      Before Greenhouse, hiring managers treat scorecards as optional, creating bottlenecks at the
+      feedback stage was a recurring problem that a recruiting coordinator or in-house recruiter
+      simply absorbed as a cost of the job. The turning point came during a routine workflow: they
+      realized Greenhouse could let them keep candidate response times under 24 hours across all
+      active roles, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: k8s-nerd
+    date: 2025-12-14T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      When I'm rounding of interviews, I want to keep candidate response times under 24 hours across
+      all active roles, so I can schedule interviews without the 8-email chain of calendar
+      coordination.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: freelance-dani
+    date: 2026-01-05T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      The clearest signal is frequency and depth: they are in Greenhouse daily, and their usage has
+      expanded beyond the initial use case. They consistently keep candidate response times under 24
+      hours across all active roles, and they have started getting hiring manager feedback submitted
+      within 48 hours of each interview. When someone asks how they manage their workflow,
+      Greenhouse is the first thing they mention.
+    verified: false
+    upvotes: 0

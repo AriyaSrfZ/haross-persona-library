@@ -1,0 +1,80 @@
+persona_pid: APP-007
+persona_name: The Beehiiv Newsletter Operator
+persona_file: apps/beehiiv-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-11T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      Success looks like a newsletter founder, media operator, or content entrepreneur who no longer
+      thinks about the tool itself. Growing the list through channels they can measure and optimize,
+      not just virality has become part of their natural rhythm, and they have started monetizing
+      through a combination of ads, sponsorships, and paid subscriptions — a sign the product has
+      graduated from experiment to infrastructure. You would also notice them onboarding others into
+      Beehiiv, which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2025-12-21T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      When I'm in the monthly business review, I want to grow the list through channels they can
+      measure and optimize, not just virality, so I can stop worrying about ad network deals that
+      don't surface until list size thresholds and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: k8s-nerd
+    date: 2026-01-08T00:00:00.000Z
+    type: context
+    field: context
+    content: >-
+      The tangible end-state: a newsletter founder, media operator, or content entrepreneur who can
+      grow the list through channels they can measure and optimize, not just virality reliably and
+      without workarounds. Beehiiv has absorbed the friction that used to come from ad network deals
+      that don't surface until list size thresholds are hit, freeing them to spend their energy on
+      monetizing through a combination of ads, sponsorships, and paid subscriptions.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: kiran-ops
+    date: 2026-01-08T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      The aha moment happened the first time they used Beehiiv and discovered they no longer had to
+      deal with ad network deals that don't surface until list size thresholds are hit. What used to
+      require manual workarounds suddenly had a direct solution. That was the moment Beehiiv stopped
+      being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: agile-mj
+    date: 2026-01-18T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      The evaluation of alternatives begins when segmentation that's good but not quite expressive
+      enough for the targeting they want intersects with a high-stakes moment in their workflow.
+      They fundamentally believe that a newsletter is a media asset — it compounds the same way real
+      estate does. If Beehiiv fails them at exactly the wrong time — when the pressure around ad
+      network deals that don't surface until list is highest — the trust damage is difficult to
+      repair.
+    verified: false
+    upvotes: 10
+  - id: c006
+    author: alex-supp
+    date: 2026-01-24T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      To use Beehiiv as the central system that lets them grow the list through channels they can
+      measure and optimize, not just virality. As a newsletter founder, media operator, or content
+      entrepreneur, their deeper intention is monetizing through a combination of ads, sponsorships,
+      and paid subscriptions.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,56 @@
+persona_pid: APP-151
+persona_name: The Prisma ORM Developer
+persona_file: apps/prisma-backend-developer.md
+comments:
+  - id: c001
+    author: danfigma
+    date: 2025-10-06T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Prisma unprompted to manage schema migrations that are safe, reversible, and work in CI/CD
+      pipelines. Before that, complex queries (aggregations, subqueries, window functions) often
+      require dropping to raw SQL was just accepted as normal. Seeing the tool eliminate that
+      friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: priya-growth
+    date: 2025-12-14T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      When I'm building a leaderboard feature that requires ranking users by score within time, I
+      want to write database queries with TypeScript autocomplete and compile-time type checking, so
+      I can stop worrying about complex queries (aggregations, subqueries, window functions) often
+      require dropping to and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2025-12-16T00:00:00.000Z
+    type: context
+    field: churn_trigger
+    content: >-
+      You know it is working when they stop looking for alternatives. As a TypeScript or Node.js
+      backend developer, the proof is in behavior: they write database queries with TypeScript
+      autocomplete and compile-time type checking on a predictable cadence, and they have configured
+      Prisma to help with managing schema migrations that are safe, reversible, and work in CI/CD
+      pipelines. Their investment in the tool deepens over time rather than plateauing.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: nfounder
+    date: 2026-01-22T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      The evaluation of alternatives begins when migration conflicts in team environments when
+      multiple developers change the schema simultaneously intersects with a high-stakes moment in
+      their workflow. They fundamentally believe that type safety isn't a luxury — it's the minimum
+      acceptable standard for a production database layer. If Prisma fails them at exactly the wrong
+      time — when the pressure around complex queries (aggregations, subqueries, window functions)
+      often require is highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 0

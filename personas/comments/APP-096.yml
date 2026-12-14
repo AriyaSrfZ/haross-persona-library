@@ -1,0 +1,30 @@
+persona_pid: APP-096
+persona_name: The 1Password Security-Conscious Admin
+persona_file: apps/1password-primary-user.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-11-15T00:00:00.000Z
+    type: edge-case
+    field: frustrations
+    content: >-
+      To use 1Password as the central system that lets them ensure that no credential lives in a
+      Slack message, a sticky note, or someone's head alone. As an IT manager, security engineer, or
+      technically-minded operations lead, their deeper intention is managing access so that
+      offboarding a person removes their access in minutes, not days.
+    verified: true
+    upvotes: 15
+  - id: c002
+    author: apisara
+    date: 2025-12-01T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      When the product delivers, an IT manager, security engineer, or technically-minded operations
+      lead can ensure that no credential lives in a Slack message, a sticky note, or someone's head
+      alone as a matter of course. The problems they used to face — especially vaults that grow
+      without structure until nobody knows what's in them or who owns it — have been replaced by a
+      workflow where managing access so that offboarding a person removes their access in minutes,
+      not days is the default, not the aspiration.
+    verified: false
+    upvotes: 0

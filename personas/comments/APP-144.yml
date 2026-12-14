@@ -1,0 +1,58 @@
+persona_pid: APP-144
+persona_name: The Hotjar UX Researcher
+persona_file: apps/hotjar-ux-researcher.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-10-23T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      You know it is working when they stop looking for alternatives. As an UX researcher, product
+      designer, or growth PM, the proof is in behavior: they watch session recordings to identify
+      where users get confused, frustrated, or stuck on a predictable cadence, and they have
+      configured Hotjar to help with using heatmaps to validate or invalidate design hypotheses
+      about element placement and attention. Their investment in the tool deepens over time rather
+      than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: priya-growth
+    date: 2025-11-08T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      They will leave when session recordings require watching hours of footage to find the 5
+      minutes of useful insight becomes the norm rather than the exception. As an UX researcher,
+      product designer, or growth PM who believes that quantitative data tells you what happened —
+      qualitative data tells you why, and the why is where the fix lives, they have zero patience
+      for tools that create more problems than they solve. The trigger is specific: heatmap data can
+      be misleading without understanding the sample size and user segments behind it, combined with
+      no sign that the product team is addressing it.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: sarah-cx
+    date: 2025-11-13T00:00:00.000Z
+    type: correct
+    field: goals
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Hotjar unprompted to use heatmaps to validate or invalidate design hypotheses about element
+      placement and attention. Before that, session recordings require watching hours of footage to
+      find the 5 minutes of useful insight was just accepted as normal. Seeing the tool eliminate
+      that friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 5
+  - id: c004
+    author: freelance-dani
+    date: 2026-01-21T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When I'm the product team sees a 35% drop-off on the pricing, I want to watch session
+      recordings to identify where users get confused, frustrated, or stuck, so I can stop worrying
+      about session recordings require watching hours of footage to find the and focus on the work
+      that matters.
+    verified: false
+    upvotes: 2

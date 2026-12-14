@@ -1,0 +1,30 @@
+persona_pid: APP-199
+persona_name: The Clay GTM Engineer
+persona_file: apps/clay-gtm-engineer.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-10T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      They had tried to enrich prospect data from multiple sources (LinkedIn, Clearbit, Apollo, web
+      scraping) in one workflow with other tools before, but every alternative still left them
+      dealing with credit-based pricing across multiple data providers makes cost management
+      complex. The first time Clay handled that scenario cleanly, they understood the difference
+      between a tool that technically works and a tool that actually fits. That distinction was the
+      aha moment.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2026-01-13T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When I'm building a Clay workflow for a product launch outreach, I want to enrich prospect
+      data from multiple sources (LinkedIn, Clearbit, Apollo, web scraping) in one workflow, so I
+      can stop worrying about credit-based pricing across multiple data providers makes cost
+      management complex and focus on the work that matters.
+    verified: false
+    upvotes: 5

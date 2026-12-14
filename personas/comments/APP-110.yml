@@ -1,0 +1,53 @@
+persona_pid: APP-110
+persona_name: The Logseq Local-First Knowledge Builder
+persona_file: apps/logseq-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-05T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      They remember exactly when it happened — trying to build a knowledge base they own fully and
+      can use independently of any vendor's survival while fighting sync reliability when multiple
+      devices are involved — conflicts happen, resolution is manual. Logseq resolved both tensions
+      at once. From that point on, the question shifted from "should we keep using this?" to "how do
+      we build more of our process around it?".
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: liu-design
+    date: 2025-10-11T00:00:00.000Z
+    type: context
+    field: goals
+    content: >-
+      To use Logseq as the central system that lets them build a knowledge base they own fully and
+      can use independently of any vendor's survival. As a researcher, developer, writer, or
+      privacy-conscious knowledge worker, their deeper intention is thinking and write in an
+      outliner structure that makes hierarchy and connection natural.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: freelance-dani
+    date: 2025-10-18T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      When Logseq is working well for them, building a knowledge base they own fully and can use
+      independently of any vendor's survival becomes second nature rather than a struggle. The
+      frustration of sync reliability when multiple devices are involved — conflicts happen,
+      resolution is manual is no longer part of their daily experience, and they can focus on
+      thinking and write in an outliner structure that makes hierarchy and connection natural.
+    verified: true
+    upvotes: 14
+  - id: c004
+    author: alex-supp
+    date: 2026-01-10T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When I'm synthesizing research for a paper, I want to build a knowledge base they own fully
+      and can use independently of any vendor's survival, so I can think and write in an outliner
+      structure that makes hierarchy and connection natural.
+    verified: false
+    upvotes: 1

@@ -1,0 +1,56 @@
+persona_pid: APP-177
+persona_name: The Whimsical Product Thinker
+persona_file: apps/whimsical-product-thinker.md
+comments:
+  - id: c001
+    author: danfigma
+    date: 2025-10-01T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      The realization came at scale. When it was just them, the friction of there's a ceiling — when
+      wireframes need more detail, the transition to Figma requires starting over was manageable.
+      But once the team grew and the stakes increased, Whimsical was the only thing preventing the
+      process from collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: k8s-nerd
+    date: 2025-11-17T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      When I'm debating whether the checkout flow should be single-page or multi-step, I want to
+      create flowcharts and user journeys that communicate product logic to engineers and
+      stakeholders, so I can stop worrying about there's a ceiling — when wireframes need more
+      detail, the and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: kiran-ops
+    date: 2026-01-05T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      You know it is working when they stop looking for alternatives. As a product manager,
+      designer, or architect, the proof is in behavior: they create flowcharts and user journeys
+      that communicate product logic to engineers and stakeholders on a predictable cadence, and
+      they have configured Whimsical to help with sketching wireframes that are detailed enough to
+      evaluate a concept but fast enough to create in one meeting. Their investment in the tool
+      deepens over time rather than plateauing.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: bensells
+    date: 2026-01-16T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when there's a
+      ceiling — when wireframes need more detail, the transition to Figma requires starting over
+      happens for the third time in a month and nothing has improved. Their worldview is clear:
+      visual thinking should be as fast as verbal thinking — if creating a diagram takes longer than
+      explaining it, you'll just explain it. When Whimsical violates that principle repeatedly, they
+      start evaluating alternatives not out of curiosity but out of necessity.
+    verified: false
+    upvotes: 0

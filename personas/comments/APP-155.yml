@@ -1,0 +1,58 @@
+persona_pid: APP-155
+persona_name: The Replit Coding Educator
+persona_file: apps/replit-educator.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-18T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      You know it is working when they stop looking for alternatives. As a coding instructor,
+      bootcamp teacher, or CS professor, the proof is in behavior: they eliminate setup and
+      environment issues so students can focus on learning to code, not configuring tools on a
+      predictable cadence, and they have configured Replit to help with reviewing and run student
+      code in real time during class without waiting for submissions. Their investment in the tool
+      deepens over time rather than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: modcarlos
+    date: 2025-10-19T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      When I'm assigning a Python web scraping project, I want to eliminate setup and environment
+      issues so students can focus on learning to code, not configuring tools, so I can stop
+      worrying about performance can be slow when 30+ students are running code and focus on the
+      work that matters.
+    verified: false
+    upvotes: 6
+  - id: c003
+    author: k8s-nerd
+    date: 2025-11-01T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Replit
+      because it was supposed to prevent exactly this: performance can be slow when 30+ students are
+      running code simultaneously during a live class. When that keeps happening, and their core
+      belief that the biggest barrier to learning to code isn't difficulty — it's friction, and most
+      friction is environmental is violated repeatedly, the switching cost starts to look like an
+      investment rather than a barrier.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: bensells
+    date: 2025-12-24T00:00:00.000Z
+    type: context
+    field: context
+    content: >-
+      Before Replit, performance can be slow when 30+ students are running code simultaneously
+      during a live class was a recurring problem that a coding instructor, bootcamp teacher, or CS
+      professor simply absorbed as a cost of the job. The turning point came during a routine
+      workflow: they realized Replit could let them eliminate setup and environment issues so
+      students can focus on learning to code, not configuring tools, and that changed how they
+      approached the entire process.
+    verified: false
+    upvotes: 6

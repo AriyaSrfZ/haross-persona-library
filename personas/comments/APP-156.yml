@@ -1,0 +1,53 @@
+persona_pid: APP-156
+persona_name: The Squarespace Small Business Owner
+persona_file: apps/squarespace-entrepreneur.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-10-04T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      The realization came at scale. When it was just them, the friction of SEO feels like a black
+      box — they've filled in the fields but don't know if it's working was manageable. But once the
+      team grew and the stakes increased, Squarespace was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 12
+  - id: c002
+    author: priya-growth
+    date: 2025-10-27T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      When I'm finding the small business owner's Squarespace site through Google, I want to present
+      their business with a professional, mobile-friendly website that matches their brand, so I can
+      show up in local search results when potential customers look for their type of business.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2026-01-18T00:00:00.000Z
+    type: context
+    field: frustrations
+    content: >-
+      The clearest signal is frequency and depth: they are in Squarespace daily, and their usage has
+      expanded beyond the initial use case. They consistently present their business with a
+      professional, mobile-friendly website that matches their brand, and they have started
+      accepting bookings, sell products, or capture leads through the website. When someone asks how
+      they manage their workflow, Squarespace is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: liu-design
+    date: 2026-01-19T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      The evaluation of alternatives begins when customizing beyond the template's intended layout
+      requires workarounds that feel fragile intersects with a high-stakes moment in their workflow.
+      They fundamentally believe that a business without a website doesn't exist to half the
+      population. If Squarespace fails them at exactly the wrong time — when the pressure around SEO
+      feels like a black box — they've is highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 0

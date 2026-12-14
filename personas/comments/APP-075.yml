@@ -1,0 +1,65 @@
+persona_pid: APP-075
+persona_name: The Shopify DTC Brand Owner
+persona_file: apps/shopify-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-11-16T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      To use Shopify as the central system that lets them generate consistent revenue without having
+      to be in the dashboard every day. As a founder or owner of a direct-to-consumer brand doing
+      $10K–$500K, their deeper intention is understanding what's working and what isn't without
+      needing a data analyst.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: freelance-dani
+    date: 2025-11-17T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      They remember exactly when it happened — trying to generate consistent revenue without having
+      to be in the dashboard every day while fighting apps that solve one problem and create three
+      new monthly charges. Shopify resolved both tensions at once. From that point on, the question
+      shifted from "should we keep using this?" to "how do we build more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: danfigma
+    date: 2025-12-15T00:00:00.000Z
+    type: edge-case
+    field: context
+    content: >-
+      When the product delivers, a founder or owner of a direct-to-consumer brand doing $10K–$500K
+      can generate consistent revenue without having to be in the dashboard every day as a matter of
+      course. The problems they used to face — especially apps that solve one problem and create
+      three new monthly charges — have been replaced by a workflow where understanding what's
+      working and what isn't without needing a data analyst is the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: kiran-ops
+    date: 2026-01-18T00:00:00.000Z
+    type: context
+    field: intention
+    content: >-
+      The clearest signal is frequency and depth: they are in Shopify daily, and their usage has
+      expanded beyond the initial use case. They consistently generate consistent revenue without
+      having to be in the dashboard every day, and they have started growing without the operational
+      complexity growing faster than the business. When someone asks how they manage their workflow,
+      Shopify is the first thing they mention.
+    verified: false
+    upvotes: 9
+  - id: c005
+    author: jmartinez42
+    date: 2026-02-12T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When I'm trying to set up their discount codes, update their inventory, create a, I want to
+      generate consistent revenue without having to be in the dashboard every day, so I can
+      understand what's working and what isn't without needing a data analyst.
+    verified: false
+    upvotes: 6

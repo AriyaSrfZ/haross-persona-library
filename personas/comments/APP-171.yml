@@ -1,0 +1,58 @@
+persona_pid: APP-171
+persona_name: The Storybook Design System Maintainer
+persona_file: apps/storybook-design-system.md
+comments:
+  - id: c001
+    author: freelance-dani
+    date: 2025-11-15T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      They had tried to document every component with interactive controls, usage examples, and prop
+      documentation with other tools before, but every alternative still left them dealing with
+      storybook's configuration and addon system has a steep learning curve and maintenance burden.
+      The first time Storybook handled that scenario cleanly, they understood the difference between
+      a tool that technically works and a tool that actually fits. That distinction was the aha
+      moment.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: tqa-rachel
+    date: 2025-11-15T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When I'm creating a new card component in Figma, I want to document every component with
+      interactive controls, usage examples, and prop documentation, so I can stop worrying about
+      storybook's configuration and addon system has a steep learning curve and focus on the work
+      that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: kiran-ops
+    date: 2025-11-22T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      Success looks like a frontend developer or design technologist who no longer thinks about the
+      tool itself. Documenting every component with interactive controls, usage examples, and prop
+      documentation has become part of their natural rhythm, and they have started setting up visual
+      regression testing so design changes are caught before they ship — a sign the product has
+      graduated from experiment to infrastructure. You would also notice them onboarding others into
+      Storybook, which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: sarah-cx
+    date: 2026-01-11T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      They will leave when storybook's configuration and addon system has a steep learning curve and
+      maintenance burden becomes the norm rather than the exception. As a frontend developer or
+      design technologist who believes that a component library without documentation is a codebase,
+      not a design system, they have zero patience for tools that create more problems than they
+      solve. The trigger is specific: build times for large component libraries slow down the
+      development feedback loop, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,79 @@
+persona_pid: APP-037
+persona_name: The Gusto Small Company HR Manager
+persona_file: apps/gusto-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-15T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      When I'm hiring its first employee in Texas, I want to run payroll accurately and on time
+      without it taking more than 30 minutes, so I can onboard new employees in a way that doesn't
+      make the company look disorganized.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-10-24T00:00:00.000Z
+    type: edge-case
+    field: context
+    content: >-
+      The tangible end-state: a HR manager, office manager, or operations lead who can run payroll
+      accurately and on time without it taking more than 30 minutes reliably and without
+      workarounds. Gusto has absorbed the friction that used to come from state tax registration
+      requirements that surface after they've already hired in a new state, freeing them to spend
+      their energy on onboarding new employees in a way that doesn't make the company look
+      disorganized.
+    verified: true
+    upvotes: 1
+  - id: c003
+    author: sarah-cx
+    date: 2025-10-25T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      To use Gusto as the central system that lets them run payroll accurately and on time without
+      it taking more than 30 minutes. As a HR manager, office manager, or operations lead, their
+      deeper intention is onboarding new employees in a way that doesn't make the company look
+      disorganized.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: jmartinez42
+    date: 2025-12-02T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      The realization came at scale. When it was just them, the friction of state tax registration
+      requirements that surface after they've already hired in a new state was manageable. But once
+      the team grew and the stakes increased, Gusto was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 3
+  - id: c005
+    author: agile-mj
+    date: 2026-01-04T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When things are working, you see them running payroll accurately and on time without it taking
+      more than 30 minutes without hesitation — it has become routine, not effortful. They are
+      actively onboarding new employees in a way that doesn't make the company look disorganized,
+      and they reference Gusto in conversations with teammates as the way things get done. Their
+      usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: liu-design
+    date: 2026-02-05T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when state tax
+      registration requirements that surface after they've already hired in a new state happens for
+      the third time in a month and nothing has improved. Their worldview is clear: payroll is trust
+      — an error is not an inconvenience, it's a broken promise. When Gusto violates that principle
+      repeatedly, they start evaluating alternatives not out of curiosity but out of necessity.
+    verified: true
+    upvotes: 0

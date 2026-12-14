@@ -1,0 +1,57 @@
+persona_pid: APP-142
+persona_name: The Miro Workshop Facilitator
+persona_file: apps/miro-facilitator.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-07T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      The realization came at scale. When it was just them, the friction of performance degrades
+      when 20+ people are editing the board simultaneously — lag makes collaboration frustrating was
+      manageable. But once the team grew and the stakes increased, Miro was the only thing
+      preventing the process from collapsing. That was when it went from "nice to have" to
+      non-negotiable.
+    verified: false
+    upvotes: 1
+  - id: c002
+    author: bensells
+    date: 2025-10-09T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      When I'm running a design sprint kickoff with 15 people, I want to design workshop boards that
+      guide participants through exercises without constant verbal instruction, so I can stop
+      worrying about performance degrades when 20+ people are editing the board simultaneously and
+      focus on the work that matters.
+    verified: true
+    upvotes: 6
+  - id: c003
+    author: devmarques
+    date: 2026-01-30T00:00:00.000Z
+    type: correct
+    field: identity
+    content: >-
+      Success looks like a product designer, agile coach, or team lead who no longer thinks about
+      the tool itself. Designing workshop boards that guide participants through exercises without
+      constant verbal instruction has become part of their natural rhythm, and they have started
+      running timed activities where 10–30 people contribute simultaneously without chaos — a sign
+      the product has graduated from experiment to infrastructure. You would also notice them
+      onboarding others into Miro, which is the strongest signal of all.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: k8s-nerd
+    date: 2026-02-05T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      The evaluation of alternatives begins when participants get lost on large boards even with
+      clear framing and guided flows intersects with a high-stakes moment in their workflow. They
+      fundamentally believe that a remote workshop without visual structure is just a meeting with
+      extra steps. If Miro fails them at exactly the wrong time — when the pressure around
+      performance degrades when 20+ people are editing the is highest — the trust damage is
+      difficult to repair.
+    verified: false
+    upvotes: 0

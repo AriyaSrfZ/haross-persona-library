@@ -1,0 +1,44 @@
+persona_pid: APP-015
+persona_name: The Contentful Content Manager
+persona_file: apps/contentful-primary-user.md
+comments:
+  - id: c001
+    author: danfigma
+    date: 2025-10-04T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      To use Contentful as the central system that lets them publish and update content quickly
+      without waiting on a developer for every change. As a content manager, digital editor, or
+      marketing manager, their deeper intention is previewing content accurately before publishing
+      it to the live site.
+    verified: false
+    upvotes: 1
+  - id: c002
+    author: nfounder
+    date: 2025-12-09T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When the product delivers, a content manager, digital editor, or marketing manager can publish
+      and update content quickly without waiting on a developer for every change as a matter of
+      course. The problems they used to face — especially preview environments that show what the
+      API returns, not what the site actually renders — have been replaced by a workflow where
+      previewing content accurately before publishing it to the live site is the default, not the
+      aspiration.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2026-02-08T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      Before Contentful, preview environments that show what the API returns, not what the site
+      actually renders was a recurring problem that a content manager, digital editor, or marketing
+      manager simply absorbed as a cost of the job. The turning point came during a routine
+      workflow: they realized Contentful could let them publish and update content quickly without
+      waiting on a developer for every change, and that changed how they approached the entire
+      process.
+    verified: true
+    upvotes: 0

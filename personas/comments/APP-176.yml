@@ -1,0 +1,57 @@
+persona_pid: APP-176
+persona_name: The Logseq Academic Researcher
+persona_file: apps/logseq-academic.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-10-12T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      When things are working, you see them taking structured notes on academic papers with
+      automatic back-linking to related concepts without hesitation — it has become routine, not
+      effortful. They are actively building a knowledge graph that reveals connections across
+      papers, authors, and disciplines, and they reference Logseq in conversations with teammates as
+      the way things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 1
+  - id: c002
+    author: sarah-cx
+    date: 2025-11-18T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When I'm writing a literature review, I want to take structured notes on academic papers with
+      automatic back-linking to related concepts, so I can build a knowledge graph that reveals
+      connections across papers, authors, and disciplines.
+    verified: true
+    upvotes: 5
+  - id: c003
+    author: modcarlos
+    date: 2025-12-12T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      They will leave when performance degrades with large graphs (5,000+ pages) — search and graph
+      rendering become slow becomes the norm rather than the exception. As an academic researcher,
+      PhD student, or independent scholar who believes that knowledge is a network, not a hierarchy
+      — filing papers in folders is a 20th-century approach to a 21st-century problem, they have
+      zero patience for tools that create more problems than they solve. The trigger is specific:
+      the learning curve for queries, templates, and advanced features is steep for non-technical
+      users, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 13
+  - id: c004
+    author: apisara
+    date: 2025-12-23T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      Before Logseq, performance degrades with large graphs (5,000+ pages) — search and graph
+      rendering become slow was a recurring problem that an academic researcher, PhD student, or
+      independent scholar simply absorbed as a cost of the job. The turning point came during a
+      routine workflow: they realized Logseq could let them take structured notes on academic papers
+      with automatic back-linking to related concepts, and that changed how they approached the
+      entire process.
+    verified: false
+    upvotes: 8

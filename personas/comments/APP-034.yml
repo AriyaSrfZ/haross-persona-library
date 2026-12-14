@@ -1,0 +1,41 @@
+persona_pid: APP-034
+persona_name: The Google Analytics Marketing Manager
+persona_file: apps/google-analytics-primary-user.md
+comments:
+  - id: c001
+    author: danfigma
+    date: 2025-10-26T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The tangible end-state: a marketing manager or digital marketer who can know what's working
+      and what isn't without needing an analyst to tell them reliably and without workarounds.
+      Google Analytics has absorbed the friction that used to come from gA4's interface, which feels
+      like it was designed for people who already know the answer, freeing them to spend their
+      energy on attributing conversions to the campaigns that actually drove them.
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: emmaT-data
+    date: 2026-01-07T00:00:00.000Z
+    type: correct
+    field: jtbd
+    content: >-
+      It clicked during a real work moment. As a marketing manager or digital marketer, they had
+      long struggled with gA4's interface, which feels like it was designed for people who already
+      know the answer, and Google Analytics handled it in a way that made the old approach feel
+      absurd. That single interaction proved the tool understood their actual workflow, not just a
+      generic version of it.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2026-02-05T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      To use Google Analytics as the central system that lets them know what's working and what
+      isn't without needing an analyst to tell them. As a marketing manager or digital marketer,
+      their deeper intention is attributing conversions to the campaigns that actually drove them.
+    verified: true
+    upvotes: 0

@@ -1,0 +1,30 @@
+persona_pid: APP-049
+persona_name: The Midjourney Creative Director
+persona_file: apps/midjourney-primary-user.md
+comments:
+  - id: c001
+    author: k8s-nerd
+    date: 2025-11-18T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      To use Midjourney as the central system that lets them generate visual options fast enough to
+      explore 10 directions in the time it used to take to explore 2. As a creative director, art
+      director, or senior designer, their deeper intention is producing images that serve as
+      production assets or convincing client concepts.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: liu-design
+    date: 2026-02-14T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      The tangible end-state: a creative director, art director, or senior designer who can generate
+      visual options fast enough to explore 10 directions in the time it used to take to explore 2
+      reliably and without workarounds. Midjourney has absorbed the friction that used to come from
+      inconsistency — the model can produce something perfect once and never replicate it, freeing
+      them to spend their energy on producing images that serve as production assets or convincing
+      client concepts.
+    verified: true
+    upvotes: 12

@@ -1,0 +1,43 @@
+persona_pid: APP-159
+persona_name: The DocuSign Legal Operations Manager
+persona_file: apps/docusign-legal-ops.md
+comments:
+  - id: c001
+    author: danfigma
+    date: 2025-10-17T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      They remember exactly when it happened — trying to create and maintain templates for every
+      standard agreement type (NDAs, SOWs, vendor agreements, employment offers) while fighting
+      template management becomes unwieldy as the library grows — versioning and deprecation are
+      manual processes. DocuSign resolved both tensions at once. From that point on, the question
+      shifted from "should we keep using this?" to "how do we build more of our process around it?".
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: k8s-nerd
+    date: 2025-10-22T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      When I'm creating the envelope: signer fields for the customer, counter-signature, I want to
+      create and maintain templates for every standard agreement type (NDAs, SOWs, vendor
+      agreements, employment offers), so I can stop worrying about template management becomes
+      unwieldy as the library grows — versioning and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2025-12-27T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      You know it is working when they stop looking for alternatives. As a legal operations manager,
+      contracts administrator, or legal team member, the proof is in behavior: they create and
+      maintain templates for every standard agreement type (NDAs, SOWs, vendor agreements,
+      employment offers) on a predictable cadence, and they have configured DocuSign to help with
+      enforcing signing order and approval workflows so contracts don't skip required reviewers.
+      Their investment in the tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 0

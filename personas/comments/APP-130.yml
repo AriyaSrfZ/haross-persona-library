@@ -1,0 +1,57 @@
+persona_pid: APP-130
+persona_name: The Supabase Indie Hacker
+persona_file: apps/supabase-indie-hacker.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-27T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      When I'm on the free tier with a connection limit they didn't know about, I want to ship an
+      MVP in days, not weeks, with auth, database, and storage working out of the box, so I can use
+      Row Level Security to handle authorization without building a custom permission layer.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: devmarques
+    date: 2025-12-07T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Supabase unprompted to use Row Level Security to handle authorization without building a
+      custom permission layer. Before that, row Level Security policies that are powerful but hard
+      to debug when queries return empty results was just accepted as normal. Seeing the tool
+      eliminate that friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2026-01-05T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      They will leave when row Level Security policies that are powerful but hard to debug when
+      queries return empty results becomes the norm rather than the exception. As a solo developer
+      or indie hacker building a SaaS product where Supabase is the entire backend. They chose
+      Supabase because it gives them Postgres, auth, storage, and real-time out of the box — and
+      they can ship their MVP who believes that the best infrastructure is the infrastructure you
+      don't have to think about, they have zero patience for tools that create more problems than
+      they solve. The trigger is specific: the free tier limits that force a pricing decision before
+      the product has revenue, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: morganwrites
+    date: 2026-01-07T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      The clearest signal is frequency and depth: they are in Supabase daily, and their usage has
+      expanded beyond the initial use case. They consistently ship an MVP in days, not weeks, with
+      auth, database, and storage working out of the box, and they have started scaling from free
+      tier to paid without re-architecting the database. When someone asks how they manage their
+      workflow, Supabase is the first thing they mention.
+    verified: false
+    upvotes: 0

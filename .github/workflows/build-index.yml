@@ -1,0 +1,38 @@
+name: Build Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'personas/apps/**'
+      - 'personas/comments/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Regenerate index
+        run: python scripts/build-index.py
+
+      - name: Commit updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add personas/index.json personas/INDEX.md
+          if git diff --cached --quiet; then
+            echo "Index is already up to date."
+          else
+            git commit -m "chore: regenerate index.json and INDEX.md"
+            git push
+          fi

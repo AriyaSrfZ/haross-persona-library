@@ -1,0 +1,91 @@
+persona_pid: APP-009
+persona_name: The Calendly High-Volume Scheduler
+persona_file: apps/calendly-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-23T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      When I'm dealing with 14 meetings this week — 9 external, 5 internal, I want to book external
+      meetings without a single scheduling email, so I can stop worrying about routing logic that
+      breaks when someone books the wrong meeting and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: alex-supp
+    date: 2025-11-17T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      To use Calendly as the central system that lets them book external meetings without a single
+      scheduling email. As a consultant, account executive, advisor, or service professional for
+      whom scheduling external meetings is a daily operational task. They use Calendly because they
+      calculated — consciously or not — that 20 minutes per meeting of back-and-forth email was
+      adding up to hours per week. They now send a link. They feel slightly awkward about it the
+      first time, their deeper intention is protecting blocks of focused time that can't be booked
+      over by incoming meetings.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: modcarlos
+    date: 2025-11-25T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      They will leave when routing logic that breaks when someone books the wrong meeting type
+      becomes the norm rather than the exception. As a consultant, account executive, advisor, or
+      service professional for whom scheduling external meetings is a daily operational task. They
+      use Calendly because they calculated — consciously or not — that 20 minutes per meeting of
+      back-and-forth email was adding up to hours per week. They now send a link. They feel slightly
+      awkward about it the first time who believes that scheduling friction is invisible cost — the
+      link eliminates it, they have zero patience for tools that create more problems than they
+      solve. The trigger is specific: buffer times between meetings that aren't respected when
+      someone books back-to-back, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: agile-mj
+    date: 2025-12-11T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      When the product delivers, a consultant, account executive, advisor, or service professional
+      for whom scheduling external meetings is a daily operational task. They use Calendly because
+      they calculated — consciously or not — that 20 minutes per meeting of back-and-forth email was
+      adding up to hours per week. They now send a link. They feel slightly awkward about it the
+      first time can book external meetings without a single scheduling email as a matter of course.
+      The problems they used to face — especially routing logic that breaks when someone books the
+      wrong meeting type — have been replaced by a workflow where protecting blocks of focused time
+      that can't be booked over by incoming meetings is the default, not the aspiration.
+    verified: false
+    upvotes: 3
+  - id: c005
+    author: jmartinez42
+    date: 2026-02-11T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      The realization came at scale. When it was just them, the friction of routing logic that
+      breaks when someone books the wrong meeting type was manageable. But once the team grew and
+      the stakes increased, Calendly was the only thing preventing the process from collapsing. That
+      was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: morganwrites
+    date: 2026-02-14T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      You know it is working when they stop looking for alternatives. As a consultant, account
+      executive, advisor, or service professional for whom scheduling external meetings is a daily
+      operational task. They use Calendly because they calculated — consciously or not — that 20
+      minutes per meeting of back-and-forth email was adding up to hours per week. They now send a
+      link. They feel slightly awkward about it the first time, the proof is in behavior: they book
+      external meetings without a single scheduling email on a predictable cadence, and they have
+      configured Calendly to help with protecting blocks of focused time that can't be booked over
+      by incoming meetings. Their investment in the tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,79 @@
+persona_pid: APP-072
+persona_name: The Reluctant Salesforce User
+persona_file: apps/salesforce-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-11-01T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      To use Salesforce as the central system that lets them log the minimum required information as
+      fast as possible. As an enterprise sales rep, their deeper intention is finding their own
+      accounts and contacts without searching three different places.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-11-18T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      Success looks like an enterprise sales rep who no longer thinks about the tool itself. Logging
+      the minimum required information as fast as possible has become part of their natural rhythm,
+      and they have started finding their own accounts and contacts without searching three
+      different places — a sign the product has graduated from experiment to infrastructure. You
+      would also notice them onboarding others into Salesforce, which is the strongest signal of
+      all.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: tqa-rachel
+    date: 2025-11-29T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      The realization came at scale. When it was just them, the friction of data entry that takes
+      longer than the call it's documenting was manageable. But once the team grew and the stakes
+      increased, Salesforce was the only thing preventing the process from collapsing. That was when
+      it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: devmarques
+    date: 2025-12-14T00:00:00.000Z
+    type: edge-case
+    field: worldview
+    content: >-
+      They will leave when data entry that takes longer than the call it's documenting becomes the
+      norm rather than the exception. As an enterprise sales rep who believes that the best CRM is
+      the one that stays out of their way, they have zero patience for tools that create more
+      problems than they solve. The trigger is specific: duplicate records and no easy way to
+      resolve them, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: bensells
+    date: 2026-01-14T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      When the product delivers, an enterprise sales rep can log the minimum required information as
+      fast as possible as a matter of course. The problems they used to face — especially data entry
+      that takes longer than the call it's documenting — have been replaced by a workflow where
+      finding their own accounts and contacts without searching three different places is the
+      default, not the aspiration.
+    verified: false
+    upvotes: 5
+  - id: c006
+    author: modcarlos
+    date: 2026-01-17T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      When I'm dealing with 4 opportunities to update before their manager reviews the pipeline, I
+      want to log the minimum required information as fast as possible, so I can stop worrying about
+      data entry that takes longer than the call it's documenting and focus on the work that
+      matters.
+    verified: false
+    upvotes: 6

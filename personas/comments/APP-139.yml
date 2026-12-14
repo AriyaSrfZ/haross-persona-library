@@ -1,0 +1,55 @@
+persona_pid: APP-139
+persona_name: The Monday.com Team Lead
+persona_file: apps/monday-team-lead.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-10-14T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      Churn starts the day they build a workaround for team members treat the board as optional —
+      data quality depends on everyone participating. Workarounds are tolerable for a quarter —
+      after that, they become proof that Monday.com does not understand the use case. Given their
+      belief that a project management tool is only as good as the team's willingness to use it, a
+      persistent gap here is existential for the relationship.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: sarah-cx
+    date: 2025-12-23T00:00:00.000Z
+    type: edge-case
+    field: context
+    content: >-
+      It clicked during a real work moment. As a team lead or department manager, they had long
+      struggled with team members treat the board as optional — data quality depends on everyone
+      participating, and Monday.com handled it in a way that made the old approach feel absurd. That
+      single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: false
+    upvotes: 11
+  - id: c003
+    author: nfounder
+    date: 2026-02-08T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      Success looks like a team lead or department manager who no longer thinks about the tool
+      itself. Getting the team to update their task status without daily reminders has become part
+      of their natural rhythm, and they have started building dashboards that leadership can check
+      without scheduling a meeting — a sign the product has graduated from experiment to
+      infrastructure. You would also notice them onboarding others into Monday.com, which is the
+      strongest signal of all.
+    verified: true
+    upvotes: 3
+  - id: c004
+    author: tqa-rachel
+    date: 2026-02-16T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      When I'm the team lead sets up a sprint board with automations, I want to get the team to
+      update their task status without daily reminders, so I can stop worrying about team members
+      treat the board as optional — data quality and focus on the work that matters.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,56 @@
+persona_pid: APP-135
+persona_name: The Cursor AI-Native Developer
+persona_file: apps/cursor-power-user.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-11-27T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      They will leave when context window limits mean the AI loses track of the full codebase on
+      large projects becomes the norm rather than the exception. As a developer who believes that AI
+      doesn't replace developers — it replaces the parts of development that weren't the hard part
+      anyway, they have zero patience for tools that create more problems than they solve. The
+      trigger is specific: the AI confidently generates code that looks right but has subtle logical
+      errors, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: devmarques
+    date: 2025-12-13T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      The realization came at scale. When it was just them, the friction of context window limits
+      mean the AI loses track of the full codebase on large projects was manageable. But once the
+      team grew and the stakes increased, Cursor was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: morganwrites
+    date: 2026-01-10T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      Success looks like a developer who no longer thinks about the tool itself. Generating
+      boilerplate, tests, and repetitive code patterns without writing them manually has become part
+      of their natural rhythm, and they have started using AI to understand unfamiliar codebases
+      faster than reading the code line by line — a sign the product has graduated from experiment
+      to infrastructure. You would also notice them onboarding others into Cursor, which is the
+      strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: nfounder
+    date: 2026-01-15T00:00:00.000Z
+    type: context
+    field: jtbd
+    content: >-
+      When I'm refactoring a payment processing module from callbacks to async/await, I want to
+      generate boilerplate, tests, and repetitive code patterns without writing them manually, so I
+      can stop worrying about context window limits mean the AI loses track of the and focus on the
+      work that matters.
+    verified: false
+    upvotes: 0

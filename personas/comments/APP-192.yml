@@ -1,0 +1,57 @@
+persona_pid: APP-192
+persona_name: The Runway AI Video Producer
+persona_file: apps/runway-video-producer.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-10-18T00:00:00.000Z
+    type: context
+    field: jtbd
+    content: >-
+      They had tried to generate concept videos and animatics from text descriptions for client
+      review before production with other tools before, but every alternative still left them
+      dealing with generated video quality is inconsistent — some prompts produce amazing results,
+      others produce uncanny output. The first time Runway handled that scenario cleanly, they
+      understood the difference between a tool that technically works and a tool that actually fits.
+      That distinction was the aha moment.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: priya-growth
+    date: 2025-12-09T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When I'm needing a 30-second concept video for a product launch, I want to generate concept
+      videos and animatics from text descriptions for client review before production, so I can
+      extend clips that are too short without reshooting or using obvious loops.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: nfounder
+    date: 2026-01-18T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The clearest signal is frequency and depth: they are in Runway daily, and their usage has
+      expanded beyond the initial use case. They consistently generate concept videos and animatics
+      from text descriptions for client review before production, and they have started removing and
+      replace backgrounds without green screen setups. When someone asks how they manage their
+      workflow, Runway is the first thing they mention.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: tqa-rachel
+    date: 2026-02-08T00:00:00.000Z
+    type: edge-case
+    field: frustrations
+    content: >-
+      The evaluation of alternatives begins when temporal consistency in generated clips (objects
+      maintaining shape and position across frames) is still unreliable intersects with a
+      high-stakes moment in their workflow. They fundamentally believe that AI video won't replace
+      filmmaking — it will replace the compromises that limited production (no budget for that shot,
+      no time for that reshoot). If Runway fails them at exactly the wrong time — when the pressure
+      around generated video quality is inconsistent — some prompts is highest — the trust damage is
+      difficult to repair.
+    verified: true
+    upvotes: 0

@@ -1,0 +1,55 @@
+persona_pid: APP-178
+persona_name: The Gusto Payroll Administrator
+persona_file: apps/gusto-payroll-admin.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-19T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      The clearest signal is frequency and depth: they are in Gusto daily, and their usage has
+      expanded beyond the initial use case. They consistently run payroll accurately every cycle
+      with minimal manual input, and they have started administering health insurance, 401k, and PTO
+      from the same platform. When someone asks how they manage their workflow, Gusto is the first
+      thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: sarah-cx
+    date: 2025-12-07T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      They had tried to run payroll accurately every cycle with minimal manual input with other
+      tools before, but every alternative still left them dealing with multi-state payroll adds
+      complexity that the interface doesn't always explain clearly. The first time Gusto handled
+      that scenario cleanly, they understood the difference between a tool that technically works
+      and a tool that actually fits. That distinction was the aha moment.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: devmarques
+    date: 2025-12-27T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When I'm opening Gusto, reviews the automatic calculations, I want to run payroll accurately
+      every cycle with minimal manual input, so I can file payroll taxes correctly and on time
+      without becoming a tax expert.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: emmaT-data
+    date: 2026-02-14T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Gusto
+      because it was supposed to prevent exactly this: multi-state payroll adds complexity that the
+      interface doesn't always explain clearly. When that keeps happening, and their core belief
+      that payroll is trust — when employees check their bank account on payday and the money is
+      there, they trust the company is violated repeatedly, the switching cost starts to look like
+      an investment rather than a barrier.
+    verified: false
+    upvotes: 0

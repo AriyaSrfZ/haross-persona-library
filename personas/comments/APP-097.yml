@@ -1,0 +1,53 @@
+persona_pid: APP-097
+persona_name: The Harvest Freelancer and Agency Owner
+persona_file: apps/harvest-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-17T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      When I'm a client project has a 40-hour budget. It's week 3, I want to track time accurately
+      enough that invoices are defensible and projects are profitable, so I can invoice clients with
+      clean, professional reports that don't invite disputes.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2025-12-04T00:00:00.000Z
+    type: correct
+    field: worldview
+    content: >-
+      The tangible end-state: a freelancer, consultant, or small agency owner who can track time
+      accurately enough that invoices are defensible and projects are profitable reliably and
+      without workarounds. Harvest has absorbed the friction that used to come from time logged
+      after the fact — memory-based reconstruction is always inaccurate, freeing them to spend their
+      energy on invoicing clients with clean, professional reports that don't invite disputes.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: jmartinez42
+    date: 2026-01-04T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      To use Harvest as the central system that lets them track time accurately enough that invoices
+      are defensible and projects are profitable. As a freelancer, consultant, or small agency
+      owner, their deeper intention is invoicing clients with clean, professional reports that don't
+      invite disputes.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: kiran-ops
+    date: 2026-01-31T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      It clicked during a real work moment. As a freelancer, consultant, or small agency owner, they
+      had long struggled with time logged after the fact — memory-based reconstruction is always
+      inaccurate, and Harvest handled it in a way that made the old approach feel absurd. That
+      single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: false
+    upvotes: 3

@@ -1,0 +1,54 @@
+persona_pid: APP-070
+persona_name: The Rippling HR/IT Admin
+persona_file: apps/rippling-primary-user.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-10-09T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      To use Rippling as the central system that lets them onboard new employees from offer to Day 1
+      without a 12-step checklist spread across systems. As a HR manager or IT admin — sometimes the
+      same person —, their deeper intention is deprovisioning departed employees from every app and
+      device simultaneously and verifiably.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: agile-mj
+    date: 2025-10-22T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When I'm leaving in two weeks, I want to onboard new employees from offer to Day 1 without a
+      12-step checklist spread across systems, so I can stop worrying about app integrations that
+      provision access but don't configure permissions correctly and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: freelance-dani
+    date: 2025-10-26T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      The tangible end-state: a HR manager or IT admin — sometimes the same person — who can onboard
+      new employees from offer to Day 1 without a 12-step checklist spread across systems reliably
+      and without workarounds. Rippling has absorbed the friction that used to come from app
+      integrations that provision access but don't configure permissions correctly — the employee is
+      in the tool but can't do anything useful, freeing them to spend their energy on deprovisioning
+      departed employees from every app and device simultaneously and verifiably.
+    verified: true
+    upvotes: 4
+  - id: c004
+    author: danfigma
+    date: 2026-01-18T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The aha moment happened the first time they used Rippling and discovered they no longer had to
+      deal with app integrations that provision access but don't configure permissions correctly —
+      the employee is in the tool but can't do anything useful. What used to require manual
+      workarounds suddenly had a direct solution. That was the moment Rippling stopped being another
+      tool and became essential infrastructure.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,43 @@
+persona_pid: APP-109
+persona_name: The Runway AI Video Editor
+persona_file: apps/runway-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-09T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      To use Runway as the central system that lets them produce visual effects, generated footage,
+      and compositing work in hours instead of days. As a video editor, creative director, or
+      content producer, their deeper intention is expanding creative scope on projects with
+      constrained timelines or budgets.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-11-02T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      The tangible end-state: a video editor, creative director, or content producer who can produce
+      visual effects, generated footage, and compositing work in hours instead of days reliably and
+      without workarounds. Runway has absorbed the friction that used to come from consistency
+      across generated clips — maintaining visual coherence between AI-generated shots in the same
+      sequence, freeing them to spend their energy on expanding creative scope on projects with
+      constrained timelines or budgets.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: nfounder
+    date: 2026-02-06T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Runway unprompted to expand creative scope on projects with constrained timelines or budgets.
+      Before that, consistency across generated clips — maintaining visual coherence between
+      AI-generated shots in the same sequence was just accepted as normal. Seeing the tool eliminate
+      that friction for someone else confirmed it was not just a personal preference.
+    verified: true
+    upvotes: 0

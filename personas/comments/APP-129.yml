@@ -1,0 +1,56 @@
+persona_pid: APP-129
+persona_name: The Obsidian Plugin Developer
+persona_file: apps/obsidian-plugin-developer.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-10-05T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      They had tried to build plugins that integrate cleanly with Obsidian's core experience without
+      feeling bolted on with other tools before, but every alternative still left them dealing with
+      obsidian API that changes between versions with limited documentation on breaking changes. The
+      first time Obsidian handled that scenario cleanly, they understood the difference between a
+      tool that technically works and a tool that actually fits. That distinction was the aha
+      moment.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-11-27T00:00:00.000Z
+    type: edge-case
+    field: intention
+    content: >-
+      When I'm opening the changelog, I want to build plugins that integrate cleanly with Obsidian's
+      core experience without feeling bolted on, so I can keep plugins stable across Obsidian's
+      frequent updates without constant maintenance.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: k8s-nerd
+    date: 2025-11-30T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When things are working, you see them building plugins that integrate cleanly with Obsidian's
+      core experience without feeling bolted on without hesitation — it has become routine, not
+      effortful. They are actively keeping plugins stable across Obsidian's frequent updates without
+      constant maintenance, and they reference Obsidian in conversations with teammates as the way
+      things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: nfounder
+    date: 2026-01-20T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      The evaluation of alternatives begins when plugin review process that can take weeks with no
+      status visibility intersects with a high-stakes moment in their workflow. They fundamentally
+      believe that a plugin should do one thing well rather than become a feature-bloated Swiss army
+      knife. If Obsidian fails them at exactly the wrong time — when the pressure around obsidian
+      API that changes between versions with limited is highest — the trust damage is difficult to
+      repair.
+    verified: true
+    upvotes: 0

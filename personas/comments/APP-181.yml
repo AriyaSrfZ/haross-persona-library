@@ -1,0 +1,55 @@
+persona_pid: APP-181
+persona_name: The Google Analytics Marketing Analyst
+persona_file: apps/google-analytics-marketer.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-11-30T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when the GA4
+      interface is unintuitive — reports that took one click in UA now require custom explorations
+      happens for the third time in a month and nothing has improved. Their worldview is clear: you
+      can't improve what you can't measure — analytics is the foundation of marketing decisions.
+      When Google Analytics violates that principle repeatedly, they start evaluating alternatives
+      not out of curiosity but out of necessity.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-12-21T00:00:00.000Z
+    type: correct
+    field: jtbd
+    content: >-
+      The clearest signal is frequency and depth: they are in Google Analytics daily, and their
+      usage has expanded beyond the initial use case. They consistently track traffic sources, user
+      behavior, and conversion events across the website, and they have started understanding
+      multi-touch attribution across campaigns, channels, and content. When someone asks how they
+      manage their workflow, Google Analytics is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: morganwrites
+    date: 2025-12-26T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      When I'm marketing channels drove the most conversions last quarter, I want to track traffic
+      sources, user behavior, and conversion events across the website, so I can build custom
+      reports and dashboards for weekly and monthly marketing reviews.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: modcarlos
+    date: 2026-01-29T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      It clicked during a real work moment. As a digital marketer, marketing analyst, or growth
+      lead, they had long struggled with the GA4 interface is unintuitive — reports that took one
+      click in UA now require custom explorations, and Google Analytics handled it in a way that
+      made the old approach feel absurd. That single interaction proved the tool understood their
+      actual workflow, not just a generic version of it.
+    verified: false
+    upvotes: 12

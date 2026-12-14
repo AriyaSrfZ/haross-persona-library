@@ -1,0 +1,43 @@
+persona_pid: APP-071
+persona_name: The Riverside Remote Podcast Host
+persona_file: apps/riverside-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-12-18T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      To use Riverside as the central system that lets them record every guest at the highest
+      possible quality regardless of their internet connection. As a podcast host, interview show
+      creator, or video podcast producer, their deeper intention is producing a show that sounds
+      like a studio operation even though it's distributed.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-12-26T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      When Riverside is working well for them, recording every guest at the highest possible quality
+      regardless of their internet connection becomes second nature rather than a struggle. The
+      frustration of guests who join from bad environments despite clear pre-call instructions is no
+      longer part of their daily experience, and they can focus on producing a show that sounds like
+      a studio operation even though it's distributed.
+    verified: false
+    upvotes: 14
+  - id: c003
+    author: danfigma
+    date: 2026-01-30T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      Before Riverside, guests who join from bad environments despite clear pre-call instructions
+      was a recurring problem that a podcast host, interview show creator, or video podcast producer
+      simply absorbed as a cost of the job. The turning point came during a routine workflow: they
+      realized Riverside could let them record every guest at the highest possible quality
+      regardless of their internet connection, and that changed how they approached the entire
+      process.
+    verified: false
+    upvotes: 0

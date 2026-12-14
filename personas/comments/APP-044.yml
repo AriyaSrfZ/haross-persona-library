@@ -1,0 +1,42 @@
+persona_pid: APP-044
+persona_name: The Linear Engineering Manager
+persona_file: apps/linear-projects-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-13T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      The realization came at scale. When it was just them, the friction of project status that's
+      accurate when it's updated and stale 48 hours later was manageable. But once the team grew and
+      the stakes increased, Linear Projects was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 13
+  - id: c002
+    author: freelance-dani
+    date: 2025-10-27T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      To use Linear Projects as the central system that lets them know the health of every active
+      project without a weekly status sync that pulls people out of work. As an engineering manager
+      or head of engineering, their deeper intention is giving product and leadership an accurate,
+      current view of the roadmap without maintaining a separate document.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2025-11-13T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When Linear Projects is working well for them, knowing the health of every active project
+      without a weekly status sync that pulls people out of work becomes second nature rather than a
+      struggle. The frustration of project status that's accurate when it's updated and stale 48
+      hours later is no longer part of their daily experience, and they can focus on giving product
+      and leadership an accurate, current view of the roadmap without maintaining a separate
+      document.
+    verified: false
+    upvotes: 6

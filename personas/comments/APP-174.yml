@@ -1,0 +1,55 @@
+persona_pid: APP-174
+persona_name: The Wix Small Business Builder
+persona_file: apps/wix-small-business.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-26T00:00:00.000Z
+    type: correct
+    field: outcome
+    content: >-
+      It clicked during a real work moment. As a small business owner — a personal trainer, a
+      photographer, a bakery, an accountant —, they had long struggled with the drag-and-drop editor
+      sometimes produces layouts that look wrong on mobile, and Wix handled it in a way that made
+      the old approach feel absurd. That single interaction proved the tool understood their actual
+      workflow, not just a generic version of it.
+    verified: false
+    upvotes: 1
+  - id: c002
+    author: apisara
+    date: 2025-11-25T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      The evaluation of alternatives begins when SEO tools exist but they don't know which ones
+      matter or if they're using them correctly intersects with a high-stakes moment in their
+      workflow. They fundamentally believe that the website should be easy — they're running a
+      business, not learning web design. If Wix fails them at exactly the wrong time — when the
+      pressure around the drag-and-drop editor sometimes produces layouts that look is highest — the
+      trust damage is difficult to repair.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: tqa-rachel
+    date: 2025-12-06T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      When I'm searching "photographer near me, I want to have a website that makes the business
+      look legitimate and professional, so I can show up in local search results for their business
+      type and location.
+    verified: false
+    upvotes: 8
+  - id: c004
+    author: nfounder
+    date: 2026-01-16T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      The clearest signal is frequency and depth: they are in Wix daily, and their usage has
+      expanded beyond the initial use case. They consistently have a website that makes the business
+      look legitimate and professional, and they have started leting customers book appointments,
+      buy products, or contact them through the site. When someone asks how they manage their
+      workflow, Wix is the first thing they mention.
+    verified: false
+    upvotes: 0

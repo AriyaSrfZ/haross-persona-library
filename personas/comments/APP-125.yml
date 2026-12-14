@@ -1,0 +1,53 @@
+persona_pid: APP-125
+persona_name: The Linear Product Manager
+persona_file: apps/linear-product-manager.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-02T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      It clicked during a real work moment. As a product manager, they had long struggled with
+      projects and initiatives that don't roll up into a clear roadmap view for non-engineers, and
+      Linear handled it in a way that made the old approach feel absurd. That single interaction
+      proved the tool understood their actual workflow, not just a generic version of it.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: bensells
+    date: 2025-10-25T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When I'm remaining issues, notices one project has 8 issues with no, I want to maintain a
+      roadmap that connects initiatives to the issues being shipped, so I can prioritize work across
+      multiple teams without losing cross-team dependencies.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2025-10-29T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      When things are working, you see them maintaining a roadmap that connects initiatives to the
+      issues being shipped without hesitation — it has become routine, not effortful. They are
+      actively prioritizing work across multiple teams without losing cross-team dependencies, and
+      they reference Linear in conversations with teammates as the way things get done. Their usage
+      is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 13
+  - id: c004
+    author: k8s-nerd
+    date: 2025-12-26T00:00:00.000Z
+    type: context
+    field: worldview
+    content: >-
+      Churn starts the day they build a workaround for projects and initiatives that don't roll up
+      into a clear roadmap view for non-engineers. Workarounds are tolerable for a quarter — after
+      that, they become proof that Linear does not understand the use case. Given their belief that
+      the best project management tool is the one engineers actually update without being asked, a
+      persistent gap here is existential for the relationship.
+    verified: true
+    upvotes: 0

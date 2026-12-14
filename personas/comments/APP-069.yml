@@ -1,0 +1,52 @@
+persona_pid: APP-069
+persona_name: The Retool Internal Tools Developer
+persona_file: apps/retool-primary-user.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-09T00:00:00.000Z
+    type: correct
+    field: scenario
+    content: >-
+      When the product delivers, a full-stack or backend developer can build internal tools fast
+      enough that it doesn't feel like a second job as a matter of course. The problems they used to
+      face — especially retool queries that are fast in development and slow in production on real
+      data volumes — have been replaced by a workflow where giving non-technical teammates real
+      access to data without teaching them SQL is the default, not the aspiration.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: danfigma
+    date: 2025-11-12T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      To use Retool as the central system that lets them build internal tools fast enough that it
+      doesn't feel like a second job. As a full-stack or backend developer, their deeper intention
+      is giving non-technical teammates real access to data without teaching them SQL.
+    verified: true
+    upvotes: 3
+  - id: c003
+    author: alex-supp
+    date: 2025-11-18T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When I'm succesing team needs a tool to look up customer, I want to build internal tools fast
+      enough that it doesn't feel like a second job, so I can stop worrying about retool queries
+      that are fast in development and slow in and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: nfounder
+    date: 2025-12-18T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      It clicked during a real work moment. As a full-stack or backend developer, they had long
+      struggled with retool queries that are fast in development and slow in production on real data
+      volumes, and Retool handled it in a way that made the old approach feel absurd. That single
+      interaction proved the tool understood their actual workflow, not just a generic version of
+      it.
+    verified: true
+    upvotes: 0

@@ -1,0 +1,82 @@
+persona_pid: APP-084
+persona_name: The Todoist GTD Practitioner
+persona_file: apps/todoist-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-16T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      The aha moment happened the first time they used Todoist and discovered they no longer had to
+      deal with the recurring pattern of falling behind on reviews, letting the inbox pile up, and
+      losing trust in the system — then rebuilding. What used to require manual workarounds suddenly
+      had a direct solution. That was the moment Todoist stopped being another tool and became
+      essential infrastructure.
+    verified: true
+    upvotes: 5
+  - id: c002
+    author: nfounder
+    date: 2025-11-15T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      The evaluation of alternatives begins when natural language input that almost always works but
+      occasionally misfires in ways that silently create a task with the wrong date or project
+      intersects with a high-stakes moment in their workflow. They fundamentally believe that a
+      trusted system is the only thing standing between their commitments and their anxiety. If
+      Todoist fails them at exactly the wrong time — when the pressure around the recurring pattern
+      of falling behind on reviews, is highest — the trust damage is difficult to repair.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2025-12-05T00:00:00.000Z
+    type: context
+    field: context
+    content: >-
+      When I'm iteming that were captured throughout the week — some, I want to capture every
+      commitment so nothing lives in their head instead of the system, so I can review and
+      prioritize tasks across all contexts without it taking more than 15 minutes.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: agile-mj
+    date: 2025-12-28T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      To use Todoist as the central system that lets them capture every commitment so nothing lives
+      in their head instead of the system. As a knowledge worker — often a project manager,
+      consultant, writer, or developer —, their deeper intention is reviewing and prioritize tasks
+      across all contexts without it taking more than 15 minutes.
+    verified: false
+    upvotes: 9
+  - id: c005
+    author: emmaT-data
+    date: 2026-01-15T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      When the product delivers, a knowledge worker — often a project manager, consultant, writer,
+      or developer — can capture every commitment so nothing lives in their head instead of the
+      system as a matter of course. The problems they used to face — especially the recurring
+      pattern of falling behind on reviews, letting the inbox pile up, and losing trust in the
+      system — then rebuilding — have been replaced by a workflow where reviewing and prioritize
+      tasks across all contexts without it taking more than 15 minutes is the default, not the
+      aspiration.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: danfigma
+    date: 2026-01-26T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When things are working, you see them capturing every commitment so nothing lives in their
+      head instead of the system without hesitation — it has become routine, not effortful. They are
+      actively reviewing and prioritize tasks across all contexts without it taking more than 15
+      minutes, and they reference Todoist in conversations with teammates as the way things get
+      done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 12

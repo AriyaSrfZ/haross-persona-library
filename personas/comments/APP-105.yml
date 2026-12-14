@@ -1,0 +1,53 @@
+persona_pid: APP-105
+persona_name: The Whimsical Fast Diagrammer
+persona_file: apps/whimsical-primary-user.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-05T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      When I'm needing to show the proposed user flow for a, I want to get a flow or wireframe out
+      of their head and onto a shareable canvas in under 15 minutes, so I can collaborate on
+      diagrams without a tool learning curve for the other person.
+    verified: false
+    upvotes: 9
+  - id: c002
+    author: priya-growth
+    date: 2025-10-17T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      To use Whimsical as the central system that lets them get a flow or wireframe out of their
+      head and onto a shareable canvas in under 15 minutes. As a product manager, designer, or
+      engineer, their deeper intention is collaborating on diagrams without a tool learning curve
+      for the other person.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2025-10-19T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      The aha moment happened the first time they used Whimsical and discovered they no longer had
+      to deal with whimsical's depth ceiling for complex system architecture or highly detailed
+      wireframes. What used to require manual workarounds suddenly had a direct solution. That was
+      the moment Whimsical stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: tqa-rachel
+    date: 2026-01-23T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When the product delivers, a product manager, designer, or engineer can get a flow or
+      wireframe out of their head and onto a shareable canvas in under 15 minutes as a matter of
+      course. The problems they used to face — especially whimsical's depth ceiling for complex
+      system architecture or highly detailed wireframes — have been replaced by a workflow where
+      collaborating on diagrams without a tool learning curve for the other person is the default,
+      not the aspiration.
+    verified: false
+    upvotes: 7

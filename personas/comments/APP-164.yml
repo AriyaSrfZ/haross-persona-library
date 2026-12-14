@@ -1,0 +1,57 @@
+persona_pid: APP-164
+persona_name: The Perplexity Research Analyst
+persona_file: apps/perplexity-researcher.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-17T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose
+      Perplexity because it was supposed to prevent exactly this: citations sometimes point to
+      sources that don't actually support the specific claim. When that keeps happening, and their
+      core belief that research quality is limited by the speed of information access — faster
+      access means more time for analysis is violated repeatedly, the switching cost starts to look
+      like an investment rather than a barrier.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-11-02T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      Success looks like a research analyst, journalist, consultant, or knowledge worker who no
+      longer thinks about the tool itself. Getting comprehensive, cited answers to complex research
+      questions in minutes instead of hours has become part of their natural rhythm, and they have
+      started verifying claims by checking the source citations directly — a sign the product has
+      graduated from experiment to infrastructure. You would also notice them onboarding others into
+      Perplexity, which is the strongest signal of all.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: bensells
+    date: 2025-11-14T00:00:00.000Z
+    type: context
+    field: composability
+    content: >-
+      When I'm preparing a competitive analysis for a client in the fintech space, I want to get
+      comprehensive, cited answers to complex research questions in minutes instead of hours, so I
+      can stop worrying about citations sometimes point to sources that don't actually support the
+      and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: apisara
+    date: 2025-12-12T00:00:00.000Z
+    type: edge-case
+    field: intention
+    content: >-
+      They had tried to get comprehensive, cited answers to complex research questions in minutes
+      instead of hours with other tools before, but every alternative still left them dealing with
+      citations sometimes point to sources that don't actually support the specific claim. The first
+      time Perplexity handled that scenario cleanly, they understood the difference between a tool
+      that technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0

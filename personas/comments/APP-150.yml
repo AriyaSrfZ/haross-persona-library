@@ -1,0 +1,41 @@
+persona_pid: APP-150
+persona_name: The Descript Content Creator
+persona_file: apps/descript-video-editor.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-10-15T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      They had tried to edit video and audio by editing the transcript — cut a sentence, cut the
+      video with other tools before, but every alternative still left them dealing with transcript
+      accuracy drops with multiple speakers, accents, or technical jargon. The first time Descript
+      handled that scenario cleanly, they understood the difference between a tool that technically
+      works and a tool that actually fits. That distinction was the aha moment.
+    verified: true
+    upvotes: 2
+  - id: c002
+    author: danfigma
+    date: 2025-10-26T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When I'm recording a 45-minute interview, I want to edit video and audio by editing the
+      transcript — cut a sentence, cut the video, so I can remove filler words, long pauses, and
+      verbal tics automatically.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: priya-growth
+    date: 2025-12-14T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      When things are working, you see them editing video and audio by editing the transcript — cut
+      a sentence, cut the video without hesitation — it has become routine, not effortful. They are
+      actively removing filler words, long pauses, and verbal tics automatically, and they reference
+      Descript in conversations with teammates as the way things get done. Their usage is consistent
+      and expanding into adjacent workflows.
+    verified: true
+    upvotes: 1

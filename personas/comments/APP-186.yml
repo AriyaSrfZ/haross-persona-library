@@ -1,0 +1,57 @@
+persona_pid: APP-186
+persona_name: The Sanity Content Architect
+persona_file: apps/sanity-content-architect.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-11-19T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when customizing
+      the Studio deeply requires significant React knowledge, raising the bar for non-senior
+      developers happens for the third time in a month and nothing has improved. Their worldview is
+      clear: content is data — and like data, it should be modeled, validated, and queried with
+      precision. When Sanity violates that principle repeatedly, they start evaluating alternatives
+      not out of curiosity but out of necessity.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2025-12-09T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      Success looks like a developer or content architect who no longer thinks about the tool
+      itself. Designing content models that separate content from presentation for multi-channel
+      delivery has become part of their natural rhythm, and they have started building a custom
+      Sanity Studio that matches the content team's workflow and mental model — a sign the product
+      has graduated from experiment to infrastructure. You would also notice them onboarding others
+      into Sanity, which is the strongest signal of all.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2026-01-01T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm needing to publish articles to their website, mobile app, I want to design content
+      models that separate content from presentation for multi-channel delivery, so I can stop
+      worrying about customizing the Studio deeply requires significant React knowledge, raising the
+      and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: k8s-nerd
+    date: 2026-02-15T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Sanity unprompted to build a custom Sanity Studio that matches the content team's workflow and
+      mental model. Before that, customizing the Studio deeply requires significant React knowledge,
+      raising the bar for non-senior developers was just accepted as normal. Seeing the tool
+      eliminate that friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,67 @@
+persona_pid: APP-012
+persona_name: The Clerk Authentication Developer
+persona_file: apps/clerk-primary-user.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-10-01T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      To use Clerk as the central system that lets them ship complete, secure authentication in a
+      day instead of a sprint. As a full-stack developer or indie hacker building a SaaS product,
+      their deeper intention is supporting every auth method a user might expect — social, magic
+      link, passkey, password.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: devmarques
+    date: 2025-12-29T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      When I'm bootstrapping a new SaaS product, I want to ship complete, secure authentication in a
+      day instead of a sprint, so I can stop worrying about customization limits on the pre-built
+      components when a specific design and focus on the work that matters.
+    verified: false
+    upvotes: 4
+  - id: c003
+    author: kiran-ops
+    date: 2026-01-09T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      They remember exactly when it happened — trying to ship complete, secure authentication in a
+      day instead of a sprint while fighting customization limits on the pre-built components when a
+      specific design requirement falls outside what the UI can express. Clerk resolved both
+      tensions at once. From that point on, the question shifted from "should we keep using this?"
+      to "how do we build more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: alex-supp
+    date: 2026-01-21T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      You know it is working when they stop looking for alternatives. As a full-stack developer or
+      indie hacker building a SaaS product, the proof is in behavior: they ship complete, secure
+      authentication in a day instead of a sprint on a predictable cadence, and they have configured
+      Clerk to help with supporting every auth method a user might expect — social, magic link,
+      passkey, password. Their investment in the tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 5
+  - id: c005
+    author: emmaT-data
+    date: 2026-02-13T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      When the product delivers, a full-stack developer or indie hacker building a SaaS product can
+      ship complete, secure authentication in a day instead of a sprint as a matter of course. The
+      problems they used to face — especially customization limits on the pre-built components when
+      a specific design requirement falls outside what the UI can express — have been replaced by a
+      workflow where supporting every auth method a user might expect — social, magic link, passkey,
+      password is the default, not the aspiration.
+    verified: false
+    upvotes: 0

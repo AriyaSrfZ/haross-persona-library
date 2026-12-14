@@ -1,0 +1,56 @@
+persona_pid: APP-190
+persona_name: The Rive Interactive Animation Designer
+persona_file: apps/rive-interactive-designer.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-12-23T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      When things are working, you see them designing animations with state machines that transition
+      between states based on user input or data without hesitation — it has become routine, not
+      effortful. They are actively creating lightweight animated assets that perform well on mobile
+      devices and low-powered hardware, and they reference Rive in conversations with teammates as
+      the way things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: bensells
+    date: 2026-01-09T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when the state
+      machine editor has a learning curve, especially for designers coming from timeline-based tools
+      happens for the third time in a month and nothing has improved. Their worldview is clear:
+      static UI is dead — every meaningful interaction should have a visual response that makes it
+      feel real. When Rive violates that principle repeatedly, they start evaluating alternatives
+      not out of curiosity but out of necessity.
+    verified: true
+    upvotes: 12
+  - id: c003
+    author: sarah-cx
+    date: 2026-02-10T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      Before Rive, the state machine editor has a learning curve, especially for designers coming
+      from timeline-based tools was a recurring problem that a motion designer or creative developer
+      simply absorbed as a cost of the job. The turning point came during a routine workflow: they
+      realized Rive could let them design animations with state machines that transition between
+      states based on user input or data, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: freelance-dani
+    date: 2026-02-13T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      When I'm creating a download button animation in Rive: idle state, I want to design animations
+      with state machines that transition between states based on user input or data, so I can
+      create lightweight animated assets that perform well on mobile devices and low-powered
+      hardware.
+    verified: false
+    upvotes: 0

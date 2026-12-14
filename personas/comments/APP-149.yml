@@ -1,0 +1,55 @@
+persona_pid: APP-149
+persona_name: The Substack Independent Publisher
+persona_file: apps/substack-publisher.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-09T00:00:00.000Z
+    type: context
+    field: composability
+    content: >-
+      They will leave when limited design customization makes every Substack look the same becomes
+      the norm rather than the exception. As a writer, journalist, or subject-matter expert who
+      believes that the best distribution channel is the one you own — your email list is your most
+      valuable asset, they have zero patience for tools that create more problems than they solve.
+      The trigger is specific: the recommendation algorithm is opaque — why some posts get
+      recommended and others don't is unclear, combined with no sign that the product team is
+      addressing it.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: kiran-ops
+    date: 2025-12-27T00:00:00.000Z
+    type: edge-case
+    field: context
+    content: >-
+      The realization came at scale. When it was just them, the friction of limited design
+      customization makes every Substack look the same was manageable. But once the team grew and
+      the stakes increased, Substack was the only thing preventing the process from collapsing. That
+      was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2026-01-04T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      The clearest signal is frequency and depth: they are in Substack daily, and their usage has
+      expanded beyond the initial use case. They consistently grow the free subscriber base as a
+      funnel for paid conversions, and they have started converting enough free subscribers to paid
+      to make the newsletter their primary income. When someone asks how they manage their workflow,
+      Substack is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: priya-growth
+    date: 2026-02-10T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When I'm publishing a long-form piece on a controversial topic in, I want to grow the free
+      subscriber base as a funnel for paid conversions, so I can maintain a consistent publishing
+      schedule that keeps the audience engaged.
+    verified: false
+    upvotes: 0

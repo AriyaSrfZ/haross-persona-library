@@ -1,0 +1,52 @@
+persona_pid: APP-107
+persona_name: The Toggl Self-Tracker
+persona_file: apps/toggl-primary-user.md
+comments:
+  - id: c001
+    author: k8s-nerd
+    date: 2025-10-02T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      To use Toggl as the central system that lets them know where their time actually goes — not
+      where they intend it to go. As a freelancer, consultant, or productivity-conscious knowledge
+      worker, their deeper intention is tracking billable hours accurately enough that invoices are
+      defensible.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2026-01-22T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      When I'm a UX consultant, I want to know where their time actually goes — not where they
+      intend it to go, so I can track billable hours accurately enough that invoices are defensible.
+    verified: false
+    upvotes: 5
+  - id: c003
+    author: alex-supp
+    date: 2026-01-26T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When Toggl is working well for them, knowing where their time actually goes — not where they
+      intend it to go becomes second nature rather than a struggle. The frustration of forgetting to
+      start and stop the timer — leading to reconstructed time entries that are less accurate than
+      actual tracking is no longer part of their daily experience, and they can focus on tracking
+      billable hours accurately enough that invoices are defensible.
+    verified: false
+    upvotes: 13
+  - id: c004
+    author: sarah-cx
+    date: 2026-01-30T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      The realization came at scale. When it was just them, the friction of forgetting to start and
+      stop the timer — leading to reconstructed time entries that are less accurate than actual
+      tracking was manageable. But once the team grew and the stakes increased, Toggl was the only
+      thing preventing the process from collapsing. That was when it went from "nice to have" to
+      non-negotiable.
+    verified: false
+    upvotes: 6

@@ -1,0 +1,52 @@
+persona_pid: APP-059
+persona_name: The Photoshop Production Designer
+persona_file: apps/photoshop-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-11-08T00:00:00.000Z
+    type: correct
+    field: worldview
+    content: >-
+      To use Photoshop as the central system that lets them deliver client-ready files that match
+      the brief, on time, at the right specs. As a graphic designer — in-house or agency —, their
+      deeper intention is working fast enough that revisions don't eat into their margin.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: tqa-rachel
+    date: 2025-12-05T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      When Photoshop is working well for them, delivering client-ready files that match the brief,
+      on time, at the right specs becomes second nature rather than a struggle. The frustration of
+      performance on large files — the spinning beach ball is a character in their working life is
+      no longer part of their daily experience, and they can focus on working fast enough that
+      revisions don't eat into their margin.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2026-01-06T00:00:00.000Z
+    type: context
+    field: context
+    content: >-
+      They had tried to deliver client-ready files that match the brief, on time, at the right specs
+      with other tools before, but every alternative still left them dealing with performance on
+      large files — the spinning beach ball is a character in their working life. The first time
+      Photoshop handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: modcarlos
+    date: 2026-02-02T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      When I'm cascading through 14 text layers, I want to deliver client-ready files that match the
+      brief, on time, at the right specs, so I can work fast enough that revisions don't eat into
+      their margin.
+    verified: false
+    upvotes: 0

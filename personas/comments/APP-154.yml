@@ -1,0 +1,55 @@
+persona_pid: APP-154
+persona_name: The Fly.io Edge Deployer
+persona_file: apps/flyio-devops.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-10-03T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when stateful
+      workloads at the edge (databases, volumes) have limitations that aren't always clear until
+      production happens for the third time in a month and nothing has improved. Their worldview is
+      clear: users don't care about your architecture — they care about latency, and latency is
+      physics. When Fly.io violates that principle repeatedly, they start evaluating alternatives
+      not out of curiosity but out of necessity.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: k8s-nerd
+    date: 2025-10-11T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When things are working, you see them deploying applications to multiple regions with a single
+      command without hesitation — it has become routine, not effortful. They are actively running
+      stateful workloads (databases, caches) at the edge, not just stateless functions, and they
+      reference Fly.io in conversations with teammates as the way things get done. Their usage is
+      consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: alex-supp
+    date: 2025-12-18T00:00:00.000Z
+    type: correct
+    field: intention
+    content: >-
+      When I'm deploying a real-time collaboration app to Fly.io across 6, I want to deploy
+      applications to multiple regions with a single command, so I can run stateful workloads
+      (databases, caches) at the edge, not just stateless functions.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: morganwrites
+    date: 2026-02-07T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      The aha moment happened the first time they used Fly.io and discovered they no longer had to
+      deal with stateful workloads at the edge (databases, volumes) have limitations that aren't
+      always clear until production. What used to require manual workarounds suddenly had a direct
+      solution. That was the moment Fly.io stopped being another tool and became essential
+      infrastructure.
+    verified: false
+    upvotes: 5

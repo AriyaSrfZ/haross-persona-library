@@ -1,0 +1,66 @@
+persona_pid: APP-062
+persona_name: The PostHog Product Engineer
+persona_file: apps/posthog-primary-user.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-11-28T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      To use PostHog as the central system that lets them understand how users are actually using
+      the product, not how the team assumes they are. As a product engineer or full-stack developer,
+      their deeper intention is shipping features behind flags and roll them out with confidence
+      based on usage data.
+    verified: false
+    upvotes: 9
+  - id: c002
+    author: modcarlos
+    date: 2025-12-29T00:00:00.000Z
+    type: edge-case
+    field: goals
+    content: >-
+      When PostHog is working well for them, understanding how users are actually using the product,
+      not how the team assumes they are becomes second nature rather than a struggle. The
+      frustration of event schemas that drift because different engineers instrument things
+      differently is no longer part of their daily experience, and they can focus on shipping
+      features behind flags and roll them out with confidence based on usage data.
+    verified: true
+    upvotes: 3
+  - id: c003
+    author: danfigma
+    date: 2025-12-29T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      It clicked during a real work moment. As a product engineer or full-stack developer, they had
+      long struggled with event schemas that drift because different engineers instrument things
+      differently, and PostHog handled it in a way that made the old approach feel absurd. That
+      single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: false
+    upvotes: 8
+  - id: c004
+    author: agile-mj
+    date: 2026-01-21T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      When I'm two weeks in, I want to understand how users are actually using the product, not how
+      the team assumes they are, so I can ship features behind flags and roll them out with
+      confidence based on usage data.
+    verified: false
+    upvotes: 6
+  - id: c005
+    author: jmartinez42
+    date: 2026-02-08T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      When things are working, you see them understanding how users are actually using the product,
+      not how the team assumes they are without hesitation — it has become routine, not effortful.
+      They are actively shipping features behind flags and roll them out with confidence based on
+      usage data, and they reference PostHog in conversations with teammates as the way things get
+      done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0

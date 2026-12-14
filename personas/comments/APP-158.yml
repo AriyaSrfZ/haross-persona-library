@@ -1,0 +1,56 @@
+persona_pid: APP-158
+persona_name: The Typeform Survey Designer
+persona_file: apps/typeform-researcher.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-06T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When I'm running a post-onboarding survey for a SaaS product, I want to design surveys with
+      70%+ completion rates by making the experience engaging and respectful of time, so I can use
+      conditional logic to personalize the survey path based on previous answers.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: jmartinez42
+    date: 2025-10-11T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      When things are working, you see them designing surveys with 70%+ completion rates by making
+      the experience engaging and respectful of time without hesitation — it has become routine, not
+      effortful. They are actively using conditional logic to personalize the survey path based on
+      previous answers, and they reference Typeform in conversations with teammates as the way
+      things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2026-01-06T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Typeform unprompted to use conditional logic to personalize the survey path based on previous
+      answers. Before that, advanced logic and branching becomes complex to manage and test as
+      surveys grow was just accepted as normal. Seeing the tool eliminate that friction for someone
+      else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: k8s-nerd
+    date: 2026-01-21T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      They will leave when advanced logic and branching becomes complex to manage and test as
+      surveys grow becomes the norm rather than the exception. As an UX researcher, product manager,
+      or marketer who believes that a survey is a conversation — if you wouldn't ask it that way in
+      person, don't ask it that way in a form, they have zero patience for tools that create more
+      problems than they solve. The trigger is specific: the pricing model charges for responses,
+      which makes large-scale surveys expensive, combined with no sign that the product team is
+      addressing it.
+    verified: false
+    upvotes: 15

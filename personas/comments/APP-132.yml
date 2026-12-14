@@ -1,0 +1,55 @@
+persona_pid: APP-132
+persona_name: The Mixpanel Product Analyst
+persona_file: apps/mixpanel-product-analyst.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-02T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      It clicked during a real work moment. As a product analyst or data analyst embedded, they had
+      long struggled with event naming inconsistencies from different engineering teams that make
+      data unreliable, and Mixpanel handled it in a way that made the old approach feel absurd. That
+      single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-11-09T00:00:00.000Z
+    type: context
+    field: aha_moment
+    content: >-
+      When I'm onboarding become weekly active users within 30 days, I want to build funnels that
+      accurately capture user journeys from signup to activation to retention, so I can create
+      retention analyses that identify which behaviors predict long-term engagement.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: bensells
+    date: 2026-02-11T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      When things are working, you see them building funnels that accurately capture user journeys
+      from signup to activation to retention without hesitation — it has become routine, not
+      effortful. They are actively creating retention analyses that identify which behaviors predict
+      long-term engagement, and they reference Mixpanel in conversations with teammates as the way
+      things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: true
+    upvotes: 1
+  - id: c004
+    author: jmartinez42
+    date: 2026-02-13T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Mixpanel
+      because it was supposed to prevent exactly this: event naming inconsistencies from different
+      engineering teams that make data unreliable. When that keeps happening, and their core belief
+      that data without context is just numbers — the analyst's job is to turn data into a story is
+      violated repeatedly, the switching cost starts to look like an investment rather than a
+      barrier.
+    verified: false
+    upvotes: 0

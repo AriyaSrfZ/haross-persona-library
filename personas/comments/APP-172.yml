@@ -1,0 +1,41 @@
+persona_pid: APP-172
+persona_name: The Midjourney Visual Creator
+persona_file: apps/midjourney-creative.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2025-11-04T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Midjourney unprompted to develop consistent visual styles across multiple generations using
+      style references and parameters. Before that, consistent brand characters and specific product
+      representations are still unreliable was just accepted as normal. Seeing the tool eliminate
+      that friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: kiran-ops
+    date: 2025-11-22T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      When I'm needing hero images for their new landing page, I want to generate production-ready
+      visual assets for marketing, presentations, and product design, so I can develop consistent
+      visual styles across multiple generations using style references and parameters.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: sarah-cx
+    date: 2026-01-29T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      When things are working, you see them generating production-ready visual assets for marketing,
+      presentations, and product design without hesitation — it has become routine, not effortful.
+      They are actively developing consistent visual styles across multiple generations using style
+      references and parameters, and they reference Midjourney in conversations with teammates as
+      the way things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0

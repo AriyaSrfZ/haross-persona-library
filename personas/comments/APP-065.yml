@@ -1,0 +1,66 @@
+persona_pid: APP-065
+persona_name: The Ramp Finance Manager
+persona_file: apps/ramp-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-20T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      To use Ramp as the central system that lets them close the books faster by eliminating the
+      expense report chase. As a finance manager, controller, or CFO, their deeper intention is
+      controlling spend proactively with card limits rather than reactively with reimbursements.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: agile-mj
+    date: 2025-10-27T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      The realization came at scale. When it was just them, the friction of employees who use
+      personal cards for expenses that should go on Ramp — the system only works if everyone uses it
+      was manageable. But once the team grew and the stakes increased, Ramp was the only thing
+      preventing the process from collapsing. That was when it went from "nice to have" to
+      non-negotiable.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: jmartinez42
+    date: 2025-11-18T00:00:00.000Z
+    type: context
+    field: jtbd
+    content: >-
+      Success looks like a finance manager, controller, or CFO who no longer thinks about the tool
+      itself. Closing the books faster by eliminating the expense report chase has become part of
+      their natural rhythm, and they have started controlling spend proactively with card limits
+      rather than reactively with reimbursements — a sign the product has graduated from experiment
+      to infrastructure. You would also notice them onboarding others into Ramp, which is the
+      strongest signal of all.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: bensells
+    date: 2025-11-28T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When I'm needing to reconcile 847 transactions from last month, I want to close the books
+      faster by eliminating the expense report chase, so I can stop worrying about employees who use
+      personal cards for expenses that should go and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: freelance-dani
+    date: 2025-12-13T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When Ramp is working well for them, closing the books faster by eliminating the expense report
+      chase becomes second nature rather than a struggle. The frustration of employees who use
+      personal cards for expenses that should go on Ramp — the system only works if everyone uses it
+      is no longer part of their daily experience, and they can focus on controlling spend
+      proactively with card limits rather than reactively with reimbursements.
+    verified: false
+    upvotes: 0

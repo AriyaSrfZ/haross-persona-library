@@ -1,0 +1,56 @@
+persona_pid: APP-168
+persona_name: The Coda Doc Builder
+persona_file: apps/coda-team-builder.md
+comments:
+  - id: c001
+    author: liu-design
+    date: 2025-10-04T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      Success looks like a team lead, ops manager, or product manager who no longer thinks about the
+      tool itself. Building interactive docs with tables, buttons, and automations that the team
+      uses as operational tools has become part of their natural rhythm, and they have started
+      automating recurring workflows (standup summaries, status rollups, deadline reminders) within
+      the doc — a sign the product has graduated from experiment to infrastructure. You would also
+      notice them onboarding others into Coda, which is the strongest signal of all.
+    verified: false
+    upvotes: 11
+  - id: c002
+    author: k8s-nerd
+    date: 2025-10-10T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      The aha moment happened the first time they used Coda and discovered they no longer had to
+      deal with formula complexity escalates quickly — what starts as a simple lookup becomes a
+      nested formula chain. What used to require manual workarounds suddenly had a direct solution.
+      That was the moment Coda stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: kiran-ops
+    date: 2026-01-05T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      When I'm building a sprint planning doc in Coda: a table, I want to build interactive docs
+      with tables, buttons, and automations that the team uses as operational tools, so I can stop
+      worrying about formula complexity escalates quickly — what starts as a simple and focus on the
+      work that matters.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: jmartinez42
+    date: 2026-01-10T00:00:00.000Z
+    type: edge-case
+    field: goals
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when formula
+      complexity escalates quickly — what starts as a simple lookup becomes a nested formula chain
+      happens for the third time in a month and nothing has improved. Their worldview is clear: the
+      best team tool is the one embedded in the workflow — not a separate app the team has to visit.
+      When Coda violates that principle repeatedly, they start evaluating alternatives not out of
+      curiosity but out of necessity.
+    verified: false
+    upvotes: 1

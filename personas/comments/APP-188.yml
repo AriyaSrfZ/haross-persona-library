@@ -1,0 +1,55 @@
+persona_pid: APP-188
+persona_name: The Hex Collaborative Data Analyst
+persona_file: apps/hex-data-analyst.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2025-10-04T00:00:00.000Z
+    type: correct
+    field: identity
+    content: >-
+      It clicked during a real work moment. As a data analyst or analytics engineer, they had long
+      struggled with performance on large datasets can slow down, especially with complex Python
+      operations, and Hex handled it in a way that made the old approach feel absurd. That single
+      interaction proved the tool understood their actual workflow, not just a generic version of
+      it.
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: jmartinez42
+    date: 2026-01-20T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      When I'm marketing team asks, I want to write SQL and Python in the same analysis environment
+      without context-switching, so I can stop worrying about performance on large datasets can slow
+      down, especially with complex and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: tqa-rachel
+    date: 2026-01-28T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      You know it is working when they stop looking for alternatives. As a data analyst or analytics
+      engineer, the proof is in behavior: they write SQL and Python in the same analysis environment
+      without context-switching on a predictable cadence, and they have configured Hex to help with
+      building interactive data apps that non-technical stakeholders can explore on their own. Their
+      investment in the tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: modcarlos
+    date: 2026-02-09T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      The evaluation of alternatives begins when the transition from notebook-style analysis to
+      published data app requires rethinking the structure intersects with a high-stakes moment in
+      their workflow. They fundamentally believe that data analysis shouldn't require 4 tools — the
+      same environment should support exploration, transformation, visualization, and sharing. If
+      Hex fails them at exactly the wrong time — when the pressure around performance on large
+      datasets can slow down, especially is highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 12

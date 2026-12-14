@@ -1,0 +1,54 @@
+persona_pid: APP-090
+persona_name: The Wix First-Time Website Owner
+persona_file: apps/wix-primary-user.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-10-22T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      To use Wix as the central system that lets them have a website that looks professional and
+      represents their business correctly. As a small business owner, freelancer, event organizer,
+      or individual, their deeper intention is making updates themselves without asking anyone for
+      help.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2025-11-23T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      When I'm in Wix Editor, I want to have a website that looks professional and represents their
+      business correctly, so I can stop worrying about mobile responsiveness that requires separate
+      mobile editing and doesn't always and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2026-01-13T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      When the product delivers, a small business owner, freelancer, event organizer, or individual
+      can have a website that looks professional and represents their business correctly as a matter
+      of course. The problems they used to face — especially mobile responsiveness that requires
+      separate mobile editing and doesn't always match the desktop layout they designed — have been
+      replaced by a workflow where making updates themselves without asking anyone for help is the
+      default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: devmarques
+    date: 2026-02-09T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      It clicked during a real work moment. As a small business owner, freelancer, event organizer,
+      or individual, they had long struggled with mobile responsiveness that requires separate
+      mobile editing and doesn't always match the desktop layout they designed, and Wix handled it
+      in a way that made the old approach feel absurd. That single interaction proved the tool
+      understood their actual workflow, not just a generic version of it.
+    verified: false
+    upvotes: 1

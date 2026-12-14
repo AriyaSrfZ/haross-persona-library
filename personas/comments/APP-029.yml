@@ -1,0 +1,79 @@
+persona_pid: APP-029
+persona_name: The Figma Product Designer
+persona_file: apps/figma-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-01T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When Figma is working well for them, moving from concept to spec without losing fidelity at
+      each stage becomes second nature rather than a struggle. The frustration of engineers who
+      don't use dev mode and ask questions already answered in the spec is no longer part of their
+      daily experience, and they can focus on maintaining a component library that doesn't become a
+      maintenance burden.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-10-10T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      When I'm two days from a design review for a new feature, I want to move from concept to spec
+      without losing fidelity at each stage, so I can stop worrying about engineers who don't use
+      dev mode and ask questions already and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2025-11-16T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Figma
+      because it was supposed to prevent exactly this: engineers who don't use dev mode and ask
+      questions already answered in the spec. When that keeps happening, and their core belief that
+      design is a conversation, not a deliverable — but it needs structure to be useful is violated
+      repeatedly, the switching cost starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: modcarlos
+    date: 2025-12-02T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      To use Figma as the central system that lets them move from concept to spec without losing
+      fidelity at each stage. As a mid-to-senior product designer, their deeper intention is
+      maintaining a component library that doesn't become a maintenance burden.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: kiran-ops
+    date: 2025-12-13T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      Before Figma, engineers who don't use dev mode and ask questions already answered in the spec
+      was a recurring problem that a mid-to-senior product designer simply absorbed as a cost of the
+      job. The turning point came during a routine workflow: they realized Figma could let them move
+      from concept to spec without losing fidelity at each stage, and that changed how they
+      approached the entire process.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: apisara
+    date: 2025-12-16T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      Success looks like a mid-to-senior product designer who no longer thinks about the tool
+      itself. Moving from concept to spec without losing fidelity at each stage has become part of
+      their natural rhythm, and they have started maintaining a component library that doesn't
+      become a maintenance burden — a sign the product has graduated from experiment to
+      infrastructure. You would also notice them onboarding others into Figma, which is the
+      strongest signal of all.
+    verified: false
+    upvotes: 9

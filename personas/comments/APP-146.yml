@@ -1,0 +1,54 @@
+persona_pid: APP-146
+persona_name: The Framer Motion Designer
+persona_file: apps/framer-motion-designer.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-21T00:00:00.000Z
+    type: correct
+    field: goals
+    content: >-
+      It clicked during a real work moment. As a product designer or motion designer, they had long
+      struggled with the CMS and SEO capabilities lag behind Webflow for content-heavy sites, and
+      Framer handled it in a way that made the old approach feel absurd. That single interaction
+      proved the tool understood their actual workflow, not just a generic version of it.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-11-04T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      When I'm landing page that, I want to design and prototype complex animations and transitions
+      that developers would struggle to implement from specs, so I can stop worrying about the CMS
+      and SEO capabilities lag behind Webflow for content-heavy and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2026-01-09T00:00:00.000Z
+    type: context
+    field: aha_moment
+    content: >-
+      Success looks like a product designer or motion designer who no longer thinks about the tool
+      itself. Designing and prototype complex animations and transitions that developers would
+      struggle to implement from specs has become part of their natural rhythm, and they have
+      started shipping production websites where the motion design survives the design-to-code
+      translation — a sign the product has graduated from experiment to infrastructure. You would
+      also notice them onboarding others into Framer, which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: apisara
+    date: 2026-01-29T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Framer
+      because it was supposed to prevent exactly this: the CMS and SEO capabilities lag behind
+      Webflow for content-heavy sites. When that keeps happening, and their core belief that motion
+      is meaning — how something moves communicates as much as how it looks is violated repeatedly,
+      the switching cost starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0

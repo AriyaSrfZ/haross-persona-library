@@ -1,0 +1,83 @@
+persona_pid: APP-018
+persona_name: The Cursor AI-Native Developer
+persona_file: apps/cursor-primary-user.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-11-01T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Cursor unprompted to use AI to handle the mechanical parts of coding so they can focus on the
+      architectural decisions. Before that, suggestions that are confident and wrong — especially
+      when they're wrong in subtle ways was just accepted as normal. Seeing the tool eliminate that
+      friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: modcarlos
+    date: 2025-12-21T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      To use Cursor as the central system that lets them move through unfamiliar codebases at a
+      speed that would have been impossible before. As a software developer, their deeper intention
+      is using AI to handle the mechanical parts of coding so they can focus on the architectural
+      decisions.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: kiran-ops
+    date: 2026-01-01T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      Success looks like a software developer who no longer thinks about the tool itself. Moving
+      through unfamiliar codebases at a speed that would have been impossible before has become part
+      of their natural rhythm, and they have started using AI to handle the mechanical parts of
+      coding so they can focus on the architectural decisions — a sign the product has graduated
+      from experiment to infrastructure. You would also notice them onboarding others into Cursor,
+      which is the strongest signal of all.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: nfounder
+    date: 2026-01-02T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      When I'm onboarding to a new codebase — a 150k-line Python monolith they've never, I want to
+      move through unfamiliar codebases at a speed that would have been impossible before, so I can
+      stop worrying about suggestions that are confident and wrong — especially when they're and
+      focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c005
+    author: bensells
+    date: 2026-01-20T00:00:00.000Z
+    type: correct
+    field: jtbd
+    content: >-
+      They will leave when suggestions that are confident and wrong — especially when they're wrong
+      in subtle ways becomes the norm rather than the exception. As a software developer who
+      believes that AI coding assistance is a skill, not just a feature — learning to use it well
+      takes months, they have zero patience for tools that create more problems than they solve. The
+      trigger is specific: context windows that don't understand the full codebase structure when
+      that context would change the suggestion, combined with no sign that the product team is
+      addressing it.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: agile-mj
+    date: 2026-02-05T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      When the product delivers, a software developer can move through unfamiliar codebases at a
+      speed that would have been impossible before as a matter of course. The problems they used to
+      face — especially suggestions that are confident and wrong — especially when they're wrong in
+      subtle ways — have been replaced by a workflow where using AI to handle the mechanical parts
+      of coding so they can focus on the architectural decisions is the default, not the aspiration.
+    verified: true
+    upvotes: 15

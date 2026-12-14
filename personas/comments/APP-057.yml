@@ -1,0 +1,52 @@
+persona_pid: APP-057
+persona_name: The Pendo Product Manager
+persona_file: apps/pendo-primary-user.md
+comments:
+  - id: c001
+    author: freelance-dani
+    date: 2025-10-19T00:00:00.000Z
+    type: context
+    field: frustrations
+    content: >-
+      To use Pendo as the central system that lets them publish in-app onboarding and feature
+      announcements without an engineering sprint. As a product manager, their deeper intention is
+      understanding which features are being used by which user segments without SQL.
+    verified: false
+    upvotes: 9
+  - id: c002
+    author: kiran-ops
+    date: 2025-11-12T00:00:00.000Z
+    type: correct
+    field: frustrations
+    content: >-
+      When the product delivers, a product manager can publish in-app onboarding and feature
+      announcements without an engineering sprint as a matter of course. The problems they used to
+      face — especially guides that trigger at the wrong moment because the targeting rules are
+      approximate — have been replaced by a workflow where understanding which features are being
+      used by which user segments without SQL is the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2025-11-21T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      Before Pendo, guides that trigger at the wrong moment because the targeting rules are
+      approximate was a recurring problem that a product manager simply absorbed as a cost of the
+      job. The turning point came during a routine workflow: they realized Pendo could let them
+      publish in-app onboarding and feature announcements without an engineering sprint, and that
+      changed how they approached the entire process.
+    verified: false
+    upvotes: 13
+  - id: c004
+    author: morganwrites
+    date: 2026-01-25T00:00:00.000Z
+    type: context
+    field: worldview
+    content: >-
+      When I'm trying to understand if this is a discoverability problem or a value, I want to
+      publish in-app onboarding and feature announcements without an engineering sprint, so I can
+      understand which features are being used by which user segments without SQL.
+    verified: false
+    upvotes: 0

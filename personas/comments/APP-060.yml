@@ -1,0 +1,81 @@
+persona_pid: APP-060
+persona_name: The Pika AI Video Creator
+persona_file: apps/pika-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-15T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      To use Pika as the central system that lets them produce motion content for social and
+      marketing without a video production budget. As a content creator, marketing director, or
+      creative professional, their deeper intention is generating creative variations fast enough to
+      test what works before committing.
+    verified: true
+    upvotes: 8
+  - id: c002
+    author: sarah-cx
+    date: 2025-10-24T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      When the product delivers, a content creator, marketing director, or creative professional can
+      produce motion content for social and marketing without a video production budget as a matter
+      of course. The problems they used to face — especially inconsistency between generations that
+      makes it hard to maintain visual continuity — have been replaced by a workflow where
+      generating creative variations fast enough to test what works before committing is the
+      default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2025-11-07T00:00:00.000Z
+    type: correct
+    field: context
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Pika unprompted to generate creative variations fast enough to test what works before
+      committing. Before that, inconsistency between generations that makes it hard to maintain
+      visual continuity was just accepted as normal. Seeing the tool eliminate that friction for
+      someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: jmartinez42
+    date: 2025-12-11T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      When I'm producing 30 social clips for a product launch campaign, I want to produce motion
+      content for social and marketing without a video production budget, so I can generate creative
+      variations fast enough to test what works before committing.
+    verified: true
+    upvotes: 1
+  - id: c005
+    author: k8s-nerd
+    date: 2026-01-20T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      The clearest signal is frequency and depth: they are in Pika daily, and their usage has
+      expanded beyond the initial use case. They consistently produce motion content for social and
+      marketing without a video production budget, and they have started matching the visual style
+      of their brand across generated content. When someone asks how they manage their workflow,
+      Pika is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: bensells
+    date: 2026-02-06T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Pika
+      because it was supposed to prevent exactly this: inconsistency between generations that makes
+      it hard to maintain visual continuity. When that keeps happening, and their core belief that
+      AI tools don't replace creative direction — they compress the distance between the idea and
+      the output is violated repeatedly, the switching cost starts to look like an investment rather
+      than a barrier.
+    verified: false
+    upvotes: 0

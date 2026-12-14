@@ -1,0 +1,40 @@
+persona_pid: APP-163
+persona_name: The Superhuman Inbox Zero Executive
+persona_file: apps/superhuman-exec.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-10-26T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      The realization came at scale. When it was just them, the friction of the AI triage sometimes
+      miscategorizes important messages from new contacts was manageable. But once the team grew and
+      the stakes increased, Superhuman was the only thing preventing the process from collapsing.
+      That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 11
+  - id: c002
+    author: danfigma
+    date: 2025-11-24T00:00:00.000Z
+    type: edge-case
+    field: context
+    content: >-
+      When I'm landing after a cross-country flight, I want to process 200+ emails per day in under
+      60 minutes total, so I can surface urgent and important messages immediately, regardless of
+      volume.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: tqa-rachel
+    date: 2026-01-17T00:00:00.000Z
+    type: correct
+    field: frustrations
+    content: >-
+      The clearest signal is frequency and depth: they are in Superhuman daily, and their usage has
+      expanded beyond the initial use case. They consistently process 200+ emails per day in under
+      60 minutes total, and they have started responding to key stakeholders (board, direct reports,
+      partners) within 2 hours. When someone asks how they manage their workflow, Superhuman is the
+      first thing they mention.
+    verified: false
+    upvotes: 0

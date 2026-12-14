@@ -1,0 +1,55 @@
+persona_pid: APP-117
+persona_name: The HubSpot Sales Rep
+persona_file: apps/hubspot-sales-rep.md
+comments:
+  - id: c001
+    author: liu-design
+    date: 2025-10-09T00:00:00.000Z
+    type: correct
+    field: scenario
+    content: >-
+      They remember exactly when it happened — trying to keep their pipeline accurate without
+      spending time on admin work while fighting required fields that don't help them sell but exist
+      for reporting. HubSpot resolved both tensions at once. From that point on, the question
+      shifted from "should we keep using this?" to "how do we build more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-10-25T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm opening HubSpot, I want to keep their pipeline accurate without spending time on
+      admin work, so I can stop worrying about required fields that don't help them sell but exist
+      for and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: bensells
+    date: 2025-12-07T00:00:00.000Z
+    type: context
+    field: jtbd
+    content: >-
+      Success looks like a B2B sales rep or account executive who no longer thinks about the tool
+      itself. Keeping their pipeline accurate without spending time on admin work has become part of
+      their natural rhythm, and they have started ensuring they never miss a follow-up or let a deal
+      go cold because it fell off their radar — a sign the product has graduated from experiment to
+      infrastructure. You would also notice them onboarding others into HubSpot, which is the
+      strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: devmarques
+    date: 2026-01-18T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      They will leave when required fields that don't help them sell but exist for reporting becomes
+      the norm rather than the exception. As a B2B sales rep or account executive who believes that
+      the CRM should serve the rep, not the other way around, they have zero patience for tools that
+      create more problems than they solve. The trigger is specific: activity logging that feels
+      like paperwork — every call, email, meeting needs a record, combined with no sign that the
+      product team is addressing it.
+    verified: false
+    upvotes: 0

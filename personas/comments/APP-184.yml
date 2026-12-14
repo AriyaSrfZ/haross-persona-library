@@ -1,0 +1,54 @@
+persona_pid: APP-184
+persona_name: The Liveblocks Real-Time Developer
+persona_file: apps/liveblocks-realtime-dev.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-10-19T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      The realization came at scale. When it was just them, the friction of debugging real-time sync
+      issues is harder than debugging regular state management was manageable. But once the team
+      grew and the stakes increased, Liveblocks was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 15
+  - id: c002
+    author: jmartinez42
+    date: 2025-12-16T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      Churn starts the day they build a workaround for debugging real-time sync issues is harder
+      than debugging regular state management. Workarounds are tolerable for a quarter — after that,
+      they become proof that Liveblocks does not understand the use case. Given their belief that
+      real-time collaboration is becoming table stakes — users expect multiplayer experiences in
+      every tool, a persistent gap here is existential for the relationship.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: alex-supp
+    date: 2025-12-30T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When I'm adding collaborative editing to a project management tool, I want to add live cursors
+      and presence indicators to show who's viewing and editing, so I can stop worrying about
+      debugging real-time sync issues is harder than debugging regular state and focus on the work
+      that matters.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: danfigma
+    date: 2026-02-09T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      You know it is working when they stop looking for alternatives. As a frontend developer, the
+      proof is in behavior: they add live cursors and presence indicators to show who's viewing and
+      editing on a predictable cadence, and they have configured Liveblocks to help with
+      implementing shared state that syncs across users without building custom WebSocket logic.
+      Their investment in the tool deepens over time rather than plateauing.
+    verified: false
+    upvotes: 10

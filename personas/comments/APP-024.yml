@@ -1,0 +1,54 @@
+persona_pid: APP-024
+persona_name: The Drata Compliance Manager
+persona_file: apps/drata-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-27T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      When I'm starting in three weeks, I want to maintain continuous compliance evidence without a
+      manual collection sprint before every audit, so I can give auditors what they need fast enough
+      that audit season doesn't consume the company.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-12-06T00:00:00.000Z
+    type: context
+    field: frustrations
+    content: >-
+      To use Drata as the central system that lets them maintain continuous compliance evidence
+      without a manual collection sprint before every audit. As a security manager, compliance lead,
+      or IT director, their deeper intention is giving auditors what they need fast enough that
+      audit season doesn't consume the company.
+    verified: false
+    upvotes: 4
+  - id: c003
+    author: tqa-rachel
+    date: 2026-02-04T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      They had tried to maintain continuous compliance evidence without a manual collection sprint
+      before every audit with other tools before, but every alternative still left them dealing with
+      integrations that partially collect evidence and require manual supplementation. The first
+      time Drata handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: devmarques
+    date: 2026-02-17T00:00:00.000Z
+    type: context
+    field: scenario
+    content: >-
+      When the product delivers, a security manager, compliance lead, or IT director can maintain
+      continuous compliance evidence without a manual collection sprint before every audit as a
+      matter of course. The problems they used to face — especially integrations that partially
+      collect evidence and require manual supplementation — have been replaced by a workflow where
+      giving auditors what they need fast enough that audit season doesn't consume the company is
+      the default, not the aspiration.
+    verified: false
+    upvotes: 1

@@ -1,0 +1,28 @@
+persona_pid: APP-137
+persona_name: The Webflow Design-to-Production Designer
+persona_file: apps/webflow-designer.md
+comments:
+  - id: c001
+    author: k8s-nerd
+    date: 2025-12-18T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Webflow unprompted to set up CMS collections so clients can update content without breaking
+      the layout. Before that, the class system gets unwieldy on large projects — naming conventions
+      break down and specificity conflicts appear was just accepted as normal. Seeing the tool
+      eliminate that friction for someone else confirmed it was not just a personal preference.
+    verified: true
+    upvotes: 2
+  - id: c002
+    author: sarah-cx
+    date: 2025-12-19T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      When I'm wanting a marketing site with a blog, case studies, I want to build responsive,
+      pixel-perfect websites that match the design vision exactly, so I can stop worrying about the
+      class system gets unwieldy on large projects — naming and focus on the work that matters.
+    verified: false
+    upvotes: 2

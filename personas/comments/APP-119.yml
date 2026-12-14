@@ -1,0 +1,40 @@
+persona_pid: APP-119
+persona_name: The GitHub Open Source Maintainer
+persona_file: apps/github-open-source-maintainer.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-16T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      The aha moment happened the first time they used GitHub and discovered they no longer had to
+      deal with issues that are bug reports with no reproduction steps, filed in a wall of text.
+      What used to require manual workarounds suddenly had a direct solution. That was the moment
+      GitHub stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-12-21T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      When I'm opening GitHub on Monday morning, I want to triage issues efficiently — separate bugs
+      from feature requests from support questions, so I can stop worrying about issues that are bug
+      reports with no reproduction steps, filed and focus on the work that matters.
+    verified: true
+    upvotes: 1
+  - id: c003
+    author: jmartinez42
+    date: 2026-01-15T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      You know it is working when they stop looking for alternatives. As a developer, the proof is
+      in behavior: they triage issues efficiently — separate bugs from feature requests from support
+      questions on a predictable cadence, and they have configured GitHub to help with reviewing
+      community PRs without becoming the bottleneck. Their investment in the tool deepens over time
+      rather than plateauing.
+    verified: true
+    upvotes: 2

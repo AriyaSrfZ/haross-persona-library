@@ -1,0 +1,78 @@
+persona_pid: APP-088
+persona_name: The VS Code Full-Stack Developer
+persona_file: apps/vscode-primary-user.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-10-20T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      To use Vscode as the central system that lets them stay in flow state — the editor should get
+      out of the way and let them write. As a full-stack developer, their deeper intention is
+      understanding their codebase quickly when working in an unfamiliar part of it.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-11-06T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      The tangible end-state: a full-stack developer who can stay in flow state — the editor should
+      get out of the way and let them write reliably and without workarounds. Vscode has absorbed
+      the friction that used to come from extension conflicts that cause subtle, hard-to-diagnose
+      issues, freeing them to spend their energy on understanding their codebase quickly when
+      working in an unfamiliar part of it.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2025-11-07T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      When I'm inheriting, I want to stay in flow state — the editor should get out of the way and
+      let them write, so I can understand their codebase quickly when working in an unfamiliar part
+      of it.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: danfigma
+    date: 2025-11-08T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      When things are working, you see them staying in flow state — the editor should get out of the
+      way and let them write without hesitation — it has become routine, not effortful. They are
+      actively understanding their codebase quickly when working in an unfamiliar part of it, and
+      they reference Vscode in conversations with teammates as the way things get done. Their usage
+      is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 13
+  - id: c005
+    author: jmartinez42
+    date: 2025-12-01T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Vscode unprompted to understand their codebase quickly when working in an unfamiliar part of
+      it. Before that, extension conflicts that cause subtle, hard-to-diagnose issues was just
+      accepted as normal. Seeing the tool eliminate that friction for someone else confirmed it was
+      not just a personal preference.
+    verified: false
+    upvotes: 2
+  - id: c006
+    author: liu-design
+    date: 2026-01-23T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Vscode
+      because it was supposed to prevent exactly this: extension conflicts that cause subtle,
+      hard-to-diagnose issues. When that keeps happening, and their core belief that the best
+      development environment is the one you stop thinking about is violated repeatedly, the
+      switching cost starts to look like an investment rather than a barrier.
+    verified: true
+    upvotes: 9

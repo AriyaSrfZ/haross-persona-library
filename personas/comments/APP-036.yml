@@ -1,0 +1,81 @@
+persona_pid: APP-036
+persona_name: The Greenhouse In-House Recruiter
+persona_file: apps/greenhouse-primary-user.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-10-07T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      To use Greenhouse as the central system that lets them move candidates through the pipeline at
+      a pace that doesn't lose them to competing offers. As an in-house recruiter, their deeper
+      intention is giving hiring managers and interviewers exactly what they need without a Slack
+      conversation per candidate.
+    verified: false
+    upvotes: 7
+  - id: c002
+    author: emmaT-data
+    date: 2025-10-11T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      Before Greenhouse, scorecards that interviewers submit 3 days after the interview, or not at
+      all was a recurring problem that an in-house recruiter simply absorbed as a cost of the job.
+      The turning point came during a routine workflow: they realized Greenhouse could let them move
+      candidates through the pipeline at a pace that doesn't lose them to competing offers, and that
+      changed how they approached the entire process.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: bensells
+    date: 2025-11-05T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      Success looks like an in-house recruiter who no longer thinks about the tool itself. Moving
+      candidates through the pipeline at a pace that doesn't lose them to competing offers has
+      become part of their natural rhythm, and they have started giving hiring managers and
+      interviewers exactly what they need without a Slack conversation per candidate — a sign the
+      product has graduated from experiment to infrastructure. You would also notice them onboarding
+      others into Greenhouse, which is the strongest signal of all.
+    verified: false
+    upvotes: 5
+  - id: c004
+    author: modcarlos
+    date: 2025-11-12T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      When the product delivers, an in-house recruiter can move candidates through the pipeline at a
+      pace that doesn't lose them to competing offers as a matter of course. The problems they used
+      to face — especially scorecards that interviewers submit 3 days after the interview, or not at
+      all — have been replaced by a workflow where giving hiring managers and interviewers exactly
+      what they need without a Slack conversation per candidate is the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: nfounder
+    date: 2026-02-04T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      They will leave when scorecards that interviewers submit 3 days after the interview, or not at
+      all becomes the norm rather than the exception. As an in-house recruiter who believes that
+      hiring is a sales process — the candidate is evaluating the company as much as the reverse,
+      they have zero patience for tools that create more problems than they solve. The trigger is
+      specific: hiring managers who give a decision by Slack instead of by Greenhouse action,
+      combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: alex-supp
+    date: 2026-02-09T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      When I'm expecting feedback, I want to move candidates through the pipeline at a pace that
+      doesn't lose them to competing offers, so I can stop worrying about scorecards that
+      interviewers submit 3 days after the interview, or and focus on the work that matters.
+    verified: true
+    upvotes: 0

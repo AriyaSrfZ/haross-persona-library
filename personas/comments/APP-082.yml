@@ -1,0 +1,60 @@
+persona_pid: APP-082
+persona_name: The Superhuman Executive
+persona_file: apps/superhuman-primary-user.md
+comments:
+  - id: c001
+    author: k8s-nerd
+    date: 2025-10-19T00:00:00.000Z
+    type: context
+    field: jtbd
+    content: >-
+      When I'm dealing with 94 unread emails from overnight, I want to process email at a pace that
+      matches their thinking speed, not their typing speed, so I can never lose track of emails that
+      require follow-up.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: bensells
+    date: 2025-12-08T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      The tangible end-state: a founder, executive, investor, or senior individual contributor for
+      whom email is a primary work surface and inbox zero is not aspirational — it is the operating
+      condition required to function. They use Superhuman because they did the math: the time saved
+      per email multiplied by 200 emails per day is real money. They have strong keyboard habits.
+      They were already fast who can process email at a pace that matches their thinking speed, not
+      their typing speed reliably and without workarounds. Superhuman has absorbed the friction that
+      used to come from mobile experience that can't fully replicate the keyboard-driven speed of
+      desktop, freeing them to spend their energy on ensuring they never lose track of emails that
+      require follow-up.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: jmartinez42
+    date: 2025-12-12T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      To use Superhuman as the central system that lets them process email at a pace that matches
+      their thinking speed, not their typing speed. As a founder, executive, investor, or senior
+      individual contributor for whom email is a primary work surface and inbox zero is not
+      aspirational — it is the operating condition required to function. They use Superhuman because
+      they did the math: the time saved per email multiplied by 200 emails per day is real money.
+      They have strong keyboard habits. They were already fast, their deeper intention is ensuring
+      they never lose track of emails that require follow-up.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: devmarques
+    date: 2026-02-01T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      They remember exactly when it happened — trying to process email at a pace that matches their
+      thinking speed, not their typing speed while fighting mobile experience that can't fully
+      replicate the keyboard-driven speed of desktop. Superhuman resolved both tensions at once.
+      From that point on, the question shifted from "should we keep using this?" to "how do we build
+      more of our process around it?".
+    verified: true
+    upvotes: 5

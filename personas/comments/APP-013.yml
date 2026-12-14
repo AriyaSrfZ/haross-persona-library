@@ -1,0 +1,54 @@
+persona_pid: APP-013
+persona_name: The ClickUp Everything-App Operator
+persona_file: apps/clickup-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-11-10T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      To use Clickup as the central system that lets them run all team work — tasks, docs, goals,
+      time tracking — in a single system. As an operations manager, department head, or
+      systems-minded project lead, their deeper intention is configuring the structure to match how
+      their team actually works, not a vendor's template.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-11-28T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The tangible end-state: an operations manager, department head, or systems-minded project lead
+      who can run all team work — tasks, docs, goals, time tracking — in a single system reliably
+      and without workarounds. Clickup has absorbed the friction that used to come from onboarding
+      new team members into a complex space that took months to build, freeing them to spend their
+      energy on configuring the structure to match how their team actually works, not a vendor's
+      template.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: freelance-dani
+    date: 2025-12-03T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      It clicked during a real work moment. As an operations manager, department head, or
+      systems-minded project lead, they had long struggled with onboarding new team members into a
+      complex space that took months to build, and Clickup handled it in a way that made the old
+      approach feel absurd. That single interaction proved the tool understood their actual
+      workflow, not just a generic version of it.
+    verified: false
+    upvotes: 6
+  - id: c004
+    author: sarah-cx
+    date: 2026-01-06T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      When I'm reviewing the existing space structure, I want to run all team work — tasks, docs,
+      goals, time tracking — in a single system, so I can configure the structure to match how their
+      team actually works, not a vendor's template.
+    verified: false
+    upvotes: 0

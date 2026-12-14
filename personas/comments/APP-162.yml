@@ -1,0 +1,29 @@
+persona_pid: APP-162
+persona_name: The Dropbox Creative Team Manager
+persona_file: apps/dropbox-creative-team.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-10-24T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      Before Dropbox, sync conflicts on large files (Photoshop, Premiere) when two people work on
+      the same project folder was a recurring problem that a creative director, design lead, or
+      production manager simply absorbed as a cost of the job. The turning point came during a
+      routine workflow: they realized Dropbox could let them organize project files with consistent
+      folder structures and naming conventions across the team, and that changed how they approached
+      the entire process.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: tqa-rachel
+    date: 2025-10-28T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When I'm naming conventions, I want to organize project files with consistent folder
+      structures and naming conventions across the team, so I can stop worrying about sync conflicts
+      on large files (Photoshop, Premiere) when two people and focus on the work that matters.
+    verified: false
+    upvotes: 5

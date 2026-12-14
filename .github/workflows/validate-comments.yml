@@ -1,0 +1,34 @@
+name: Validate Comments
+
+on:
+  pull_request:
+    paths:
+      - 'personas/comments/*.yml'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Validate changed comment files
+        run: |
+          # Get only the changed comment files in this PR
+          CHANGED=$(git diff --name-only ${{ github.event.pull_request.base.sha }}..HEAD -- 'personas/comments/*.yml')
+          if [ -z "$CHANGED" ]; then
+            echo "No comment files changed."
+            exit 0
+          fi
+          echo "Validating: $CHANGED"
+          python scripts/validate-schema.py $CHANGED
+
+      - name: Validate all persona files
+        run: python scripts/build-index.py --validate

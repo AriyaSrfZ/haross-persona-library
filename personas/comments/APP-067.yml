@@ -1,0 +1,52 @@
+persona_pid: APP-067
+persona_name: The Replit Non-Traditional Builder
+persona_file: apps/replit-primary-user.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2025-10-20T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      To use Replit as the central system that lets them build and deploy working projects without
+      needing to learn infrastructure first. As a student, career changer, or self-taught developer,
+      their deeper intention is learning by doing — code something real, break it, fix it, ship it.
+    verified: false
+    upvotes: 1
+  - id: c002
+    author: alex-supp
+    date: 2025-12-20T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      The tangible end-state: a student, career changer, or self-taught developer who can build and
+      deploy working projects without needing to learn infrastructure first reliably and without
+      workarounds. Replit has absorbed the friction that used to come from performance limitations
+      that appear when a project starts to have real usage, freeing them to spend their energy on
+      learning by doing — code something real, break it, fix it, ship it.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: k8s-nerd
+    date: 2026-01-21T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Replit unprompted to learn by doing — code something real, break it, fix it, ship it. Before
+      that, performance limitations that appear when a project starts to have real usage was just
+      accepted as normal. Seeing the tool eliminate that friction for someone else confirmed it was
+      not just a personal preference.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: kiran-ops
+    date: 2026-02-03T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      When I'm building a personal finance tracker, I want to build and deploy working projects
+      without needing to learn infrastructure first, so I can stop worrying about performance
+      limitations that appear when a project starts to have and focus on the work that matters.
+    verified: false
+    upvotes: 0

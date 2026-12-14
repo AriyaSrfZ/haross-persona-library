@@ -1,0 +1,79 @@
+persona_pid: APP-008
+persona_name: The Cal.com Developer Scheduler
+persona_file: apps/calcom-primary-user.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-10-27T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      Before Cal.com, self-hosted setup that requires real DevOps knowledge to maintain properly was
+      a recurring problem that a developer, indie maker, or privacy-conscious professional simply
+      absorbed as a cost of the job. The turning point came during a routine workflow: they realized
+      Cal.com could let them book external meetings with a link that reflects their brand, not a
+      vendor's, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: sarah-cx
+    date: 2025-11-21T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      When I'm building a product that includes embedded scheduling — customers can book time, I
+      want to book external meetings with a link that reflects their brand, not a vendor's, so I can
+      have full control over the scheduling experience, including custom logic and integrations.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2025-11-24T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When things are working, you see them booking external meetings with a link that reflects
+      their brand, not a vendor's without hesitation — it has become routine, not effortful. They
+      are actively having full control over the scheduling experience, including custom logic and
+      integrations, and they reference Cal.com in conversations with teammates as the way things get
+      done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: freelance-dani
+    date: 2026-01-19T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      To use Cal.com as the central system that lets them book external meetings with a link that
+      reflects their brand, not a vendor's. As a developer, indie maker, or privacy-conscious
+      professional, their deeper intention is having full control over the scheduling experience,
+      including custom logic and integrations.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: apisara
+    date: 2026-02-04T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      When Cal.com is working well for them, booking external meetings with a link that reflects
+      their brand, not a vendor's becomes second nature rather than a struggle. The frustration of
+      self-hosted setup that requires real DevOps knowledge to maintain properly is no longer part
+      of their daily experience, and they can focus on having full control over the scheduling
+      experience, including custom logic and integrations.
+    verified: true
+    upvotes: 0
+  - id: c006
+    author: tqa-rachel
+    date: 2026-02-10T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      Churn starts the day they build a workaround for self-hosted setup that requires real DevOps
+      knowledge to maintain properly. Workarounds are tolerable for a quarter — after that, they
+      become proof that Cal.com does not understand the use case. Given their belief that the tools
+      you depend on for your business should be tools you can own or inspect, a persistent gap here
+      is existential for the relationship.
+    verified: true
+    upvotes: 0

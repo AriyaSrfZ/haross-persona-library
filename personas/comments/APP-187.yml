@@ -1,0 +1,28 @@
+persona_pid: APP-187
+persona_name: The Height Autonomous Project Tracker
+persona_file: apps/height-product-team.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-10-02T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      They remember exactly when it happened — trying to reduce the time spent on task triage,
+      labeling, and organization by 50% with AI assistance while fighting the AI triage sometimes
+      miscategorizes tasks, and fixing misclassifications takes focus away from actual work. Height
+      resolved both tensions at once. From that point on, the question shifted from "should we keep
+      using this?" to "how do we build more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: priya-growth
+    date: 2025-10-22T00:00:00.000Z
+    type: context
+    field: scenario
+    content: >-
+      When I'm reporting a bug through the support channel, I want to reduce the time spent on task
+      triage, labeling, and organization by 50% with AI assistance, so I can keep the project board
+      accurate without daily manual cleanup.
+    verified: false
+    upvotes: 0

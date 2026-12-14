@@ -1,0 +1,54 @@
+persona_pid: APP-147
+persona_name: The Contentful Headless CMS Developer
+persona_file: apps/contentful-developer.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-11-04T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      When I'm wanting to launch a new campaign page type, I want to design content models that are
+      flexible enough for editors but structured enough for the frontend, so I can build a preview
+      system so editors can see content changes before publishing.
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: danfigma
+    date: 2025-11-17T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The aha moment happened the first time they used Contentful and discovered they no longer had
+      to deal with content model changes after launch can break the frontend if not carefully
+      migrated. What used to require manual workarounds suddenly had a direct solution. That was the
+      moment Contentful stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: priya-growth
+    date: 2025-12-19T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      The evaluation of alternatives begins when the preview API is slower than the delivery API,
+      making real-time preview feel sluggish intersects with a high-stakes moment in their workflow.
+      They fundamentally believe that content and presentation should be completely separate — but
+      "completely separate" creates integration challenges someone has to solve. If Contentful fails
+      them at exactly the wrong time — when the pressure around content model changes after launch
+      can break the is highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: agile-mj
+    date: 2026-02-05T00:00:00.000Z
+    type: correct
+    field: goals
+    content: >-
+      When things are working, you see them designing content models that are flexible enough for
+      editors but structured enough for the frontend without hesitation — it has become routine, not
+      effortful. They are actively building a preview system so editors can see content changes
+      before publishing, and they reference Contentful in conversations with teammates as the way
+      things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 3

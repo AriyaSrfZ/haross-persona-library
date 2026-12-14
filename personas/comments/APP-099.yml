@@ -1,0 +1,69 @@
+persona_pid: APP-099
+persona_name: The Readwise Highlight Librarian
+persona_file: apps/readwise-primary-user.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-10-09T00:00:00.000Z
+    type: context
+    field: composability
+    content: >-
+      To use Readwise as the central system that lets them retain the ideas from books and articles
+      long enough to actually use them. As a voracious reader — typically a knowledge worker,
+      researcher, writer, or lifelong learner —, their deeper intention is building a reading
+      pipeline that flows from highlight to permanent note to linked knowledge.
+    verified: false
+    upvotes: 7
+  - id: c002
+    author: apisara
+    date: 2025-11-29T00:00:00.000Z
+    type: context
+    field: impact
+    content: >-
+      When I'm organizationing resist change, I want to retain the ideas from books and articles
+      long enough to actually use them, so I can build a reading pipeline that flows from highlight
+      to permanent note to linked knowledge.
+    verified: true
+    upvotes: 3
+  - id: c003
+    author: priya-growth
+    date: 2025-12-16T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      When things are working, you see them retaining the ideas from books and articles long enough
+      to actually use them without hesitation — it has become routine, not effortful. They are
+      actively building a reading pipeline that flows from highlight to permanent note to linked
+      knowledge, and they reference Readwise in conversations with teammates as the way things get
+      done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: morganwrites
+    date: 2026-01-02T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When the product delivers, a voracious reader — typically a knowledge worker, researcher,
+      writer, or lifelong learner — can retain the ideas from books and articles long enough to
+      actually use them as a matter of course. The problems they used to face — especially highlight
+      quality that's inconsistent — they highlight too much in the moment and the review surfaces
+      highlights that aren't worth reviewing — have been replaced by a workflow where building a
+      reading pipeline that flows from highlight to permanent note to linked knowledge is the
+      default, not the aspiration.
+    verified: true
+    upvotes: 0
+  - id: c005
+    author: devmarques
+    date: 2026-02-01T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      Before Readwise, highlight quality that's inconsistent — they highlight too much in the moment
+      and the review surfaces highlights that aren't worth reviewing was a recurring problem that a
+      voracious reader — typically a knowledge worker, researcher, writer, or lifelong learner —
+      simply absorbed as a cost of the job. The turning point came during a routine workflow: they
+      realized Readwise could let them retain the ideas from books and articles long enough to
+      actually use them, and that changed how they approached the entire process.
+    verified: true
+    upvotes: 2

@@ -1,0 +1,56 @@
+persona_pid: APP-182
+persona_name: The Maze UX Research Automator
+persona_file: apps/maze-ux-tester.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-11-19T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      When I'm debating two versions of a checkout flow, I want to test prototypes with 20–100
+      participants without scheduling individual sessions, so I can stop worrying about participant
+      quality varies — some rush through without genuine engagement and focus on the work that
+      matters.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-12-20T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      The aha moment happened the first time they used Maze and discovered they no longer had to
+      deal with participant quality varies — some rush through without genuine engagement, skewing
+      the data. What used to require manual workarounds suddenly had a direct solution. That was the
+      moment Maze stopped being another tool and became essential infrastructure.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2025-12-29T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Maze
+      because it was supposed to prevent exactly this: participant quality varies — some rush
+      through without genuine engagement, skewing the data. When that keeps happening, and their
+      core belief that shipping untested designs is gambling — usability testing is how you buy
+      certainty before investing in development is violated repeatedly, the switching cost starts to
+      look like an investment rather than a barrier.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: k8s-nerd
+    date: 2026-01-21T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      Success looks like an UX researcher or product designer who no longer thinks about the tool
+      itself. Testing prototypes with 20–100 participants without scheduling individual sessions has
+      become part of their natural rhythm, and they have started collecting quantitative usability
+      metrics (task success, time-on-task, misclick rate) alongside qualitative feedback — a sign
+      the product has graduated from experiment to infrastructure. You would also notice them
+      onboarding others into Maze, which is the strongest signal of all.
+    verified: false
+    upvotes: 0

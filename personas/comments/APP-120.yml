@@ -1,0 +1,28 @@
+persona_pid: APP-120
+persona_name: The Zoom Event Producer
+persona_file: apps/zoom-event-host.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2026-01-05T00:00:00.000Z
+    type: context
+    field: churn_trigger
+    content: >-
+      Before Zoom, breakout rooms that lose people when the host reassigns mid-session was a
+      recurring problem that an event coordinator, marketing ops person, or executive assistant
+      simply absorbed as a cost of the job. The turning point came during a routine workflow: they
+      realized Zoom could let them deliver seamless live events where technical issues don't
+      overshadow content, and that changed how they approached the entire process.
+    verified: true
+    upvotes: 2
+  - id: c002
+    author: bensells
+    date: 2026-01-25T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When I'm sliding are in the wrong format, I want to deliver seamless live events where
+      technical issues don't overshadow content, so I can stop worrying about breakout rooms that
+      lose people when the host reassigns mid-session and focus on the work that matters.
+    verified: true
+    upvotes: 3

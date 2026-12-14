@@ -1,0 +1,57 @@
+persona_pid: APP-073
+persona_name: The Sanity Developer-Content Team
+persona_file: apps/sanity-primary-user.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-10-06T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      To use Sanity as the central system that lets them build a content model that's flexible
+      enough to serve the product's needs and clear enough that non-developers can use it without
+      documentation. As a developer, their deeper intention is giving the content team a Studio
+      experience that feels made for their workflow, not adapted from someone else's.
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: k8s-nerd
+    date: 2025-11-19T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      The tangible end-state: a developer who can build a content model that's flexible enough to
+      serve the product's needs and clear enough that non-developers can use it without
+      documentation reliably and without workarounds. Sanity has absorbed the friction that used to
+      come from schema changes that require migration scripts for existing content — the cost of
+      evolution in a structured content system, freeing them to spend their energy on giving the
+      content team a Studio experience that feels made for their workflow, not adapted from someone
+      else's.
+    verified: false
+    upvotes: 1
+  - id: c003
+    author: morganwrites
+    date: 2026-01-03T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      They had tried to build a content model that's flexible enough to serve the product's needs
+      and clear enough that non-developers can use it without documentation with other tools before,
+      but every alternative still left them dealing with schema changes that require migration
+      scripts for existing content — the cost of evolution in a structured content system. The first
+      time Sanity handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: priya-growth
+    date: 2026-02-14T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      When I'm wanting to add a new content type: a comparison, I want to build a content model
+      that's flexible enough to serve the product's needs and clear enough that non-developers can
+      use it without documentation, so I can give the content team a Studio experience that feels
+      made for their workflow, not adapted from someone else's.
+    verified: true
+    upvotes: 0

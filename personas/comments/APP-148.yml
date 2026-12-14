@@ -1,0 +1,42 @@
+persona_pid: APP-148
+persona_name: The Ramp Finance Controller
+persona_file: apps/ramp-finance-lead.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-11-22T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      You know it is working when they stop looking for alternatives. As a finance controller, VP of
+      Finance, or head of accounting, the proof is in behavior: they issue and manage corporate
+      cards with spend limits that match each team's budget on a predictable cadence, and they have
+      configured Ramp to help with automating receipt capture and expense categorization to
+      eliminate manual data entry. Their investment in the tool deepens over time rather than
+      plateauing.
+    verified: true
+    upvotes: 7
+  - id: c002
+    author: jmartinez42
+    date: 2025-12-30T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      Before Ramp, some vendors don't provide enough transaction detail for accurate
+      auto-categorization was a recurring problem that a finance controller, VP of Finance, or head
+      of accounting simply absorbed as a cost of the job. The turning point came during a routine
+      workflow: they realized Ramp could let them issue and manage corporate cards with spend limits
+      that match each team's budget, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 7
+  - id: c003
+    author: bensells
+    date: 2026-02-13T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm opening Ramp, I want to issue and manage corporate cards with spend limits that match
+      each team's budget, so I can stop worrying about some vendors don't provide enough transaction
+      detail for accurate auto-categorization and focus on the work that matters.
+    verified: false
+    upvotes: 0

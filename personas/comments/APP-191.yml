@@ -1,0 +1,55 @@
+persona_pid: APP-191
+persona_name: The Kajabi Course Creator
+persona_file: apps/kajabi-course-creator.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-11-04T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Kajabi
+      because it was supposed to prevent exactly this: the website and page builder is functional
+      but not as flexible as dedicated tools like WordPress or Webflow. When that keeps happening,
+      and their core belief that knowledge is the most scalable product — an online course can serve
+      10,000 students with the same effort as 10 is violated repeatedly, the switching cost starts
+      to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-12-17T00:00:00.000Z
+    type: edge-case
+    field: worldview
+    content: >-
+      When I'm launching a new program, I want to create and deliver online courses with video,
+      text, quizzes, and downloadable resources, so I can stop worrying about the website and page
+      builder is functional but not as and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: nfounder
+    date: 2026-01-04T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The realization came at scale. When it was just them, the friction of the website and page
+      builder is functional but not as flexible as dedicated tools like WordPress or Webflow was
+      manageable. But once the team grew and the stakes increased, Kajabi was the only thing
+      preventing the process from collapsing. That was when it went from "nice to have" to
+      non-negotiable.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: jmartinez42
+    date: 2026-01-07T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      You know it is working when they stop looking for alternatives. As a consultant, coach, or
+      subject-matter expert, the proof is in behavior: they create and deliver online courses with
+      video, text, quizzes, and downloadable resources on a predictable cadence, and they have
+      configured Kajabi to help with building landing pages and sales funnels that convert visitors
+      into students. Their investment in the tool deepens over time rather than plateauing.
+    verified: true
+    upvotes: 3

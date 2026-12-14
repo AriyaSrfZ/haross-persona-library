@@ -1,0 +1,54 @@
+persona_pid: APP-048
+persona_name: The Make Power Automator
+persona_file: apps/make-primary-user.md
+comments:
+  - id: c001
+    author: emmaT-data
+    date: 2025-10-09T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      When the product delivers, an operations lead, automation specialist, or technical
+      non-developer can automate workflows that involve real logic — branches, loops, error handling
+      as a matter of course. The problems they used to face — especially scenario errors that
+      produce cryptic messages not linked to the module that failed — have been replaced by a
+      workflow where building reliable systems that run without requiring manual intervention or
+      repairs is the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: jmartinez42
+    date: 2025-10-14T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      To use Make as the central system that lets them automate workflows that involve real logic —
+      branches, loops, error handling. As an operations lead, automation specialist, or technical
+      non-developer, their deeper intention is building reliable systems that run without requiring
+      manual intervention or repairs.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: priya-growth
+    date: 2025-12-07T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      When I'm needing a system: when a new deal is created, I want to automate workflows that
+      involve real logic — branches, loops, error handling, so I can build reliable systems that run
+      without requiring manual intervention or repairs.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: liu-design
+    date: 2025-12-17T00:00:00.000Z
+    type: context
+    field: frustrations
+    content: >-
+      It clicked during a real work moment. As an operations lead, automation specialist, or
+      technical non-developer, they had long struggled with scenario errors that produce cryptic
+      messages not linked to the module that failed, and Make handled it in a way that made the old
+      approach feel absurd. That single interaction proved the tool understood their actual
+      workflow, not just a generic version of it.
+    verified: false
+    upvotes: 6

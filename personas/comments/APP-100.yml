@@ -1,0 +1,69 @@
+persona_pid: APP-100
+persona_name: The Maze Unmoderated Research Lead
+persona_file: apps/maze-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-29T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      To use Maze as the central system that lets them get directional usability signal fast enough
+      to influence a design decision before the decision is already made. As an UX researcher or
+      product designer, their deeper intention is testing with real users at a scale that moderated
+      sessions can't reach on the same timeline.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: kiran-ops
+    date: 2025-11-23T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      The tangible end-state: an UX researcher or product designer who can get directional usability
+      signal fast enough to influence a design decision before the decision is already made reliably
+      and without workarounds. Maze has absorbed the friction that used to come from testers who
+      complete tasks incorrectly and skew the success rate in ways that aren't reflective of the
+      real problem, freeing them to spend their energy on testing with real users at a scale that
+      moderated sessions can't reach on the same timeline.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: jmartinez42
+    date: 2026-01-19T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      The realization came at scale. When it was just them, the friction of testers who complete
+      tasks incorrectly and skew the success rate in ways that aren't reflective of the real problem
+      was manageable. But once the team grew and the stakes increased, Maze was the only thing
+      preventing the process from collapsing. That was when it went from "nice to have" to
+      non-negotiable.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: nfounder
+    date: 2026-02-03T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      When I'm going to a design review next Thursday, I want to get directional usability signal
+      fast enough to influence a design decision before the decision is already made, so I can stop
+      worrying about testers who complete tasks incorrectly and skew the success rate and focus on
+      the work that matters.
+    verified: false
+    upvotes: 3
+  - id: c005
+    author: alex-supp
+    date: 2026-02-19T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      You know it is working when they stop looking for alternatives. As an UX researcher or product
+      designer, the proof is in behavior: they get directional usability signal fast enough to
+      influence a design decision before the decision is already made on a predictable cadence, and
+      they have configured Maze to help with testing with real users at a scale that moderated
+      sessions can't reach on the same timeline. Their investment in the tool deepens over time
+      rather than plateauing.
+    verified: false
+    upvotes: 0

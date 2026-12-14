@@ -1,0 +1,42 @@
+persona_pid: APP-101
+persona_name: The Spline Web 3D Designer
+persona_file: apps/spline-primary-user.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2025-10-13T00:00:00.000Z
+    type: edge-case
+    field: worldview
+    content: >-
+      To use Spline as the central system that lets them create 3D visuals for web that are
+      interactive, performant, and exportable without a developer. As a product designer, visual
+      designer, or creative developer, their deeper intention is adding depth and motion to digital
+      products without learning traditional 3D tools.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-11-15T00:00:00.000Z
+    type: edge-case
+    field: intention
+    content: >-
+      When Spline is working well for them, creating 3D visuals for web that are interactive,
+      performant, and exportable without a developer becomes second nature rather than a struggle.
+      The frustration of performance — Spline scenes can be heavy and slow to load, especially on
+      mobile is no longer part of their daily experience, and they can focus on adding depth and
+      motion to digital products without learning traditional 3D tools.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2026-02-08T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      They had tried to create 3D visuals for web that are interactive, performant, and exportable
+      without a developer with other tools before, but every alternative still left them dealing
+      with performance — Spline scenes can be heavy and slow to load, especially on mobile. The
+      first time Spline handled that scenario cleanly, they understood the difference between a tool
+      that technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0

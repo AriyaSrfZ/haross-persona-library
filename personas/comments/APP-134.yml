@@ -1,0 +1,41 @@
+persona_pid: APP-134
+persona_name: The PostHog Growth Engineer
+persona_file: apps/posthog-growth-engineer.md
+comments:
+  - id: c001
+    author: danfigma
+    date: 2025-10-11T00:00:00.000Z
+    type: add
+    field: identity
+    content: >-
+      The clearest signal is frequency and depth: they are in PostHog daily, and their usage has
+      expanded beyond the initial use case. They consistently run A/B tests without needing a
+      separate experimentation platform, and they have started combining quantitative analytics with
+      session replays to understand both what and why. When someone asks how they manage their
+      workflow, PostHog is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: alex-supp
+    date: 2025-12-25T00:00:00.000Z
+    type: context
+    field: worldview
+    content: >-
+      Before PostHog, feature flag evaluation can add latency to page loads if not configured
+      carefully was a recurring problem that a growth engineer, product engineer, or technical PM
+      simply absorbed as a cost of the job. The turning point came during a routine workflow: they
+      realized PostHog could let them run A/B tests without needing a separate experimentation
+      platform, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: morganwrites
+    date: 2026-02-01T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      When I'm running an A/B test on the onboarding flow, I want to run A/B tests without needing a
+      separate experimentation platform, so I can use feature flags to gradually roll out and roll
+      back features safely.
+    verified: false
+    upvotes: 0

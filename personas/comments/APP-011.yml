@@ -1,0 +1,66 @@
+persona_pid: APP-011
+persona_name: The Clay Growth Operator
+persona_file: apps/clay-primary-user.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-11-05T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      When Clay is working well for them, building targeted outbound lists enriched with signals
+      that justify a personalized reach-out becomes second nature rather than a struggle. The
+      frustration of API credits that disappear faster than expected on large enrichment runs is no
+      longer part of their daily experience, and they can focus on automating the research and
+      enrichment that previously required manual SDR work.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-12-13T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      When I'm using Salesforce, I want to build targeted outbound lists enriched with signals that
+      justify a personalized reach-out, so I can automate the research and enrichment that
+      previously required manual SDR work.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: k8s-nerd
+    date: 2025-12-28T00:00:00.000Z
+    type: edge-case
+    field: goals
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Clay unprompted to automate the research and enrichment that previously required manual SDR
+      work. Before that, API credits that disappear faster than expected on large enrichment runs
+      was just accepted as normal. Seeing the tool eliminate that friction for someone else
+      confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 4
+  - id: c004
+    author: danfigma
+    date: 2026-01-24T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      To use Clay as the central system that lets them build targeted outbound lists enriched with
+      signals that justify a personalized reach-out. As a growth lead, revenue ops manager, or
+      technical sales operator, their deeper intention is automating the research and enrichment
+      that previously required manual SDR work.
+    verified: true
+    upvotes: 5
+  - id: c005
+    author: freelance-dani
+    date: 2026-01-29T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When things are working, you see them building targeted outbound lists enriched with signals
+      that justify a personalized reach-out without hesitation — it has become routine, not
+      effortful. They are actively automating the research and enrichment that previously required
+      manual SDR work, and they reference Clay in conversations with teammates as the way things get
+      done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 3

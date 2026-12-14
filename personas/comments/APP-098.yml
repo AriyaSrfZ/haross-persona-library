@@ -1,0 +1,29 @@
+persona_pid: APP-098
+persona_name: The Roam Research Networked Thinker
+persona_file: apps/roam-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-10-06T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      To use Roam Research as the central system that lets them capture ideas in a way that connects
+      them to everything related, automatically. As a researcher, academic, writer, or
+      knowledge-intensive professional, their deeper intention is building a knowledge base that
+      gets more useful the longer they use it — compounding, not filing.
+    verified: false
+    upvotes: 11
+  - id: c002
+    author: alex-supp
+    date: 2025-11-12T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      When Roam Research is working well for them, capturing ideas in a way that connects them to
+      everything related, automatically becomes second nature rather than a struggle. The
+      frustration of roam's development pace — features requested for years, still not shipped is no
+      longer part of their daily experience, and they can focus on building a knowledge base that
+      gets more useful the longer they use it — compounding, not filing.
+    verified: false
+    upvotes: 5

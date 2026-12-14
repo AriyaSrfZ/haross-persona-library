@@ -1,0 +1,81 @@
+persona_pid: APP-042
+persona_name: The Kajabi Course Creator
+persona_file: apps/kajabi-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-25T00:00:00.000Z
+    type: correct
+    field: context
+    content: >-
+      When I'm going live, I want to run a profitable online education business without managing
+      multiple platforms, so I can launch new products — courses, coaching, memberships — without
+      rebuilding infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: jmartinez42
+    date: 2025-10-26T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      The aha moment happened the first time they used Kajabi and discovered they no longer had to
+      deal with page builder and design quality that works but doesn't fully compete with standalone
+      tools (Webflow, Framer) for polished marketing pages. What used to require manual workarounds
+      suddenly had a direct solution. That was the moment Kajabi stopped being another tool and
+      became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2025-12-30T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The clearest signal is frequency and depth: they are in Kajabi daily, and their usage has
+      expanded beyond the initial use case. They consistently run a profitable online education
+      business without managing multiple platforms, and they have started understanding their
+      revenue, subscriber, and completion metrics in one dashboard. When someone asks how they
+      manage their workflow, Kajabi is the first thing they mention.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: freelance-dani
+    date: 2026-01-19T00:00:00.000Z
+    type: context
+    field: churn_trigger
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Kajabi
+      because it was supposed to prevent exactly this: page builder and design quality that works
+      but doesn't fully compete with standalone tools (Webflow, Framer) for polished marketing
+      pages. When that keeps happening, and their core belief that an online education business is a
+      real business — it deserves real infrastructure is violated repeatedly, the switching cost
+      starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: liu-design
+    date: 2026-01-22T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      When the product delivers, a course creator, coach, consultant, or subject matter expert can
+      run a profitable online education business without managing multiple platforms as a matter of
+      course. The problems they used to face — especially page builder and design quality that works
+      but doesn't fully compete with standalone tools (Webflow, Framer) for polished marketing pages
+      — have been replaced by a workflow where launching new products — courses, coaching,
+      memberships — without rebuilding infrastructure is the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: nfounder
+    date: 2026-02-15T00:00:00.000Z
+    type: context
+    field: worldview
+    content: >-
+      To use Kajabi as the central system that lets them run a profitable online education business
+      without managing multiple platforms. As a course creator, coach, consultant, or subject matter
+      expert, their deeper intention is launching new products — courses, coaching, memberships —
+      without rebuilding infrastructure.
+    verified: false
+    upvotes: 0

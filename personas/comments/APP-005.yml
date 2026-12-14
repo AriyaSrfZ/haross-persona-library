@@ -1,0 +1,79 @@
+persona_pid: APP-005
+persona_name: The Asana Agency Project Manager
+persona_file: apps/asana-primary-user.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-01T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      When I'm three projects have deliverables due this week. One team member, I want to know the
+      status of every project without having to ask each person individually, so I can stop worrying
+      about team members who don't update their tasks, making the board and focus on the work that
+      matters.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-11-24T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      When Asana is working well for them, knowing the status of every project without having to ask
+      each person individually becomes second nature rather than a struggle. The frustration of team
+      members who don't update their tasks, making the board a fiction is no longer part of their
+      daily experience, and they can focus on spoting a timeline risk before it becomes a client
+      conversation.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: tqa-rachel
+    date: 2025-12-09T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when team
+      members who don't update their tasks, making the board a fiction happens for the third time in
+      a month and nothing has improved. Their worldview is clear: a project plan is a communication
+      tool, not a document — it only works if people use it. When Asana violates that principle
+      repeatedly, they start evaluating alternatives not out of curiosity but out of necessity.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: morganwrites
+    date: 2025-12-10T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      To use Asana as the central system that lets them know the status of every project without
+      having to ask each person individually. As a project manager, their deeper intention is
+      spoting a timeline risk before it becomes a client conversation.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: emmaT-data
+    date: 2025-12-14T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      You know it is working when they stop looking for alternatives. As a project manager, the
+      proof is in behavior: they know the status of every project without having to ask each person
+      individually on a predictable cadence, and they have configured Asana to help with spoting a
+      timeline risk before it becomes a client conversation. Their investment in the tool deepens
+      over time rather than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: agile-mj
+    date: 2026-02-07T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      They remember exactly when it happened — trying to know the status of every project without
+      having to ask each person individually while fighting team members who don't update their
+      tasks, making the board a fiction. Asana resolved both tensions at once. From that point on,
+      the question shifted from "should we keep using this?" to "how do we build more of our process
+      around it?".
+    verified: false
+    upvotes: 0

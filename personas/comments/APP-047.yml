@@ -1,0 +1,66 @@
+persona_pid: APP-047
+persona_name: The Mailchimp Small Business Owner
+persona_file: apps/mailchimp-primary-user.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-11-04T00:00:00.000Z
+    type: correct
+    field: context
+    content: >-
+      To use Mailchimp as the central system that lets them send emails their list looks forward to,
+      not emails that get unsubscribed from. As a small business owner, solopreneur, or creator,
+      their deeper intention is growing the list with people who actually want to hear from them.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: priya-growth
+    date: 2025-11-15T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When Mailchimp is working well for them, sending emails their list looks forward to, not
+      emails that get unsubscribed from becomes second nature rather than a struggle. The
+      frustration of the template editor that looks simple until you try to make it look like your
+      brand is no longer part of their daily experience, and they can focus on growing the list with
+      people who actually want to hear from them.
+    verified: false
+    upvotes: 12
+  - id: c003
+    author: freelance-dani
+    date: 2025-11-15T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      They remember exactly when it happened — trying to send emails their list looks forward to,
+      not emails that get unsubscribed from while fighting the template editor that looks simple
+      until you try to make it look like your brand. Mailchimp resolved both tensions at once. From
+      that point on, the question shifted from "should we keep using this?" to "how do we build more
+      of our process around it?".
+    verified: false
+    upvotes: 1
+  - id: c004
+    author: agile-mj
+    date: 2025-12-12T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      When I'm not sure if it's too salesy for their tone, I want to send emails their list looks
+      forward to, not emails that get unsubscribed from, so I can stop worrying about the template
+      editor that looks simple until you try to and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: k8s-nerd
+    date: 2026-01-21T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      Success looks like a small business owner, solopreneur, or creator who no longer thinks about
+      the tool itself. Sending emails their list looks forward to, not emails that get unsubscribed
+      from has become part of their natural rhythm, and they have started growing the list with
+      people who actually want to hear from them — a sign the product has graduated from experiment
+      to infrastructure. You would also notice them onboarding others into Mailchimp, which is the
+      strongest signal of all.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,57 @@
+persona_pid: APP-169
+persona_name: The Make Integration Architect
+persona_file: apps/make-automator.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-11-26T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      Before Make, debugging a failed automation in a 20-step scenario requires clicking through
+      each module to find the failure point was a recurring problem that an automation specialist,
+      operations engineer, or technical ops manager simply absorbed as a cost of the job. The
+      turning point came during a routine workflow: they realized Make could let them build
+      multi-step automations with branching logic that handles different cases (approval/rejection,
+      success/failure), and that changed how they approached the entire process.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: kiran-ops
+    date: 2025-11-29T00:00:00.000Z
+    type: context
+    field: worldview
+    content: >-
+      When I'm processing 50 inbound sales inquiries per day, I want to build multi-step automations
+      with branching logic that handles different cases (approval/rejection, success/failure), so I
+      can transform data between tools that use different formats, schemas, and field names.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: morganwrites
+    date: 2026-01-01T00:00:00.000Z
+    type: correct
+    field: churn_trigger
+    content: >-
+      When things are working, you see them building multi-step automations with branching logic
+      that handles different cases (approval/rejection, success/failure) without hesitation — it has
+      become routine, not effortful. They are actively transforming data between tools that use
+      different formats, schemas, and field names, and they reference Make in conversations with
+      teammates as the way things get done. Their usage is consistent and expanding into adjacent
+      workflows.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: modcarlos
+    date: 2026-01-17T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Make
+      because it was supposed to prevent exactly this: debugging a failed automation in a 20-step
+      scenario requires clicking through each module to find the failure point. When that keeps
+      happening, and their core belief that manual processes are technical debt — every hour someone
+      spends on a repetitive task is an hour that should have been automated is violated repeatedly,
+      the switching cost starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0

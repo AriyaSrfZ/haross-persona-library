@@ -1,0 +1,56 @@
+persona_pid: APP-183
+persona_name: The Mintlify Developer Relations Lead
+persona_file: apps/mintlify-devrel.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-11-06T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      Before Mintlify, keeping code examples up to date across multiple programming languages as the
+      API changes was a recurring problem that a developer relations lead, technical writer, or
+      engineering manager simply absorbed as a cost of the job. The turning point came during a
+      routine workflow: they realized Mintlify could let them build a beautiful docs site that makes
+      the API feel approachable and well-maintained, and that changed how they approached the entire
+      process.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-11-15T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      When I'm shiping a new API endpoint, I want to build a beautiful docs site that makes the API
+      feel approachable and well-maintained, so I can reduce time-to-first-API-call for new
+      developers with clear getting-started guides.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2025-11-29T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When things are working, you see them building a beautiful docs site that makes the API feel
+      approachable and well-maintained without hesitation — it has become routine, not effortful.
+      They are actively reducing time-to-first-API-call for new developers with clear
+      getting-started guides, and they reference Mintlify in conversations with teammates as the way
+      things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: alex-supp
+    date: 2025-12-10T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The evaluation of alternatives begins when the gap between the MDX content and what actually
+      renders sometimes requires trial-and-error intersects with a high-stakes moment in their
+      workflow. They fundamentally believe that documentation is product — if the docs are bad, the
+      product is bad, because developers can't use what they can't understand. If Mintlify fails
+      them at exactly the wrong time — when the pressure around keeping code examples up to date
+      across multiple is highest — the trust damage is difficult to repair.
+    verified: true
+    upvotes: 1

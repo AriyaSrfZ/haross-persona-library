@@ -1,0 +1,52 @@
+persona_pid: APP-019
+persona_name: The Datadog SRE
+persona_file: apps/datadog-primary-user.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-10-20T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      The tangible end-state: a site reliability engineer or platform engineer who can know
+      something is wrong before a customer reports it reliably and without workarounds. Datadog has
+      absorbed the friction that used to come from alert fatigue from monitors that fire on normal
+      variance — the cry-wolf problem that makes on-call feel like a punishment, freeing them to
+      spend their energy on getting from "alert fired" to "root cause identified" in under 15
+      minutes.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: bensells
+    date: 2026-01-26T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      They remember exactly when it happened — trying to know something is wrong before a customer
+      reports it while fighting alert fatigue from monitors that fire on normal variance — the
+      cry-wolf problem that makes on-call feel like a punishment. Datadog resolved both tensions at
+      once. From that point on, the question shifted from "should we keep using this?" to "how do we
+      build more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: modcarlos
+    date: 2026-01-26T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      To use Datadog as the central system that lets them know something is wrong before a customer
+      reports it. As a site reliability engineer or platform engineer, their deeper intention is
+      getting from "alert fired" to "root cause identified" in under 15 minutes.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: alex-supp
+    date: 2026-02-18T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When I'm in Datadog, I want to know something is wrong before a customer reports it, so I can
+      get from "alert fired" to "root cause identified" in under 15 minutes.
+    verified: false
+    upvotes: 0

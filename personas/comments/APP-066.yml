@@ -1,0 +1,82 @@
+persona_pid: APP-066
+persona_name: The Raycast Power User
+persona_file: apps/raycast-primary-user.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-11-19T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      The evaluation of alternatives begins when extension quality variance — some are polished,
+      some are abandoned intersects with a high-stakes moment in their workflow. They fundamentally
+      believe that the mouse is the enemy of flow state — every task the keyboard can do is time
+      recovered. If Raycast fails them at exactly the wrong time — when the pressure around
+      extensions that require API configuration they don't want is highest — the trust damage is
+      difficult to repair.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: liu-design
+    date: 2025-11-21T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      When things are working, you see them executing the most frequent 20% of their computer
+      interactions without touching the mouse without hesitation — it has become routine, not
+      effortful. They are actively surfacing information from connected tools (GitHub, Linear,
+      Notion, Calendar) without switching apps, and they reference Raycast in conversations with
+      teammates as the way things get done. Their usage is consistent and expanding into adjacent
+      workflows.
+    verified: false
+    upvotes: 1
+  - id: c003
+    author: kiran-ops
+    date: 2025-12-05T00:00:00.000Z
+    type: correct
+    field: goals
+    content: >-
+      When the product delivers, a developer, designer, or technical knowledge worker on Mac can
+      execute the most frequent 20% of their computer interactions without touching the mouse as a
+      matter of course. The problems they used to face — especially extensions that require API
+      configuration they don't want to look up on a Saturday — have been replaced by a workflow
+      where surfacing information from connected tools (GitHub, Linear, Notion, Calendar) without
+      switching apps is the default, not the aspiration.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: modcarlos
+    date: 2025-12-09T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm following in Raycast, I want to execute the most frequent 20% of their computer
+      interactions without touching the mouse, so I can surface information from connected tools
+      (GitHub, Linear, Notion, Calendar) without switching apps.
+    verified: false
+    upvotes: 13
+  - id: c005
+    author: tqa-rachel
+    date: 2025-12-17T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      To use Raycast as the central system that lets them execute the most frequent 20% of their
+      computer interactions without touching the mouse. As a developer, designer, or technical
+      knowledge worker on Mac, their deeper intention is surfacing information from connected tools
+      (GitHub, Linear, Notion, Calendar) without switching apps.
+    verified: true
+    upvotes: 0
+  - id: c006
+    author: danfigma
+    date: 2026-01-21T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      They had tried to execute the most frequent 20% of their computer interactions without
+      touching the mouse with other tools before, but every alternative still left them dealing with
+      extensions that require API configuration they don't want to look up on a Saturday. The first
+      time Raycast handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0

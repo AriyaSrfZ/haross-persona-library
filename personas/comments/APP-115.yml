@@ -1,0 +1,41 @@
+persona_pid: APP-115
+persona_name: The Notion Workspace Admin
+persona_file: apps/notion-team-admin.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2026-01-03T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      They had tried to build a workspace architecture that doesn't fall apart when the team doubles
+      with other tools before, but every alternative still left them dealing with no way to lock
+      page structure — anyone can drag a page and break the hierarchy. The first time Notion handled
+      that scenario cleanly, they understood the difference between a tool that technically works
+      and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: morganwrites
+    date: 2026-01-06T00:00:00.000Z
+    type: context
+    field: intention
+    content: >-
+      When I'm joining and asks where to find the product roadmap, I want to build a workspace
+      architecture that doesn't fall apart when the team doubles, so I can stop worrying about no
+      way to lock page structure — anyone can drag and focus on the work that matters.
+    verified: false
+    upvotes: 15
+  - id: c003
+    author: liu-design
+    date: 2026-01-15T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      You know it is working when they stop looking for alternatives. As a team lead, chief of
+      staff, or ops person, the proof is in behavior: they build a workspace architecture that
+      doesn't fall apart when the team doubles on a predictable cadence, and they have configured
+      Notion to help with creating templates that people actually use instead of building from
+      scratch. Their investment in the tool deepens over time rather than plateauing.
+    verified: true
+    upvotes: 0

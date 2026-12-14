@@ -1,0 +1,41 @@
+persona_pid: APP-041
+persona_name: The Jira-Burdened PM
+persona_file: apps/jira-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-10-10T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      It clicked during a real work moment. As a product manager or engineering team lead, they had
+      long struggled with ticket statuses that don't map to how engineering actually works, and Jira
+      handled it in a way that made the old approach feel absurd. That single interaction proved the
+      tool understood their actual workflow, not just a generic version of it.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-11-10T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      To use Jira as the central system that lets them know at a glance what's in progress, what's
+      blocked, and what's at risk — without a meeting. As a product manager or engineering team
+      lead, their deeper intention is running sprint ceremonies that don't require 20 minutes of
+      Jira housekeeping first.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: apisara
+    date: 2026-01-12T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When Jira is working well for them, knowing at a glance what's in progress, what's blocked,
+      and what's at risk — without a meeting becomes second nature rather than a struggle. The
+      frustration of ticket statuses that don't map to how engineering actually works is no longer
+      part of their daily experience, and they can focus on running sprint ceremonies that don't
+      require 20 minutes of Jira housekeeping first.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,42 @@
+persona_pid: APP-113
+persona_name: The Slack Workspace Architect
+persona_file: apps/slack-team-admin.md
+comments:
+  - id: c001
+    author: apisara
+    date: 2025-12-19T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When I'm posting updates in #cs-general, I want to maintain a channel structure that scales
+      with the company without becoming a maze, so I can stop worrying about channel sprawl — 400
+      channels, half are dead, nobody wants and focus on the work that matters.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: agile-mj
+    date: 2026-01-24T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      Success looks like an IT admin, department head, or operations lead who no longer thinks about
+      the tool itself. Maintaining a channel structure that scales with the company without becoming
+      a maze has become part of their natural rhythm, and they have started reducing notification
+      fatigue so people actually read what matters — a sign the product has graduated from
+      experiment to infrastructure. You would also notice them onboarding others into Slack, which
+      is the strongest signal of all.
+    verified: true
+    upvotes: 1
+  - id: c003
+    author: sarah-cx
+    date: 2026-02-11T00:00:00.000Z
+    type: correct
+    field: scenario
+    content: >-
+      Before Slack, channel sprawl — 400 channels, half are dead, nobody wants to archive them was a
+      recurring problem that an IT admin, department head, or operations lead simply absorbed as a
+      cost of the job. The turning point came during a routine workflow: they realized Slack could
+      let them maintain a channel structure that scales with the company without becoming a maze,
+      and that changed how they approached the entire process.
+    verified: false
+    upvotes: 0

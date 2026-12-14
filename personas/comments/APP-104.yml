@@ -1,0 +1,82 @@
+persona_pid: APP-104
+persona_name: The GitBook Developer Documentation Lead
+persona_file: apps/gitbook-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-08T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When Gitbook is working well for them, maintaining documentation that's accurate, structured,
+      and searchable without it becoming a full-time job for one person becomes second nature rather
+      than a struggle. The frustration of documentation that drifts from reality because nobody owns
+      the update process is no longer part of their daily experience, and they can focus on making
+      it easy enough for engineers to contribute that they actually do.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: apisara
+    date: 2025-11-26T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      To use Gitbook as the central system that lets them maintain documentation that's accurate,
+      structured, and searchable without it becoming a full-time job for one person. As a developer
+      advocate, technical writer, or senior engineer, their deeper intention is making it easy
+      enough for engineers to contribute that they actually do.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: morganwrites
+    date: 2026-01-01T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when
+      documentation that drifts from reality because nobody owns the update process happens for the
+      third time in a month and nothing has improved. Their worldview is clear: bad documentation is
+      a product bug — it creates support load, churn, and mistrust. When Gitbook violates that
+      principle repeatedly, they start evaluating alternatives not out of curiosity but out of
+      necessity.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: liu-design
+    date: 2026-01-02T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      When I'm writing the docs, I want to maintain documentation that's accurate, structured, and
+      searchable without it becoming a full-time job for one person, so I can stop worrying about
+      documentation that drifts from reality because nobody owns the update and focus on the work
+      that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: jmartinez42
+    date: 2026-01-04T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      You know it is working when they stop looking for alternatives. As a developer advocate,
+      technical writer, or senior engineer, the proof is in behavior: they maintain documentation
+      that's accurate, structured, and searchable without it becoming a full-time job for one person
+      on a predictable cadence, and they have configured Gitbook to help with making it easy enough
+      for engineers to contribute that they actually do. Their investment in the tool deepens over
+      time rather than plateauing.
+    verified: false
+    upvotes: 1
+  - id: c006
+    author: emmaT-data
+    date: 2026-01-24T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      It clicked during a real work moment. As a developer advocate, technical writer, or senior
+      engineer, they had long struggled with documentation that drifts from reality because nobody
+      owns the update process, and Gitbook handled it in a way that made the old approach feel
+      absurd. That single interaction proved the tool understood their actual workflow, not just a
+      generic version of it.
+    verified: true
+    upvotes: 1

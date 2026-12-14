@@ -1,0 +1,54 @@
+persona_pid: APP-121
+persona_name: The Jira Engineering Manager
+persona_file: apps/jira-engineering-manager.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-11-10T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      The realization came at scale. When it was just them, the friction of JQL queries that are
+      powerful but require a degree in Jira query syntax was manageable. But once the team grew and
+      the stakes increased, Jira was the only thing preventing the process from collapsing. That was
+      when it went from "nice to have" to non-negotiable.
+    verified: true
+    upvotes: 6
+  - id: c002
+    author: morganwrites
+    date: 2025-12-08T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      They will leave when JQL queries that are powerful but require a degree in Jira query syntax
+      becomes the norm rather than the exception. As an engineering manager leading a team of who
+      believes that a project management tool should make work visible, not create more work, they
+      have zero patience for tools that create more problems than they solve. The trigger is
+      specific: boards that show the team's work but require 20 clicks to configure for a new
+      sprint, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: sarah-cx
+    date: 2026-01-06T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      When I'm tracking against the Q2 roadmap, I want to plan sprints that are realistic and track
+      progress without micromanaging, so I can maintain a backlog that reflects actual priorities,
+      not a graveyard of old tickets.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: danfigma
+    date: 2026-01-26T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      When things are working, you see them planning sprints that are realistic and track progress
+      without micromanaging without hesitation — it has become routine, not effortful. They are
+      actively maintaining a backlog that reflects actual priorities, not a graveyard of old
+      tickets, and they reference Jira in conversations with teammates as the way things get done.
+      Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0

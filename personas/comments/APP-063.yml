@@ -1,0 +1,56 @@
+persona_pid: APP-063
+persona_name: The Prisma TypeScript Developer
+persona_file: apps/prisma-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-05T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      When the product delivers, a backend or full-stack developer working primarily can write
+      database queries that are type-safe end-to-end, from schema to response as a matter of course.
+      The problems they used to face — especially prisma queries that are fast for simple cases and
+      generate problematic SQL for complex relational queries — the N+1 problem that requires
+      `include` restructuring — have been replaced by a workflow where evolving the database schema
+      through migrations that are generated automatically from schema changes is the default, not
+      the aspiration.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: danfigma
+    date: 2025-11-25T00:00:00.000Z
+    type: context
+    field: intention
+    content: >-
+      When I'm adding a new feature: a dashboard that shows each user their top, I want to write
+      database queries that are type-safe end-to-end, from schema to response, so I can stop
+      worrying about prisma queries that are fast for simple cases and generate and focus on the
+      work that matters.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: agile-mj
+    date: 2025-12-02T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      The aha moment happened the first time they used Prisma and discovered they no longer had to
+      deal with prisma queries that are fast for simple cases and generate problematic SQL for
+      complex relational queries — the N+1 problem that requires `include` restructuring. What used
+      to require manual workarounds suddenly had a direct solution. That was the moment Prisma
+      stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 11
+  - id: c004
+    author: modcarlos
+    date: 2026-01-19T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      To use Prisma as the central system that lets them write database queries that are type-safe
+      end-to-end, from schema to response. As a backend or full-stack developer working primarily,
+      their deeper intention is evolving the database schema through migrations that are generated
+      automatically from schema changes.
+    verified: false
+    upvotes: 0

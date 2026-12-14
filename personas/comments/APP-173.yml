@@ -1,0 +1,57 @@
+persona_pid: APP-173
+persona_name: The Drata Compliance Automation Lead
+persona_file: apps/drata-compliance-lead.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-17T00:00:00.000Z
+    type: confirm
+    field: outcome
+    content: >-
+      You know it is working when they stop looking for alternatives. As a security engineer,
+      compliance lead, or CTO, the proof is in behavior: they automate evidence collection across
+      cloud infrastructure, identity providers, and HR systems on a predictable cadence, and they
+      have configured Drata to help with monitoring compliance controls continuously and get alerted
+      when something drifts out of compliance. Their investment in the tool deepens over time rather
+      than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2025-11-01T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Drata
+      because it was supposed to prevent exactly this: some controls require manual evidence that
+      can't be automated, creating recurring busywork. When that keeps happening, and their core
+      belief that compliance is the cost of doing enterprise business — it should be as automated as
+      possible so the team can focus on actual security is violated repeatedly, the switching cost
+      starts to look like an investment rather than a barrier.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2026-01-10T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      They remember exactly when it happened — trying to automate evidence collection across cloud
+      infrastructure, identity providers, and HR systems while fighting some controls require manual
+      evidence that can't be automated, creating recurring busywork. Drata resolved both tensions at
+      once. From that point on, the question shifted from "should we keep using this?" to "how do we
+      build more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: apisara
+    date: 2026-01-25T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      When I'm opening Drata's dashboard: 94% of controls are green (automated, I want to automate
+      evidence collection across cloud infrastructure, identity providers, and HR systems, so I can
+      stop worrying about some controls require manual evidence that can't be automated, creating
+      and focus on the work that matters.
+    verified: false
+    upvotes: 0

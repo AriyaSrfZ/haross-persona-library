@@ -1,0 +1,44 @@
+persona_pid: APP-197
+persona_name: The FullStory Digital Experience Analyst
+persona_file: apps/fullstory-product-analyst.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2026-01-23T00:00:00.000Z
+    type: edge-case
+    field: intention
+    content: >-
+      Before FullStory, the volume of session data makes finding relevant sessions without good
+      search and filtering like searching for a needle in a haystack was a recurring problem that a
+      product analyst or UX researcher simply absorbed as a cost of the job. The turning point came
+      during a routine workflow: they realized FullStory could let them identify frustration signals
+      (rage clicks, error clicks, dead clicks) that indicate UX problems, and that changed how they
+      approached the entire process.
+    verified: false
+    upvotes: 1
+  - id: c002
+    author: modcarlos
+    date: 2026-01-30T00:00:00.000Z
+    type: edge-case
+    field: frustrations
+    content: >-
+      When I'm opening FullStory, segments by "users who abandoned checkout after, I want to
+      identify frustration signals (rage clicks, error clicks, dead clicks) that indicate UX
+      problems, so I can stop worrying about the volume of session data makes finding relevant
+      sessions without and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2026-02-07T00:00:00.000Z
+    type: correct
+    field: goals
+    content: >-
+      Success looks like a product analyst or UX researcher who no longer thinks about the tool
+      itself. Identifying frustration signals (rage clicks, error clicks, dead clicks) that indicate
+      UX problems has become part of their natural rhythm, and they have started watching session
+      replays to understand the context behind quantitative metrics — a sign the product has
+      graduated from experiment to infrastructure. You would also notice them onboarding others into
+      FullStory, which is the strongest signal of all.
+    verified: true
+    upvotes: 2

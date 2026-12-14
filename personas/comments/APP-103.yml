@@ -1,0 +1,41 @@
+persona_pid: APP-103
+persona_name: The PagerDuty On-Call Engineer
+persona_file: apps/pagerduty-primary-user.md
+comments:
+  - id: c001
+    author: liu-design
+    date: 2025-10-05T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      To use Pagerduty as the central system that lets them get paged only for things that require
+      human intervention right now. As a software engineer or site reliability engineer, their
+      deeper intention is diagnosing and resolve incidents fast enough to minimize user impact.
+    verified: false
+    upvotes: 8
+  - id: c002
+    author: bensells
+    date: 2025-11-07T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      The tangible end-state: a software engineer or site reliability engineer who can get paged
+      only for things that require human intervention right now reliably and without workarounds.
+      Pagerduty has absorbed the friction that used to come from alert fatigue from noisy,
+      low-signal pages that train them to under-respond, freeing them to spend their energy on
+      diagnosing and resolve incidents fast enough to minimize user impact.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: apisara
+    date: 2026-02-12T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      They remember exactly when it happened — trying to get paged only for things that require
+      human intervention right now while fighting alert fatigue from noisy, low-signal pages that
+      train them to under-respond. Pagerduty resolved both tensions at once. From that point on, the
+      question shifted from "should we keep using this?" to "how do we build more of our process
+      around it?".
+    verified: false
+    upvotes: 3

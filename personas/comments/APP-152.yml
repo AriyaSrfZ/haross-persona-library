@@ -1,0 +1,54 @@
+persona_pid: APP-152
+persona_name: The Pendo Product Manager
+persona_file: apps/pendo-product-manager.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-25T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      They remember exactly when it happened — trying to track feature adoption and identify which
+      features users discover vs. which they ignore while fighting too many guides and tooltips
+      create a cluttered experience that users learn to dismiss. Pendo resolved both tensions at
+      once. From that point on, the question shifted from "should we keep using this?" to "how do we
+      build more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-11-26T00:00:00.000Z
+    type: confirm
+    field: scenario
+    content: >-
+      When I'm launching a new dashboard feature, I want to track feature adoption and identify
+      which features users discover vs. which they ignore, so I can build in-app guides and tooltips
+      that help users find value without overwhelming them.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: nfounder
+    date: 2025-12-22T00:00:00.000Z
+    type: correct
+    field: frustrations
+    content: >-
+      The clearest signal is frequency and depth: they are in Pendo daily, and their usage has
+      expanded beyond the initial use case. They consistently track feature adoption and identify
+      which features users discover vs. which they ignore, and they have started running NPS and
+      CSAT surveys at key moments to measure user satisfaction in context. When someone asks how
+      they manage their workflow, Pendo is the first thing they mention.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: emmaT-data
+    date: 2026-01-30T00:00:00.000Z
+    type: correct
+    field: intention
+    content: >-
+      Churn starts the day they build a workaround for too many guides and tooltips create a
+      cluttered experience that users learn to dismiss. Workarounds are tolerable for a quarter —
+      after that, they become proof that Pendo does not understand the use case. Given their belief
+      that low feature adoption is usually a discovery problem, not a value problem — users don't
+      use what they don't find, a persistent gap here is existential for the relationship.
+    verified: false
+    upvotes: 3

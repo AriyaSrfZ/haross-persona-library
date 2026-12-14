@@ -1,0 +1,81 @@
+persona_pid: APP-093
+persona_name: The Hotjar Session Watcher
+persona_file: apps/hotjar-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-15T00:00:00.000Z
+    type: edge-case
+    field: worldview
+    content: >-
+      To use Hotjar as the central system that lets them see what users do on specific pages and
+      flows — not just that they left, but what they did before leaving. As a product manager,
+      growth marketer, or UX designer, their deeper intention is finding usability problems that
+      don't surface in surveys or analytics.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: bensells
+    date: 2025-10-30T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When I'm filtering for sessions from the past 7 days that include the checkout, I want to see
+      what users do on specific pages and flows — not just that they left, but what they did before
+      leaving, so I can find usability problems that don't surface in surveys or analytics.
+    verified: false
+    upvotes: 4
+  - id: c003
+    author: alex-supp
+    date: 2025-12-21T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The realization came at scale. When it was just them, the friction of session noise —
+      recordings of bots, internal traffic, and edge cases that waste review time was manageable.
+      But once the team grew and the stakes increased, Hotjar was the only thing preventing the
+      process from collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 15
+  - id: c004
+    author: liu-design
+    date: 2026-01-10T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      When the product delivers, a product manager, growth marketer, or UX designer can see what
+      users do on specific pages and flows — not just that they left, but what they did before
+      leaving as a matter of course. The problems they used to face — especially session noise —
+      recordings of bots, internal traffic, and edge cases that waste review time — have been
+      replaced by a workflow where finding usability problems that don't surface in surveys or
+      analytics is the default, not the aspiration.
+    verified: false
+    upvotes: 4
+  - id: c005
+    author: emmaT-data
+    date: 2026-02-15T00:00:00.000Z
+    type: correct
+    field: outcome
+    content: >-
+      The evaluation of alternatives begins when finding the right sessions in a library of
+      thousands without good filtering intersects with a high-stakes moment in their workflow. They
+      fundamentally believe that watching one user struggle for 3 minutes is worth more than reading
+      500 survey responses. If Hotjar fails them at exactly the wrong time — when the pressure
+      around session noise — recordings of bots, internal traffic, is highest — the trust damage is
+      difficult to repair.
+    verified: true
+    upvotes: 0
+  - id: c006
+    author: priya-growth
+    date: 2026-02-19T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      The clearest signal is frequency and depth: they are in Hotjar daily, and their usage has
+      expanded beyond the initial use case. They consistently see what users do on specific pages
+      and flows — not just that they left, but what they did before leaving, and they have started
+      building evidence for design changes that stakeholders would otherwise debate based on
+      opinion. When someone asks how they manage their workflow, Hotjar is the first thing they
+      mention.
+    verified: false
+    upvotes: 0

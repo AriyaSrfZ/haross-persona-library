@@ -1,0 +1,54 @@
+persona_pid: APP-170
+persona_name: The Readwise Knowledge Synthesizer
+persona_file: apps/readwise-knowledge-builder.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-10-14T00:00:00.000Z
+    type: correct
+    field: jtbd
+    content: >-
+      The realization came at scale. When it was just them, the friction of the daily review emails
+      can feel like a chore if the highlights aren't curated — quantity dilutes quality was
+      manageable. But once the team grew and the stakes increased, Readwise was the only thing
+      preventing the process from collapsing. That was when it went from "nice to have" to
+      non-negotiable.
+    verified: true
+    upvotes: 13
+  - id: c002
+    author: priya-growth
+    date: 2025-10-16T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      When I'm writing a strategy memo about pricing models, I want to capture highlights from every
+      reading source (Kindle, web, podcasts, PDFs) in one place, so I can resurface forgotten
+      highlights through daily review to reinforce key insights.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2025-10-30T00:00:00.000Z
+    type: context
+    field: success_signal
+    content: >-
+      The clearest signal is frequency and depth: they are in Readwise daily, and their usage has
+      expanded beyond the initial use case. They consistently capture highlights from every reading
+      source (Kindle, web, podcasts, PDFs) in one place, and they have started exporting highlights
+      to their note-taking system (Obsidian, Notion, Logseq) with metadata preserved. When someone
+      asks how they manage their workflow, Readwise is the first thing they mention.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: k8s-nerd
+    date: 2025-12-19T00:00:00.000Z
+    type: edge-case
+    field: churn_trigger
+    content: >-
+      Churn starts the day they build a workaround for the daily review emails can feel like a chore
+      if the highlights aren't curated — quantity dilutes quality. Workarounds are tolerable for a
+      quarter — after that, they become proof that Readwise does not understand the use case. Given
+      their belief that reading without retention is entertainment, not learning — the highlight is
+      where learning begins, a persistent gap here is existential for the relationship.
+    verified: true
+    upvotes: 0

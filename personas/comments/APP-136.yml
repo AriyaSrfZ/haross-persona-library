@@ -1,0 +1,55 @@
+persona_pid: APP-136
+persona_name: The Sentry Error Wrangler
+persona_file: apps/sentry-developer.md
+comments:
+  - id: c001
+    author: tqa-rachel
+    date: 2025-11-29T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when grouping
+      algorithms that split one bug into multiple issues or merge different bugs into one happens
+      for the third time in a month and nothing has improved. Their worldview is clear: every error
+      in production is a user having a bad experience — even if they don't report it. When Sentry
+      violates that principle repeatedly, they start evaluating alternatives not out of curiosity
+      but out of necessity.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: alex-supp
+    date: 2025-12-01T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      They had tried to group related errors so the same bug doesn't show up as 500 separate events
+      with other tools before, but every alternative still left them dealing with grouping
+      algorithms that split one bug into multiple issues or merge different bugs into one. The first
+      time Sentry handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: apisara
+    date: 2026-01-22T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When things are working, you see them grouping related errors so the same bug doesn't show up
+      as 500 separate events without hesitation — it has become routine, not effortful. They are
+      actively setting up alerts that fire for new issues but don't spam the channel with known
+      problems, and they reference Sentry in conversations with teammates as the way things get
+      done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: jmartinez42
+    date: 2026-02-04T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      When I'm grouped into 47 issues, I want to group related errors so the same bug doesn't show
+      up as 500 separate events, so I can set up alerts that fire for new issues but don't spam the
+      channel with known problems.
+    verified: false
+    upvotes: 0

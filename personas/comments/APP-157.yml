@@ -1,0 +1,43 @@
+persona_pid: APP-157
+persona_name: The Raycast Workflow Automator
+persona_file: apps/raycast-power-user.md
+comments:
+  - id: c001
+    author: danfigma
+    date: 2025-10-08T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When I'm starting their day, I want to replace context-switching with instant commands that
+      execute without leaving the current context, so I can stop worrying about extension quality
+      varies widely — some are polished, others are and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-10-30T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      Success looks like a developer or technical power user on macOS who no longer thinks about the
+      tool itself. Replacing context-switching with instant commands that execute without leaving
+      the current context has become part of their natural rhythm, and they have started automating
+      repetitive workflows (standup notes, time tracking, API lookups) with custom extensions — a
+      sign the product has graduated from experiment to infrastructure. You would also notice them
+      onboarding others into Raycast, which is the strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: emmaT-data
+    date: 2026-01-23T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      They had tried to replace context-switching with instant commands that execute without leaving
+      the current context with other tools before, but every alternative still left them dealing
+      with extension quality varies widely — some are polished, others are abandoned or buggy. The
+      first time Raycast handled that scenario cleanly, they understood the difference between a
+      tool that technically works and a tool that actually fits. That distinction was the aha
+      moment.
+    verified: true
+    upvotes: 0

@@ -1,0 +1,67 @@
+persona_pid: APP-004
+persona_name: The Arc Browser Power User
+persona_file: apps/arc-primary-user.md
+comments:
+  - id: c001
+    author: agile-mj
+    date: 2025-12-11T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      To use Arc as the central system that lets them organize browser-based work by context, not by
+      recency of opening. As a developer, designer, or technical knowledge worker, their deeper
+      intention is reducing the cognitive overhead of deciding which tab to close and which to keep.
+    verified: true
+    upvotes: 5
+  - id: c002
+    author: alex-supp
+    date: 2025-12-16T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      The tangible end-state: a developer, designer, or technical knowledge worker who can organize
+      browser-based work by context, not by recency of opening reliably and without workarounds. Arc
+      has absorbed the friction that used to come from the sync reliability across devices — the
+      Space structure that's perfect on their Mac sometimes doesn't translate cleanly to their
+      MacBook, freeing them to spend their energy on reducing the cognitive overhead of deciding
+      which tab to close and which to keep.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: morganwrites
+    date: 2025-12-18T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Arc unprompted to reduce the cognitive overhead of deciding which tab to close and which to
+      keep. Before that, the sync reliability across devices — the Space structure that's perfect on
+      their Mac sometimes doesn't translate cleanly to their MacBook was just accepted as normal.
+      Seeing the tool eliminate that friction for someone else confirmed it was not just a personal
+      preference.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: jmartinez42
+    date: 2025-12-31T00:00:00.000Z
+    type: confirm
+    field: worldview
+    content: >-
+      When I'm in their "Client Work" Space — 3 pinned tabs for the client's, I want to organize
+      browser-based work by context, not by recency of opening, so I can reduce the cognitive
+      overhead of deciding which tab to close and which to keep.
+    verified: false
+    upvotes: 11
+  - id: c005
+    author: bensells
+    date: 2026-01-09T00:00:00.000Z
+    type: edge-case
+    field: impact
+    content: >-
+      When things are working, you see them organizing browser-based work by context, not by recency
+      of opening without hesitation — it has become routine, not effortful. They are actively
+      reducing the cognitive overhead of deciding which tab to close and which to keep, and they
+      reference Arc in conversations with teammates as the way things get done. Their usage is
+      consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 6

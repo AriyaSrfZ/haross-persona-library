@@ -1,0 +1,41 @@
+persona_pid: APP-175
+persona_name: The Pitch Startup Storyteller
+persona_file: apps/pitch-startup-founder.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-10-02T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      The aha moment happened the first time they used Pitch and discovered they no longer had to
+      deal with the template library is good but finding the right starting point for specific use
+      cases takes time. What used to require manual workarounds suddenly had a direct solution. That
+      was the moment Pitch stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: alex-supp
+    date: 2025-12-02T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      When I'm preparing for a Series A fundraising round, I want to create polished presentations
+      from templates that look good with minimal customization, so I can stop worrying about the
+      template library is good but finding the right starting and focus on the work that matters.
+    verified: false
+    upvotes: 4
+  - id: c003
+    author: kiran-ops
+    date: 2026-01-15T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      Success looks like a startup founder, head of product, or strategy lead who no longer thinks
+      about the tool itself. Creating polished presentations from templates that look good with
+      minimal customization has become part of their natural rhythm, and they have started
+      collaborating with team members in real time on the same deck — a sign the product has
+      graduated from experiment to infrastructure. You would also notice them onboarding others into
+      Pitch, which is the strongest signal of all.
+    verified: false
+    upvotes: 0

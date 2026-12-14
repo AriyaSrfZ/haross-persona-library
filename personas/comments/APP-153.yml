@@ -1,0 +1,43 @@
+persona_pid: APP-153
+persona_name: The Segment Data Architect
+persona_file: apps/segment-data-engineer.md
+comments:
+  - id: c001
+    author: freelance-dani
+    date: 2025-10-19T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      It clicked during a real work moment. As a data engineer or analytics engineer, they had long
+      struggled with developers add tracking events without consulting the tracking plan, creating
+      inconsistencies, and Segment handled it in a way that made the old approach feel absurd. That
+      single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: false
+    upvotes: 14
+  - id: c002
+    author: alex-supp
+    date: 2025-10-30T00:00:00.000Z
+    type: context
+    field: composability
+    content: >-
+      When I'm tracing the issue: a frontend developer renamed an event, I want to enforce a
+      tracking plan that ensures consistent event naming and property schemas across all sources, so
+      I can stop worrying about developers add tracking events without consulting the tracking plan,
+      creating and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: bensells
+    date: 2025-11-02T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >-
+      Success looks like a data engineer or analytics engineer who no longer thinks about the tool
+      itself. Enforcing a tracking plan that ensures consistent event naming and property schemas
+      across all sources has become part of their natural rhythm, and they have started routing
+      customer data to 10–30 downstream destinations without maintaining separate integrations for
+      each — a sign the product has graduated from experiment to infrastructure. You would also
+      notice them onboarding others into Segment, which is the strongest signal of all.
+    verified: false
+    upvotes: 0

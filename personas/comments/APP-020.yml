@@ -1,0 +1,67 @@
+persona_pid: APP-020
+persona_name: The Deel Global HR Manager
+persona_file: apps/deel-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-11-03T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      To use Deel as the central system that lets them hire and pay people in new countries without
+      a legal entity or a six-month setup. As a HR manager, people ops lead, or COO, their deeper
+      intention is maintaining compliance with local labor law without becoming an expert in every
+      jurisdiction.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2025-11-18T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When Deel is working well for them, hiring and pay people in new countries without a legal
+      entity or a six-month setup becomes second nature rather than a struggle. The frustration of
+      pricing that compounds as headcount grows internationally — Deel per-seat costs become
+      significant faster than expected is no longer part of their daily experience, and they can
+      focus on maintaining compliance with local labor law without becoming an expert in every
+      jurisdiction.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: kiran-ops
+    date: 2025-11-26T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      It clicked during a real work moment. As a HR manager, people ops lead, or COO, they had long
+      struggled with pricing that compounds as headcount grows internationally — Deel per-seat costs
+      become significant faster than expected, and Deel handled it in a way that made the old
+      approach feel absurd. That single interaction proved the tool understood their actual
+      workflow, not just a generic version of it.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: agile-mj
+    date: 2025-12-02T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When I'm engineering role, I want to hire and pay people in new countries without a legal
+      entity or a six-month setup, so I can maintain compliance with local labor law without
+      becoming an expert in every jurisdiction.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: priya-growth
+    date: 2025-12-07T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      The clearest signal is frequency and depth: they are in Deel daily, and their usage has
+      expanded beyond the initial use case. They consistently hire and pay people in new countries
+      without a legal entity or a six-month setup, and they have started giving contractors and
+      employees a self-service experience for contracts and payments. When someone asks how they
+      manage their workflow, Deel is the first thing they mention.
+    verified: false
+    upvotes: 0

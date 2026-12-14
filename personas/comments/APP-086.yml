@@ -1,0 +1,80 @@
+persona_pid: APP-086
+persona_name: The Typeform Research and Marketing User
+persona_file: apps/typeform-primary-user.md
+comments:
+  - id: c001
+    author: devmarques
+    date: 2025-11-10T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      The clearest signal is frequency and depth: they are in Typeform daily, and their usage has
+      expanded beyond the initial use case. They consistently collect high-quality, complete
+      responses from people who would otherwise bail halfway through, and they have started getting
+      responses into the tools they actually work in without manually exporting a. When someone asks
+      how they manage their workflow, Typeform is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-12-14T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      When Typeform is working well for them, collecting high-quality, complete responses from
+      people who would otherwise bail halfway through becomes second nature rather than a struggle.
+      The frustration of conditional logic that works for simple branches but breaks down on complex
+      routing is no longer part of their daily experience, and they can focus on routing different
+      respondents to different questions without the form feeling like a flowchart.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: apisara
+    date: 2025-12-21T00:00:00.000Z
+    type: correct
+    field: scenario
+    content: >-
+      They will leave when conditional logic that works for simple branches but breaks down on
+      complex routing becomes the norm rather than the exception. As an UX researcher, marketer, or
+      operations person who believes that form completion is a UX problem, not a content problem,
+      they have zero patience for tools that create more problems than they solve. The trigger is
+      specific: response limits on lower plans that are hit right when a campaign goes well,
+      combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: modcarlos
+    date: 2026-01-17T00:00:00.000Z
+    type: correct
+    field: context
+    content: >-
+      When I'm designing a post-purchase survey for an e-commerce client, I want to collect
+      high-quality, complete responses from people who would otherwise bail halfway through, so I
+      can route different respondents to different questions without the form feeling like a
+      flowchart.
+    verified: false
+    upvotes: 4
+  - id: c005
+    author: tqa-rachel
+    date: 2026-01-21T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      To use Typeform as the central system that lets them collect high-quality, complete responses
+      from people who would otherwise bail halfway through. As an UX researcher, marketer, or
+      operations person, their deeper intention is routing different respondents to different
+      questions without the form feeling like a flowchart.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: morganwrites
+    date: 2026-02-06T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      The realization came at scale. When it was just them, the friction of conditional logic that
+      works for simple branches but breaks down on complex routing was manageable. But once the team
+      grew and the stakes increased, Typeform was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 0

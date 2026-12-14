@@ -1,0 +1,65 @@
+persona_pid: APP-035
+persona_name: The Grammarly Professional Writer
+persona_file: apps/grammarly-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-07T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When Grammarly is working well for them, producing written communication that reflects their
+      professional standard, not their typing speed becomes second nature rather than a struggle.
+      The frustration of suggestions that are grammatically correct but stylistically wrong for
+      their voice is no longer part of their daily experience, and they can focus on catching errors
+      before they're seen by someone who will judge them for it.
+    verified: false
+    upvotes: 7
+  - id: c002
+    author: emmaT-data
+    date: 2025-11-24T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      The aha moment happened the first time they used Grammarly and discovered they no longer had
+      to deal with suggestions that are grammatically correct but stylistically wrong for their
+      voice. What used to require manual workarounds suddenly had a direct solution. That was the
+      moment Grammarly stopped being another tool and became essential infrastructure.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: kiran-ops
+    date: 2025-12-20T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      To use Grammarly as the central system that lets them produce written communication that
+      reflects their professional standard, not their typing speed. As a professional writer,
+      business analyst, marketer, or, their deeper intention is catching errors before they're seen
+      by someone who will judge them for it.
+    verified: false
+    upvotes: 2
+  - id: c004
+    author: tqa-rachel
+    date: 2026-01-12T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      When I'm writing a proposal to a new enterprise client, I want to produce written
+      communication that reflects their professional standard, not their typing speed, so I can
+      catch errors before they're seen by someone who will judge them for it.
+    verified: false
+    upvotes: 5
+  - id: c005
+    author: agile-mj
+    date: 2026-01-26T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      The clearest signal is frequency and depth: they are in Grammarly daily, and their usage has
+      expanded beyond the initial use case. They consistently produce written communication that
+      reflects their professional standard, not their typing speed, and they have started adjusting
+      tone and formality to match the context without rewriting everything. When someone asks how
+      they manage their workflow, Grammarly is the first thing they mention.
+    verified: false
+    upvotes: 2

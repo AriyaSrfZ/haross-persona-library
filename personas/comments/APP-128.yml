@@ -1,0 +1,55 @@
+persona_pid: APP-128
+persona_name: The Intercom Support Lead
+persona_file: apps/intercom-support-lead.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-10-07T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      The real churn trigger is not a missing feature — it is a broken promise. They chose Intercom
+      because it was supposed to prevent exactly this: the chatbot that answers the wrong question
+      and frustrates customers before they reach a human. When that keeps happening, and their core
+      belief that fast support is good; correct support is better; empathetic support is best is
+      violated repeatedly, the switching cost starts to look like an investment rather than a
+      barrier.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: modcarlos
+    date: 2025-10-22T00:00:00.000Z
+    type: context
+    field: composability
+    content: >-
+      Success looks like a customer support lead or manager who no longer thinks about the tool
+      itself. Keeping first response time under 5 minutes during business hours has become part of
+      their natural rhythm, and they have started automating answers to repetitive questions without
+      degrading the customer experience — a sign the product has graduated from experiment to
+      infrastructure. You would also notice them onboarding others into Intercom, which is the
+      strongest signal of all.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2025-11-04T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      When I'm sending a message through the widget at 4:55 PM, I want to keep first response time
+      under 5 minutes during business hours, so I can stop worrying about the chatbot that answers
+      the wrong question and frustrates customers and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: liu-design
+    date: 2025-12-08T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      The realization came at scale. When it was just them, the friction of the chatbot that answers
+      the wrong question and frustrates customers before they reach a human was manageable. But once
+      the team grew and the stakes increased, Intercom was the only thing preventing the process
+      from collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 0

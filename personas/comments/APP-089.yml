@@ -1,0 +1,42 @@
+persona_pid: APP-089
+persona_name: The Webflow No-Code Designer
+persona_file: apps/webflow-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-11-26T00:00:00.000Z
+    type: edge-case
+    field: goals
+    content: >-
+      They remember exactly when it happened — trying to build marketing sites that look exactly
+      like the design without a game of telephone with developers while fighting the Webflow
+      learning curve that was steep enough to lose three colleagues who tried. Webflow resolved both
+      tensions at once. From that point on, the question shifted from "should we keep using this?"
+      to "how do we build more of our process around it?".
+    verified: true
+    upvotes: 1
+  - id: c002
+    author: tqa-rachel
+    date: 2025-12-07T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      To use Webflow as the central system that lets them build marketing sites that look exactly
+      like the design without a game of telephone with developers. As a designer — visual, brand, or
+      marketing —, their deeper intention is making content updates themselves so they're not
+      bottlenecked on engineering.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2026-01-30T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      When Webflow is working well for them, building marketing sites that look exactly like the
+      design without a game of telephone with developers becomes second nature rather than a
+      struggle. The frustration of the Webflow learning curve that was steep enough to lose three
+      colleagues who tried is no longer part of their daily experience, and they can focus on making
+      content updates themselves so they're not bottlenecked on engineering.
+    verified: true
+    upvotes: 0

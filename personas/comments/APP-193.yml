@@ -1,0 +1,56 @@
+persona_pid: APP-193
+persona_name: The Attio Revenue Operations Lead
+persona_file: apps/attio-revenue-ops.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-21T00:00:00.000Z
+    type: edge-case
+    field: goals
+    content: >-
+      Success looks like a revenue operations lead or head of sales operations who no longer thinks
+      about the tool itself. Designing custom objects and relationships that model the company's
+      specific sales process has become part of their natural rhythm, and they have started keeping
+      CRM data accurate with real-time enrichment and automatic deduplication — a sign the product
+      has graduated from experiment to infrastructure. You would also notice them onboarding others
+      into Attio, which is the strongest signal of all.
+    verified: false
+    upvotes: 5
+  - id: c002
+    author: jmartinez42
+    date: 2025-12-04T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      When I'm expanding from SMB to mid-market sales, I want to design custom objects and
+      relationships that model the company's specific sales process, so I can stop worrying about
+      the integration ecosystem is growing but still smaller than HubSpot's and focus on the work
+      that matters.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: apisara
+    date: 2025-12-14T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      Churn starts the day they build a workaround for the integration ecosystem is growing but
+      still smaller than HubSpot's or Salesforce's. Workarounds are tolerable for a quarter — after
+      that, they become proof that Attio does not understand the use case. Given their belief that a
+      CRM should adapt to the business, not force the business to adapt to the CRM, a persistent gap
+      here is existential for the relationship.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: nfounder
+    date: 2026-01-11T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Attio unprompted to keep CRM data accurate with real-time enrichment and automatic
+      deduplication. Before that, the integration ecosystem is growing but still smaller than
+      HubSpot's or Salesforce's was just accepted as normal. Seeing the tool eliminate that friction
+      for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 12

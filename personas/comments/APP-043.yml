@@ -1,0 +1,78 @@
+persona_pid: APP-043
+persona_name: The Linear Startup Engineer
+persona_file: apps/linear-primary-user.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-11-23T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      Success looks like a software engineer who no longer thinks about the tool itself. Tracking
+      their work without the tool requiring more work than the work has become part of their natural
+      rhythm, and they have started surfacing blockers and priorities without a standup for every
+      question — a sign the product has graduated from experiment to infrastructure. You would also
+      notice them onboarding others into Linear, which is the strongest signal of all.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: emmaT-data
+    date: 2025-12-08T00:00:00.000Z
+    type: add
+    field: intention
+    content: >-
+      The evaluation of alternatives begins when estimation discussions that produce numbers nobody
+      believes intersects with a high-stakes moment in their workflow. They fundamentally believe
+      that software tools should have opinions — the absence of opinion is a design failure. If
+      Linear fails them at exactly the wrong time — when the pressure around issue hygiene problems
+      — stale issues, wrong priorities, is highest — the trust damage is difficult to repair.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: kiran-ops
+    date: 2025-12-11T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      Before Linear, issue hygiene problems — stale issues, wrong priorities, wrong assignees — that
+      accumulate in any system was a recurring problem that a software engineer simply absorbed as a
+      cost of the job. The turning point came during a routine workflow: they realized Linear could
+      let them track their work without the tool requiring more work than the work, and that changed
+      how they approached the entire process.
+    verified: false
+    upvotes: 8
+  - id: c004
+    author: freelance-dani
+    date: 2025-12-30T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      When I'm back from a two-day sprint on a difficult bug, I want to track their work without the
+      tool requiring more work than the work, so I can stop worrying about issue hygiene problems —
+      stale issues, wrong priorities, wrong assignees and focus on the work that matters.
+    verified: true
+    upvotes: 0
+  - id: c005
+    author: nfounder
+    date: 2026-01-02T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      To use Linear as the central system that lets them track their work without the tool requiring
+      more work than the work. As a software engineer, their deeper intention is surfacing blockers
+      and priorities without a standup for every question.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: devmarques
+    date: 2026-01-25T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      The tangible end-state: a software engineer who can track their work without the tool
+      requiring more work than the work reliably and without workarounds. Linear has absorbed the
+      friction that used to come from issue hygiene problems — stale issues, wrong priorities, wrong
+      assignees — that accumulate in any system, freeing them to spend their energy on surfacing
+      blockers and priorities without a standup for every question.
+    verified: true
+    upvotes: 0

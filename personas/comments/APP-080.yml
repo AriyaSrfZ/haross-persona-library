@@ -1,0 +1,28 @@
+persona_pid: APP-080
+persona_name: The Substack Independent Writer
+persona_file: apps/substack-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-10-02T00:00:00.000Z
+    type: edge-case
+    field: success_signal
+    content: >-
+      To use Substack as the central system that lets them write things that are good enough that
+      readers stay and pay. As a journalist, essayist, researcher, or domain expert, their deeper
+      intention is growing the free list without the growth feeling like it's warping the writing.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: tqa-rachel
+    date: 2025-12-23T00:00:00.000Z
+    type: add
+    field: outcome
+    content: >-
+      When Substack is working well for them, writing things that are good enough that readers stay
+      and pay becomes second nature rather than a struggle. The frustration of discoverability that
+      depends heavily on existing audience size — the cold start is real is no longer part of their
+      daily experience, and they can focus on growing the free list without the growth feeling like
+      it's warping the writing.
+    verified: false
+    upvotes: 0

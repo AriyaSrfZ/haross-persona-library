@@ -1,0 +1,56 @@
+persona_pid: APP-179
+persona_name: The Spline 3D Web Designer
+persona_file: apps/spline-3d-designer.md
+comments:
+  - id: c001
+    author: liu-design
+    date: 2025-11-02T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      When I'm wanting a landing page that stands out, I want to create 3D objects and scenes that
+      embed directly into web pages with interactions, so I can stop worrying about performance on
+      mobile devices is unpredictable — what runs smoothly and focus on the work that matters.
+    verified: true
+    upvotes: 11
+  - id: c002
+    author: agile-mj
+    date: 2025-12-04T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Spline unprompted to design animated 3D illustrations that replace flat hero sections with
+      depth and motion. Before that, performance on mobile devices is unpredictable — what runs
+      smoothly on desktop can stutter on phones was just accepted as normal. Seeing the tool
+      eliminate that friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 13
+  - id: c003
+    author: devmarques
+    date: 2025-12-16T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      The evaluation of alternatives begins when the material and lighting system is simpler than
+      traditional 3D tools, limiting photorealism intersects with a high-stakes moment in their
+      workflow. They fundamentally believe that 3D on the web is no longer a gimmick — it's a design
+      language that communicates quality and innovation. If Spline fails them at exactly the wrong
+      time — when the pressure around performance on mobile devices is unpredictable — what is
+      highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: apisara
+    date: 2026-02-10T00:00:00.000Z
+    type: context
+    field: outcome
+    content: >-
+      Success looks like a web designer or creative developer who no longer thinks about the tool
+      itself. Creating 3D objects and scenes that embed directly into web pages with interactions
+      has become part of their natural rhythm, and they have started designing animated 3D
+      illustrations that replace flat hero sections with depth and motion — a sign the product has
+      graduated from experiment to infrastructure. You would also notice them onboarding others into
+      Spline, which is the strongest signal of all.
+    verified: false
+    upvotes: 1

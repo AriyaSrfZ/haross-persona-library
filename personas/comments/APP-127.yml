@@ -1,0 +1,41 @@
+persona_pid: APP-127
+persona_name: The Salesforce Admin
+persona_file: apps/salesforce-admin.md
+comments:
+  - id: c001
+    author: alex-supp
+    date: 2025-10-21T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      Before Salesforce, flow Builder that's powerful but crashes on complex flows and has limited
+      debugging was a recurring problem that a business analyst, operations manager, or former power
+      user simply absorbed as a cost of the job. The turning point came during a routine workflow:
+      they realized Salesforce could let them maintain data quality across accounts, contacts,
+      opportunities, and custom objects, and that changed how they approached the entire process.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: tqa-rachel
+    date: 2025-10-23T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >-
+      When I'm saling asks why the pipeline report shows $2M less, I want to maintain data quality
+      across accounts, contacts, opportunities, and custom objects, so I can build and maintain
+      automations (Flows) that reduce manual work for sales reps.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: sarah-cx
+    date: 2025-12-12T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      The clearest signal is frequency and depth: they are in Salesforce daily, and their usage has
+      expanded beyond the initial use case. They consistently maintain data quality across accounts,
+      contacts, opportunities, and custom objects, and they have started generating accurate reports
+      and dashboards for leadership without manual data cleanup. When someone asks how they manage
+      their workflow, Salesforce is the first thing they mention.
+    verified: false
+    upvotes: 4

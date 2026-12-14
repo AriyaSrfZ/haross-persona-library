@@ -1,0 +1,68 @@
+persona_pid: APP-016
+persona_name: The ConvertKit Creator Monetizer
+persona_file: apps/convertkit-primary-user.md
+comments:
+  - id: c001
+    author: freelance-dani
+    date: 2025-10-16T00:00:00.000Z
+    type: add
+    field: success_signal
+    content: >-
+      You know it is working when they stop looking for alternatives. As an online creator —
+      YouTuber, course seller, coach, author, or educator —, the proof is in behavior: they sell
+      digital products, courses, and memberships directly to their email audience on a predictable
+      cadence, and they have configured Convertkit to help with automating the email sequences that
+      move subscribers from discovery to purchase. Their investment in the tool deepens over time
+      rather than plateauing.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: modcarlos
+    date: 2025-10-29T00:00:00.000Z
+    type: edge-case
+    field: composability
+    content: >-
+      The tangible end-state: an online creator — YouTuber, course seller, coach, author, or
+      educator — who can sell digital products, courses, and memberships directly to their email
+      audience reliably and without workarounds. Convertkit has absorbed the friction that used to
+      come from automation builder that gets complex fast for multi-branch subscriber journeys,
+      freeing them to spend their energy on automating the email sequences that move subscribers
+      from discovery to purchase.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: morganwrites
+    date: 2025-12-21T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      To use Convertkit as the central system that lets them sell digital products, courses, and
+      memberships directly to their email audience. As an online creator — YouTuber, course seller,
+      coach, author, or educator —, their deeper intention is automating the email sequences that
+      move subscribers from discovery to purchase.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: danfigma
+    date: 2026-01-03T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      When I'm they've just launched a new course. Pre-launch subscribers get a, I want to sell
+      digital products, courses, and memberships directly to their email audience, so I can stop
+      worrying about automation builder that gets complex fast for multi-branch subscriber journeys
+      and focus on the work that matters.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: bensells
+    date: 2026-02-05T00:00:00.000Z
+    type: confirm
+    field: goals
+    content: >-
+      The realization came at scale. When it was just them, the friction of automation builder that
+      gets complex fast for multi-branch subscriber journeys was manageable. But once the team grew
+      and the stakes increased, Convertkit was the only thing preventing the process from
+      collapsing. That was when it went from "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 0

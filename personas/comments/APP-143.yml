@@ -1,0 +1,54 @@
+persona_pid: APP-143
+persona_name: The Todoist Productivity System Builder
+persona_file: apps/todoist-productivity-nerd.md
+comments:
+  - id: c001
+    author: freelance-dani
+    date: 2025-11-21T00:00:00.000Z
+    type: edge-case
+    field: intention
+    content: >-
+      When things are working, you see them capturing every task, idea, and commitment in under 10
+      seconds from any device without hesitation — it has become routine, not effortful. They are
+      actively surfacing the right tasks for the current context (energy, location, available time),
+      and they reference Todoist in conversations with teammates as the way things get done. Their
+      usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: nfounder
+    date: 2025-12-01T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      They had tried to capture every task, idea, and commitment in under 10 seconds from any device
+      with other tools before, but every alternative still left them dealing with no native
+      time-blocking or calendar integration that treats tasks as scheduled time. The first time
+      Todoist handled that scenario cleanly, they understood the difference between a tool that
+      technically works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 11
+  - id: c003
+    author: sarah-cx
+    date: 2026-01-06T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      When I'm opening Todoist for their weekly review, I want to capture every task, idea, and
+      commitment in under 10 seconds from any device, so I can surface the right tasks for the
+      current context (energy, location, available time).
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: jmartinez42
+    date: 2026-01-31T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      Churn starts the day they build a workaround for no native time-blocking or calendar
+      integration that treats tasks as scheduled time. Workarounds are tolerable for a quarter —
+      after that, they become proof that Todoist does not understand the use case. Given their
+      belief that productivity isn't about doing more — it's about knowing you're doing the right
+      things, a persistent gap here is existential for the relationship.
+    verified: true
+    upvotes: 0

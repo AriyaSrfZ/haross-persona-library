@@ -1,0 +1,79 @@
+persona_pid: APP-091
+persona_name: The Zapier Non-Technical Automator
+persona_file: apps/zapier-primary-user.md
+comments:
+  - id: c001
+    author: sarah-cx
+    date: 2025-10-02T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      To use Zapier as the central system that lets them automate repetitive work between the tools
+      they use every day. As an operations coordinator, marketing manager, or executive assistant,
+      their deeper intention is building Zaps they can maintain themselves without calling IT.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: bensells
+    date: 2025-10-05T00:00:00.000Z
+    type: context
+    field: impact
+    content: >-
+      The tangible end-state: an operations coordinator, marketing manager, or executive assistant
+      who can automate repetitive work between the tools they use every day reliably and without
+      workarounds. Zapier has absorbed the friction that used to come from error messages that tell
+      them a Zap failed but not what to do about it, freeing them to spend their energy on building
+      Zaps they can maintain themselves without calling IT.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: anonymous
+    date: 2026-01-14T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >
+      The broken Zap nobody touches is real and the reason is more specific than described. The
+      error notification emails went to whoever set up the Zap. That person left 14 months ago.
+      Their email was deactivated. The Zap broke silently for 3 weeks before someone noticed the
+      downstream data was wrong. We now have a shared inbox as the notification recipient for
+      everything.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: anonymous
+    date: 2026-01-22T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >
+      Missing: the pricing change anxiety. When Zapier moved to task-based pricing, existing Zaps
+      that felt "free" suddenly had a cost per run. Users who built during the old model now have
+      automations they're afraid to turn on because they don't know what the monthly bill will be.
+      The uncertainty is worse than the actual cost.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: anonymous
+    date: 2026-02-03T00:00:00.000Z
+    type: edge-case
+    field: identity
+    content: >
+      In agencies, the Zapier account owner and the Zap builder are often different people. A
+      developer sets up the complex Zaps; a non-technical ops person inherits them and is
+      responsible for them. The "afraid to touch" feeling isn't about the builder's capability —
+      it's about inheriting someone else's work without documentation. The persona describes a
+      builder. Many real primary users are inheritors.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: anonymous
+    date: 2026-02-11T00:00:00.000Z
+    type: correct
+    field: identity
+    content: >
+      "Non-technical" undersells a significant portion of Zapier's primary users. Many can code but
+      choose Zapier because the deploy-and-iterate cycle is faster than writing and hosting a
+      script. For these users, Zapier isn't a capability ceiling — it's a deliberate speed choice.
+      The distinction matters because their frustrations are different: they're not frustrated by
+      complexity, they're frustrated when Zapier can't do something a script would do in 10 lines.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,41 @@
+persona_pid: APP-167
+persona_name: The Notion AI Content Strategist
+persona_file: apps/notion-ai-writer.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-12-18T00:00:00.000Z
+    type: edge-case
+    field: worldview
+    content: >-
+      It clicked during a real work moment. As a content strategist, knowledge manager, or team
+      lead, they had long struggled with AI answers about the knowledge base sometimes hallucinate
+      content that doesn't exist in the workspace, and Notion Ai handled it in a way that made the
+      old approach feel absurd. That single interaction proved the tool understood their actual
+      workflow, not just a generic version of it.
+    verified: true
+    upvotes: 3
+  - id: c002
+    author: modcarlos
+    date: 2025-12-28T00:00:00.000Z
+    type: edge-case
+    field: intention
+    content: >-
+      When I'm producing a structured summary in 20 seconds, I want to summarize meeting transcripts
+      into structured notes with action items and decisions, so I can draft documents from existing
+      templates and context without starting from a blank page.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: nfounder
+    date: 2026-01-17T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      The clearest signal is frequency and depth: they are in Notion Ai daily, and their usage has
+      expanded beyond the initial use case. They consistently summarize meeting transcripts into
+      structured notes with action items and decisions, and they have started querying the team's
+      knowledge base in natural language instead of navigating a wiki hierarchy. When someone asks
+      how they manage their workflow, Notion Ai is the first thing they mention.
+    verified: false
+    upvotes: 9

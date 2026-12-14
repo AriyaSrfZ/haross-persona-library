@@ -1,0 +1,55 @@
+persona_pid: APP-145
+persona_name: The GitLab DevOps Engineer
+persona_file: apps/gitlab-devops-engineer.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-10-04T00:00:00.000Z
+    type: edge-case
+    field: scenario
+    content: >-
+      They remember exactly when it happened — trying to maintain CI/CD pipelines that run reliably
+      and complete in under 15 minutes while fighting CI pipeline configuration in YAML becomes
+      deeply nested and hard to maintain as complexity grows. GitLab resolved both tensions at once.
+      From that point on, the question shifted from "should we keep using this?" to "how do we build
+      more of our process around it?".
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: priya-growth
+    date: 2025-10-07T00:00:00.000Z
+    type: correct
+    field: identity
+    content: >-
+      When I'm migrating a team from a GitHub + CircleCI + Snyk stack to, I want to maintain CI/CD
+      pipelines that run reliably and complete in under 15 minutes, so I can implement security
+      scanning (SAST, DAST, dependency scanning) as part of the pipeline, not a separate step.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: bensells
+    date: 2025-10-23T00:00:00.000Z
+    type: correct
+    field: success_signal
+    content: >-
+      The clearest signal is frequency and depth: they are in GitLab daily, and their usage has
+      expanded beyond the initial use case. They consistently maintain CI/CD pipelines that run
+      reliably and complete in under 15 minutes, and they have started managing deployment
+      environments and promotion workflows from staging to production. When someone asks how they
+      manage their workflow, GitLab is the first thing they mention.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: agile-mj
+    date: 2025-12-31T00:00:00.000Z
+    type: correct
+    field: churn_trigger
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when CI pipeline
+      configuration in YAML becomes deeply nested and hard to maintain as complexity grows happens
+      for the third time in a month and nothing has improved. Their worldview is clear: tool
+      consolidation is worth the trade-off of individual feature depth — context-switching costs
+      more than missing features. When GitLab violates that principle repeatedly, they start
+      evaluating alternatives not out of curiosity but out of necessity.
+    verified: false
+    upvotes: 3

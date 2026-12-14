@@ -1,0 +1,56 @@
+persona_pid: APP-025
+persona_name: The Dropbox Cross-Functional File Sharer
+persona_file: apps/dropbox-primary-user.md
+comments:
+  - id: c001
+    author: liu-design
+    date: 2025-10-05T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      To use Dropbox as the central system that lets them share files and folders with external
+      collaborators without access provisioning pain. As a project manager, creative director, or
+      department lead, their deeper intention is ensuring the team is always working from the
+      current version of a file.
+    verified: false
+    upvotes: 2
+  - id: c002
+    author: emmaT-data
+    date: 2025-11-17T00:00:00.000Z
+    type: confirm
+    field: composability
+    content: >-
+      The tangible end-state: a project manager, creative director, or department lead who can share
+      files and folders with external collaborators without access provisioning pain reliably and
+      without workarounds. Dropbox has absorbed the friction that used to come from version chaos —
+      multiple people downloading, editing, and re-uploading creates a naming convention disaster
+      that no naming convention survives, freeing them to spend their energy on ensuring the team is
+      always working from the current version of a file.
+    verified: false
+    upvotes: 10
+  - id: c003
+    author: jmartinez42
+    date: 2026-01-26T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Dropbox unprompted to ensure the team is always working from the current version of a file.
+      Before that, version chaos — multiple people downloading, editing, and re-uploading creates a
+      naming convention disaster that no naming convention survives was just accepted as normal.
+      Seeing the tool eliminate that friction for someone else confirmed it was not just a personal
+      preference.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: sarah-cx
+    date: 2026-01-26T00:00:00.000Z
+    type: add
+    field: jtbd
+    content: >-
+      When I'm filing from a project completed eight months ago, I want to share files and folders
+      with external collaborators without access provisioning pain, so I can stop worrying about
+      version chaos — multiple people downloading, editing, and re-uploading creates and focus on
+      the work that matters.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,79 @@
+persona_pid: APP-055
+persona_name: The Notion Second-Brain Builder
+persona_file: apps/notion-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-11-04T00:00:00.000Z
+    type: confirm
+    field: aha_moment
+    content: >-
+      To use Notion as the central system that lets them have one place where everything lives and
+      can actually be found. As a solo founder, PM, or highly organized individual contributor,
+      their deeper intention is reducing the time between having a thought and capturing it in
+      context.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: danfigma
+    date: 2025-11-05T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      The tangible end-state: a solo founder, PM, or highly organized individual contributor who can
+      have one place where everything lives and can actually be found reliably and without
+      workarounds. Notion has absorbed the friction that used to come from performance on large
+      databases — the lag is a betrayal, freeing them to spend their energy on reducing the time
+      between having a thought and capturing it in context.
+    verified: true
+    upvotes: 1
+  - id: c003
+    author: anonymous
+    date: 2026-01-09T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >
+      Rebuilt my system twice. The second rebuild happened after 18 months when I realized the
+      system I'd built was optimizing for how I thought I worked, not how I actually worked. The
+      rebuild took a weekend. I found three databases I hadn't opened in 6 months. I deleted them.
+      The new system is 40% smaller and I use it more.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: anonymous
+    date: 2026-01-18T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >
+      Missing: the sharing problem. Notion pages shared externally load slowly, look different than
+      internal pages, and occasionally show workspace structure the sender didn't intend to expose.
+      The gap between "this is my internal page" and "this is what a client sees" is large enough
+      that many users maintain a separate tool (Notion Sites, Canva, Google Docs) just for external
+      sharing.
+    verified: false
+    upvotes: 0
+  - id: c005
+    author: anonymous
+    date: 2026-01-31T00:00:00.000Z
+    type: context
+    field: context
+    content: >
+      For teams (not solos), the failure mode is different. The problem isn't complexity the builder
+      can't manage — it's that teammates won't maintain what someone else built. The Notion
+      workspace becomes the system one person built and everyone else uses passively. Updates stop.
+      The system drifts from reality. The builder becomes the single point of failure for the whole
+      team's information architecture.
+    verified: false
+    upvotes: 0
+  - id: c006
+    author: anonymous
+    date: 2026-02-07T00:00:00.000Z
+    type: add
+    field: worldview
+    content: >
+      Missing worldview: "Notion is not a tool, it's a practice." The people who get the most out of
+      Notion treat it as a discipline — they review it, maintain it, and update it intentionally.
+      The people who get the least treat it as a place to put things. This distinction is more
+      predictive of Notion satisfaction than any feature set.
+    verified: false
+    upvotes: 0

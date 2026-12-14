@@ -1,0 +1,53 @@
+persona_pid: APP-074
+persona_name: The Segment Data Engineer
+persona_file: apps/segment-primary-user.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-12-20T00:00:00.000Z
+    type: add
+    field: goals
+    content: >-
+      To use Segment as the central system that lets them maintain a clean, consistent event schema
+      that all downstream tools can rely on. As a data engineer or analytics engineer, their deeper
+      intention is adding new data destinations without it becoming a multi-week integration
+      project.
+    verified: false
+    upvotes: 5
+  - id: c002
+    author: modcarlos
+    date: 2026-01-02T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      When Segment is working well for them, maintaining a clean, consistent event schema that all
+      downstream tools can rely on becomes second nature rather than a struggle. The frustration of
+      tracking plans that exist in Segment but aren't enforced anywhere events are sent is no longer
+      part of their daily experience, and they can focus on adding new data destinations without it
+      becoming a multi-week integration project.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: freelance-dani
+    date: 2026-01-27T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Segment unprompted to add new data destinations without it becoming a multi-week integration
+      project. Before that, tracking plans that exist in Segment but aren't enforced anywhere events
+      are sent was just accepted as normal. Seeing the tool eliminate that friction for someone else
+      confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 15
+  - id: c004
+    author: k8s-nerd
+    date: 2026-02-11T00:00:00.000Z
+    type: correct
+    field: identity
+    content: >-
+      When I'm Marketing has added a new ad platform, I want to maintain a clean, consistent event
+      schema that all downstream tools can rely on, so I can stop worrying about tracking plans that
+      exist in Segment but aren't enforced anywhere and focus on the work that matters.
+    verified: false
+    upvotes: 0

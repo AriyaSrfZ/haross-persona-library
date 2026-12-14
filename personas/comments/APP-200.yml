@@ -1,0 +1,55 @@
+persona_pid: APP-200
+persona_name: The Clerk Authentication Developer
+persona_file: apps/clerk-auth-developer.md
+comments:
+  - id: c001
+    author: priya-growth
+    date: 2025-10-11T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      When I'm building a new SaaS product, I want to implement complete auth flows (login, signup,
+      OAuth, email verification, MFA) with minimal custom code, so I can customize the auth UI to
+      match the product's design system without rebuilding from scratch.
+    verified: true
+    upvotes: 0
+  - id: c002
+    author: morganwrites
+    date: 2025-11-30T00:00:00.000Z
+    type: add
+    field: aha_moment
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Clerk unprompted to customize the auth UI to match the product's design system without
+      rebuilding from scratch. Before that, customizing the pre-built UI components beyond Clerk's
+      theming options sometimes requires CSS hacks was just accepted as normal. Seeing the tool
+      eliminate that friction for someone else confirmed it was not just a personal preference.
+    verified: false
+    upvotes: 2
+  - id: c003
+    author: sarah-cx
+    date: 2026-01-06T00:00:00.000Z
+    type: context
+    field: composability
+    content: >-
+      The evaluation of alternatives begins when migrating users from a previous auth system into
+      Clerk requires careful handling of password hashes and sessions intersects with a high-stakes
+      moment in their workflow. They fundamentally believe that authentication is solved
+      infrastructure — building it from scratch is like building your own database. If Clerk fails
+      them at exactly the wrong time — when the pressure around customizing the pre-built UI
+      components beyond Clerk's theming is highest — the trust damage is difficult to repair.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: freelance-dani
+    date: 2026-02-19T00:00:00.000Z
+    type: edge-case
+    field: jtbd
+    content: >-
+      The clearest signal is frequency and depth: they are in Clerk daily, and their usage has
+      expanded beyond the initial use case. They consistently implement complete auth flows (login,
+      signup, OAuth, email verification, MFA) with minimal custom code, and they have started
+      managing users, sessions, and organizations through a dashboard without building admin tools.
+      When someone asks how they manage their workflow, Clerk is the first thing they mention.
+    verified: false
+    upvotes: 0

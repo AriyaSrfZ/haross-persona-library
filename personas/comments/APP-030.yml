@@ -1,0 +1,55 @@
+persona_pid: APP-030
+persona_name: The Fly.io Container Developer
+persona_file: apps/flyio-primary-user.md
+comments:
+  - id: c001
+    author: modcarlos
+    date: 2025-11-26T00:00:00.000Z
+    type: add
+    field: context
+    content: >-
+      To use Fly.io as the central system that lets them deploy containerized applications to
+      multiple regions with a single command. As a backend or full-stack developer, their deeper
+      intention is running stateful workloads — databases, queues, persistent services — without a
+      managed service tier.
+    verified: false
+    upvotes: 3
+  - id: c002
+    author: emmaT-data
+    date: 2025-12-04T00:00:00.000Z
+    type: confirm
+    field: success_signal
+    content: >-
+      The realization came at scale. When it was just them, the friction of fly.io incident history
+      that has been significant enough to affect their uptime and their confidence in the platform
+      for production workloads was manageable. But once the team grew and the stakes increased,
+      Fly.io was the only thing preventing the process from collapsing. That was when it went from
+      "nice to have" to non-negotiable.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: priya-growth
+    date: 2025-12-08T00:00:00.000Z
+    type: confirm
+    field: context
+    content: >-
+      When I'm deploying a Phoenix application — Elixir, with WebSockets, I want to deploy
+      containerized applications to multiple regions with a single command, so I can stop worrying
+      about fly.io incident history that has been significant enough to affect and focus on the work
+      that matters.
+    verified: false
+    upvotes: 11
+  - id: c004
+    author: danfigma
+    date: 2025-12-10T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      When the product delivers, a backend or full-stack developer can deploy containerized
+      applications to multiple regions with a single command as a matter of course. The problems
+      they used to face — especially fly.io incident history that has been significant enough to
+      affect their uptime and their confidence in the platform for production workloads — have been
+      replaced by a workflow where running stateful workloads — databases, queues, persistent
+      services — without a managed service tier is the default, not the aspiration.
+    verified: false
+    upvotes: 0

@@ -1,0 +1,57 @@
+persona_pid: APP-131
+persona_name: The Asana Project Coordinator
+persona_file: apps/asana-project-coordinator.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-11-13T00:00:00.000Z
+    type: correct
+    field: aha_moment
+    content: >-
+      Success looks like a project coordinator, program manager, or PMO lead who no longer thinks
+      about the tool itself. Maintaining visibility across 10–30 active projects without
+      micromanaging each team has become part of their natural rhythm, and they have started
+      tracking cross-project dependencies so delays in one team surface before they cascade — a sign
+      the product has graduated from experiment to infrastructure. You would also notice them
+      onboarding others into Asana, which is the strongest signal of all.
+    verified: true
+    upvotes: 1
+  - id: c002
+    author: sarah-cx
+    date: 2025-11-21T00:00:00.000Z
+    type: confirm
+    field: jtbd
+    content: >-
+      They remember exactly when it happened — trying to maintain visibility across 10–30 active
+      projects without micromanaging each team while fighting portfolios that show project status
+      but not the why — "at risk" doesn't explain the blocker. Asana resolved both tensions at once.
+      From that point on, the question shifted from "should we keep using this?" to "how do we build
+      more of our process around it?".
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: priya-growth
+    date: 2025-11-27T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When I'm leadership wants a weekly update on the product launch —, I want to maintain
+      visibility across 10–30 active projects without micromanaging each team, so I can stop
+      worrying about portfolios that show project status but not the why — and focus on the work
+      that matters.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: jmartinez42
+    date: 2026-01-08T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when portfolios
+      that show project status but not the why — "at risk" doesn't explain the blocker happens for
+      the third time in a month and nothing has improved. Their worldview is clear: cross-functional
+      execution fails at the seams between teams, not within them. When Asana violates that
+      principle repeatedly, they start evaluating alternatives not out of curiosity but out of
+      necessity.
+    verified: false
+    upvotes: 0

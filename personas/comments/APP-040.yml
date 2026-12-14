@@ -1,0 +1,53 @@
+persona_pid: APP-040
+persona_name: The Intercom Customer Success Manager
+persona_file: apps/intercom-primary-user.md
+comments:
+  - id: c001
+    author: bensells
+    date: 2025-10-27T00:00:00.000Z
+    type: correct
+    field: composability
+    content: >-
+      To use Intercom as the central system that lets them resolve support conversations fast enough
+      that response time isn't a churn driver. As a customer success manager or support lead, their
+      deeper intention is surfacing at-risk accounts before the renewal conversation is already
+      lost.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: priya-growth
+    date: 2025-12-06T00:00:00.000Z
+    type: context
+    field: churn_trigger
+    content: >-
+      When I'm conversationing from the weekend, I want to resolve support conversations fast enough
+      that response time isn't a churn driver, so I can surface at-risk accounts before the renewal
+      conversation is already lost.
+    verified: false
+    upvotes: 3
+  - id: c003
+    author: kiran-ops
+    date: 2025-12-30T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      The tangible end-state: a customer success manager or support lead who can resolve support
+      conversations fast enough that response time isn't a churn driver reliably and without
+      workarounds. Intercom has absorbed the friction that used to come from conversations that
+      require context across email, Intercom, and Slack to understand, freeing them to spend their
+      energy on surfacing at-risk accounts before the renewal conversation is already lost.
+    verified: false
+    upvotes: 3
+  - id: c004
+    author: tqa-rachel
+    date: 2026-01-30T00:00:00.000Z
+    type: edge-case
+    field: intention
+    content: >-
+      They remember exactly when it happened — trying to resolve support conversations fast enough
+      that response time isn't a churn driver while fighting conversations that require context
+      across email, Intercom, and Slack to understand. Intercom resolved both tensions at once. From
+      that point on, the question shifted from "should we keep using this?" to "how do we build more
+      of our process around it?".
+    verified: false
+    upvotes: 0

@@ -1,0 +1,56 @@
+persona_pid: APP-045
+persona_name: The Liveblocks Collaboration Developer
+persona_file: apps/liveblocks-primary-user.md
+comments:
+  - id: c001
+    author: morganwrites
+    date: 2025-10-30T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      When the product delivers, a frontend or full-stack developer can ship collaborative features
+      that feel like Figma or Notion — not like a demo as a matter of course. The problems they used
+      to face — especially the debugging experience when real-time state gets out of sync in ways
+      that are hard to reproduce locally — have been replaced by a workflow where handling conflict
+      resolution and state sync without managing WebSocket infrastructure is the default, not the
+      aspiration.
+    verified: false
+    upvotes: 0
+  - id: c002
+    author: freelance-dani
+    date: 2026-01-13T00:00:00.000Z
+    type: edge-case
+    field: outcome
+    content: >-
+      To use Liveblocks as the central system that lets them ship collaborative features that feel
+      like Figma or Notion — not like a demo. As a frontend or full-stack developer, their deeper
+      intention is handling conflict resolution and state sync without managing WebSocket
+      infrastructure.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: agile-mj
+    date: 2026-02-02T00:00:00.000Z
+    type: confirm
+    field: intention
+    content: >-
+      When I'm building a shared annotation layer on top of their product's canvas, I want to ship
+      collaborative features that feel like Figma or Notion — not like a demo, so I can stop
+      worrying about the debugging experience when real-time state gets out of sync and focus on the
+      work that matters.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: danfigma
+    date: 2026-02-14T00:00:00.000Z
+    type: edge-case
+    field: aha_moment
+    content: >-
+      They had tried to ship collaborative features that feel like Figma or Notion — not like a demo
+      with other tools before, but every alternative still left them dealing with the debugging
+      experience when real-time state gets out of sync in ways that are hard to reproduce locally.
+      The first time Liveblocks handled that scenario cleanly, they understood the difference
+      between a tool that technically works and a tool that actually fits. That distinction was the
+      aha moment.
+    verified: false
+    upvotes: 0

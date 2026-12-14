@@ -1,0 +1,56 @@
+persona_pid: APP-165
+persona_name: The Harvest Freelance Time Tracker
+persona_file: apps/harvest-freelancer.md
+comments:
+  - id: c001
+    author: kiran-ops
+    date: 2025-11-15T00:00:00.000Z
+    type: confirm
+    field: identity
+    content: >-
+      When I'm juggling three active clients, I want to track billable hours accurately without the
+      tracking itself becoming a time sink, so I can generate invoices that are detailed enough for
+      clients and fast enough to send weekly or monthly.
+    verified: false
+    upvotes: 15
+  - id: c002
+    author: danfigma
+    date: 2025-11-23T00:00:00.000Z
+    type: confirm
+    field: impact
+    content: >-
+      The evaluation of alternatives begins when the invoicing templates are functional but don't
+      look as polished as dedicated invoicing tools intersects with a high-stakes moment in their
+      workflow. They fundamentally believe that time is the only inventory a freelancer has — if you
+      don't track it, you're giving it away. If Harvest fails them at exactly the wrong time — when
+      the pressure around forgetting to start or stop timers means reconstructing is highest — the
+      trust damage is difficult to repair.
+    verified: true
+    upvotes: 0
+  - id: c003
+    author: nfounder
+    date: 2025-12-05T00:00:00.000Z
+    type: confirm
+    field: frustrations
+    content: >-
+      When things are working, you see them tracking billable hours accurately without the tracking
+      itself becoming a time sink without hesitation — it has become routine, not effortful. They
+      are actively generating invoices that are detailed enough for clients and fast enough to send
+      weekly or monthly, and they reference Harvest in conversations with teammates as the way
+      things get done. Their usage is consistent and expanding into adjacent workflows.
+    verified: false
+    upvotes: 0
+  - id: c004
+    author: sarah-cx
+    date: 2026-02-10T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      The moment that sealed it was watching a teammate — someone who had been skeptical — reach for
+      Harvest unprompted to generate invoices that are detailed enough for clients and fast enough
+      to send weekly or monthly. Before that, forgetting to start or stop timers means
+      reconstructing time from memory, which is always inaccurate was just accepted as normal.
+      Seeing the tool eliminate that friction for someone else confirmed it was not just a personal
+      preference.
+    verified: false
+    upvotes: 8

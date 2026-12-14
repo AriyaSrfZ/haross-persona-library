@@ -1,0 +1,55 @@
+persona_pid: APP-185
+persona_name: The Craft Personal Document Creator
+persona_file: apps/craft-creative-writer.md
+comments:
+  - id: c001
+    author: jmartinez42
+    date: 2025-10-04T00:00:00.000Z
+    type: add
+    field: scenario
+    content: >-
+      They had tried to write and organize professional documents with beautiful formatting and
+      layout with other tools before, but every alternative still left them dealing with no Windows
+      or Android support limits collaboration with non-Apple colleagues. The first time Craft
+      handled that scenario cleanly, they understood the difference between a tool that technically
+      works and a tool that actually fits. That distinction was the aha moment.
+    verified: false
+    upvotes: 14
+  - id: c002
+    author: emmaT-data
+    date: 2025-10-10T00:00:00.000Z
+    type: add
+    field: churn_trigger
+    content: >-
+      They will leave when no Windows or Android support limits collaboration with non-Apple
+      colleagues becomes the norm rather than the exception. As a professional who believes that the
+      tool you write in affects how you write — a beautiful, focused environment produces better
+      thinking, they have zero patience for tools that create more problems than they solve. The
+      trigger is specific: the document structure (blocks, pages, spaces) has a learning curve for
+      people used to simple files, combined with no sign that the product team is addressing it.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: sarah-cx
+    date: 2025-12-17T00:00:00.000Z
+    type: add
+    field: impact
+    content: >-
+      When I'm writing a project proposal on an iPad during a flight, I want to write and organize
+      professional documents with beautiful formatting and layout, so I can work offline on any
+      Apple device and sync seamlessly when connected.
+    verified: true
+    upvotes: 0
+  - id: c004
+    author: bensells
+    date: 2026-01-01T00:00:00.000Z
+    type: add
+    field: frustrations
+    content: >-
+      The clearest signal is frequency and depth: they are in Craft daily, and their usage has
+      expanded beyond the initial use case. They consistently write and organize professional
+      documents with beautiful formatting and layout, and they have started creating visually rich
+      documents with embedded media, cards, and nested pages. When someone asks how they manage
+      their workflow, Craft is the first thing they mention.
+    verified: false
+    upvotes: 0

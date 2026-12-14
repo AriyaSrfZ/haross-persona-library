@@ -1,0 +1,57 @@
+persona_pid: APP-195
+persona_name: The Roam Research Networked Thinker
+persona_file: apps/roam-networked-thinker.md
+comments:
+  - id: c001
+    author: nfounder
+    date: 2025-11-16T00:00:00.000Z
+    type: context
+    field: identity
+    content: >-
+      You know it is working when they stop looking for alternatives. As a writer, researcher, or
+      knowledge worker, the proof is in behavior: they write daily notes that feed into a growing
+      knowledge graph without manual organization on a predictable cadence, and they have configured
+      Roam Research to help with discovering unexpected connections between ideas through
+      bidirectional links and graph exploration. Their investment in the tool deepens over time
+      rather than plateauing.
+    verified: false
+    upvotes: 7
+  - id: c002
+    author: apisara
+    date: 2025-11-21T00:00:00.000Z
+    type: confirm
+    field: churn_trigger
+    content: >-
+      It clicked during a real work moment. As a writer, researcher, or knowledge worker, they had
+      long struggled with performance degrades with large graphs — search and page loads slow down
+      over time, and Roam Research handled it in a way that made the old approach feel absurd. That
+      single interaction proved the tool understood their actual workflow, not just a generic
+      version of it.
+    verified: false
+    upvotes: 0
+  - id: c003
+    author: liu-design
+    date: 2026-01-10T00:00:00.000Z
+    type: add
+    field: composability
+    content: >-
+      When I'm working on an essay about decision-making under uncertainty, I want to write daily
+      notes that feed into a growing knowledge graph without manual organization, so I can stop
+      worrying about performance degrades with large graphs — search and page loads and focus on the
+      work that matters.
+    verified: false
+    upvotes: 4
+  - id: c004
+    author: kiran-ops
+    date: 2026-02-06T00:00:00.000Z
+    type: context
+    field: scenario
+    content: >-
+      The breaking point is not gradual dissatisfaction — it is the specific moment when performance
+      degrades with large graphs — search and page loads slow down over time happens for the third
+      time in a month and nothing has improved. Their worldview is clear: thinking is a practice,
+      not an event — daily writing is the exercise, the graph is the muscle. When Roam Research
+      violates that principle repeatedly, they start evaluating alternatives not out of curiosity
+      but out of necessity.
+    verified: true
+    upvotes: 10
