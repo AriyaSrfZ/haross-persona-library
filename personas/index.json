@@ -1,10 +1,11 @@
 {
   "version": "1.0",
-  "generated": "2026-02-21",
-  "total": 200,
+  "generated": "2026-12-15",
+  "total": 218,
   "with_comments": 199,
   "categories": [
     "analytics",
+    "coaching",
     "commerce",
     "communication",
     "content",
@@ -13,6 +14,8 @@
     "design",
     "education",
     "finance",
+    "gaming",
+    "healthcare",
     "hr",
     "knowledge",
     "legal",
@@ -30,10 +33,10 @@
       "slug": "1password-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "1password, passwords, security, credentials, teams, IT-admin",
       "file": "apps/1password-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-096.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-001",
@@ -42,10 +45,10 @@
       "slug": "airtable-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "airtable, operations, no-code, database, workflow",
       "file": "apps/airtable-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-001.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-002",
@@ -54,10 +57,10 @@
       "slug": "amplitude-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "amplitude, analytics, growth, retention, data, product",
       "file": "apps/amplitude-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-002.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-003",
@@ -66,10 +69,10 @@
       "slug": "apollo-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "apollo, outbound, sdr, sales, sequencing, lead-generation",
       "file": "apps/apollo-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-003.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-194",
@@ -78,10 +81,10 @@
       "slug": "apollo-sales-dev",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "apollo, sales-prospecting, outbound, lead-generation, sales-dev",
       "file": "apps/apollo-sales-dev.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-194.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-004",
@@ -90,10 +93,10 @@
       "slug": "arc-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "arc, browser, tabs, productivity, mac, knowledge-worker",
       "file": "apps/arc-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-004.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-005",
@@ -102,10 +105,10 @@
       "slug": "asana-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "asana, project-management, agency, client-work, deadlines",
       "file": "apps/asana-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-005.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-131",
@@ -114,10 +117,10 @@
       "slug": "asana-project-coordinator",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "asana, project-management, coordination, cross-functional, workflows",
       "file": "apps/asana-project-coordinator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-131.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-006",
@@ -126,10 +129,10 @@
       "slug": "attio-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "attio, crm, revenue-ops, modern-crm, startup, relationships",
       "file": "apps/attio-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-006.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-193",
@@ -138,10 +141,10 @@
       "slug": "attio-revenue-ops",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "attio, crm, revenue-operations, data-driven, relationships",
       "file": "apps/attio-revenue-ops.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-193.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-106",
@@ -150,10 +153,10 @@
       "slug": "basecamp-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "basecamp, project-management, agency, remote, small-team, async",
       "file": "apps/basecamp-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-106.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-007",
@@ -162,10 +165,10 @@
       "slug": "beehiiv-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "beehiiv, newsletter, media, audience, monetization, b2b-content",
       "file": "apps/beehiiv-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-007.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-008",
@@ -174,10 +177,10 @@
       "slug": "calcom-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "calcom, scheduling, open-source, developer, self-hosted, privacy",
       "file": "apps/calcom-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-008.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-189",
@@ -186,10 +189,10 @@
       "slug": "calcom-scheduler",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "calcom, scheduling, calendar, open-source, booking",
       "file": "apps/calcom-scheduler.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-189.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-009",
@@ -198,10 +201,10 @@
       "slug": "calendly-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "calendly, scheduling, sales, consulting, meetings, calendar",
       "file": "apps/calendly-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-009.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-122",
@@ -210,10 +213,10 @@
       "slug": "canva-marketing-manager",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "canva, marketing, brand, design, templates, content",
       "file": "apps/canva-marketing-manager.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-122.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-010",
@@ -222,10 +225,10 @@
       "slug": "canva-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "canva, non-designer, content, social-media, marketing",
       "file": "apps/canva-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-010.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-199",
@@ -234,10 +237,10 @@
       "slug": "clay-gtm-engineer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "clay, data-enrichment, go-to-market, automation, prospecting",
       "file": "apps/clay-gtm-engineer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-199.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-011",
@@ -246,10 +249,10 @@
       "slug": "clay-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "clay, growth, outbound, enrichment, sales, gtm",
       "file": "apps/clay-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-011.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-200",
@@ -258,10 +261,10 @@
       "slug": "clerk-auth-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "clerk, authentication, identity, developer-tools, security",
       "file": "apps/clerk-auth-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-200.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-012",
@@ -270,10 +273,10 @@
       "slug": "clerk-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "clerk, auth, authentication, developer, nextjs, identity, saas",
       "file": "apps/clerk-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-012.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-013",
@@ -282,10 +285,10 @@
       "slug": "clickup-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "clickup, project-management, operations, everything-app, customization, teams",
       "file": "apps/clickup-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-013.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-014",
@@ -294,10 +297,10 @@
       "slug": "coda-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "coda, docs, operations, strategy, living-documents, automation",
       "file": "apps/coda-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-014.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-168",
@@ -306,10 +309,10 @@
       "slug": "coda-team-builder",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "coda, docs, automation, team-tools, no-code",
       "file": "apps/coda-team-builder.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-168.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-147",
@@ -318,10 +321,10 @@
       "slug": "contentful-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "contentful, cms, headless, content-management, api",
       "file": "apps/contentful-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-147.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-015",
@@ -330,10 +333,10 @@
       "slug": "contentful-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "contentful, cms, headless, content, publishing, editorial",
       "file": "apps/contentful-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-015.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-016",
@@ -342,10 +345,10 @@
       "slug": "convertkit-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "convertkit, email, creator, monetization, audience, newsletter, courses",
       "file": "apps/convertkit-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-016.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-185",
@@ -354,10 +357,10 @@
       "slug": "craft-creative-writer",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "craft, documents, writing, apple, personal-productivity",
       "file": "apps/craft-creative-writer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-185.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-017",
@@ -366,10 +369,10 @@
       "slug": "craft-primary-user",
       "type": "ux",
       "category": "knowledge",
-      "tags": "",
+      "folder": "apps",
+      "tags": "craft, writing, documents, notes, apple, pkm, structured-writing",
       "file": "apps/craft-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-017.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-135",
@@ -378,10 +381,10 @@
       "slug": "cursor-power-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "cursor, ai, ide, developer-tools, code-generation",
       "file": "apps/cursor-power-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-135.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-018",
@@ -390,10 +393,10 @@
       "slug": "cursor-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "cursor, ai-coding, developer, llm, pair-programming, productivity",
       "file": "apps/cursor-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-018.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-019",
@@ -402,10 +405,10 @@
       "slug": "datadog-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "datadog, observability, sre, monitoring, on-call, infrastructure",
       "file": "apps/datadog-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-019.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-126",
@@ -414,10 +417,10 @@
       "slug": "datadog-sre",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "datadog, sre, monitoring, observability, infrastructure, alerts",
       "file": "apps/datadog-sre.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-126.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-020",
@@ -426,10 +429,10 @@
       "slug": "deel-primary-user",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "deel, global-hiring, contractors, employer-of-record, compliance, international",
       "file": "apps/deel-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-020.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-180",
@@ -438,10 +441,10 @@
       "slug": "deel-remote-manager",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "deel, remote-work, global-hiring, compliance, payments",
       "file": "apps/deel-remote-manager.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-180.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-021",
@@ -450,10 +453,10 @@
       "slug": "descript-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "descript, podcast, video, editing, audio, content-creator",
       "file": "apps/descript-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-021.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-150",
@@ -462,10 +465,10 @@
       "slug": "descript-video-editor",
       "type": "ux",
       "category": "content",
-      "tags": "",
+      "folder": "apps",
+      "tags": "descript, video-editing, podcast, content-creation, ai-editing",
       "file": "apps/descript-video-editor.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-150.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-159",
@@ -474,10 +477,10 @@
       "slug": "docusign-legal-ops",
       "type": "ux",
       "category": "finance",
-      "tags": "",
+      "folder": "apps",
+      "tags": "docusign, e-signature, legal, contracts, compliance",
       "file": "apps/docusign-legal-ops.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-159.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-022",
@@ -486,10 +489,10 @@
       "slug": "docusign-primary-user",
       "type": "ux",
       "category": "legal",
-      "tags": "",
+      "folder": "apps",
+      "tags": "docusign, contracts, esignature, sales, operations, legal",
       "file": "apps/docusign-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-022.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-023",
@@ -498,10 +501,10 @@
       "slug": "dovetail-primary-user",
       "type": "ux",
       "category": "research",
-      "tags": "",
+      "folder": "apps",
+      "tags": "dovetail, research, qualitative, repository, insights, ux",
       "file": "apps/dovetail-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-023.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-196",
@@ -510,10 +513,10 @@
       "slug": "dovetail-research-ops",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "dovetail, user-research, research-ops, insights, qualitative",
       "file": "apps/dovetail-research-ops.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-196.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-173",
@@ -522,10 +525,10 @@
       "slug": "drata-compliance-lead",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "drata, compliance, soc2, security, automation",
       "file": "apps/drata-compliance-lead.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-173.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-024",
@@ -534,10 +537,10 @@
       "slug": "drata-primary-user",
       "type": "ux",
       "category": "legal",
-      "tags": "",
+      "folder": "apps",
+      "tags": "drata, compliance, soc2, security, audit, infosec",
       "file": "apps/drata-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-024.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-162",
@@ -546,10 +549,10 @@
       "slug": "dropbox-creative-team",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "dropbox, file-management, creative, collaboration, storage",
       "file": "apps/dropbox-creative-team.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-162.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-025",
@@ -558,10 +561,10 @@
       "slug": "dropbox-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "dropbox, file-sharing, storage, collaboration, creative, teams",
       "file": "apps/dropbox-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-025.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-160",
@@ -570,10 +573,10 @@
       "slug": "excel-financial-analyst",
       "type": "ux",
       "category": "finance",
-      "tags": "",
+      "folder": "apps",
+      "tags": "excel, financial-modeling, spreadsheets, analysis, finance",
       "file": "apps/excel-financial-analyst.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-160.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-026",
@@ -582,10 +585,10 @@
       "slug": "excel-primary-user",
       "type": "ux",
       "category": "finance",
-      "tags": "",
+      "folder": "apps",
+      "tags": "excel, finance, analyst, spreadsheets, modeling",
       "file": "apps/excel-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-026.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-027",
@@ -594,10 +597,10 @@
       "slug": "figjam-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "figjam, whiteboard, workshop, facilitation, product-team, figma",
       "file": "apps/figjam-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-027.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-028",
@@ -606,10 +609,10 @@
       "slug": "figma-dev-mode-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "figma, dev-mode, frontend, handoff, design-to-code, engineer",
       "file": "apps/figma-dev-mode-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-028.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-114",
@@ -618,10 +621,10 @@
       "slug": "figma-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "figma, developer, dev-mode, handoff, design-to-code",
       "file": "apps/figma-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-114.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-029",
@@ -630,10 +633,10 @@
       "slug": "figma-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "figma, design, product-design, collaboration, handoff",
       "file": "apps/figma-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-029.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-154",
@@ -642,10 +645,10 @@
       "slug": "flyio-devops",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "flyio, deployment, edge, containers, infrastructure",
       "file": "apps/flyio-devops.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-154.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-030",
@@ -654,10 +657,10 @@
       "slug": "flyio-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "flyio, deployment, containers, edge, developer, infrastructure",
       "file": "apps/flyio-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-030.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-146",
@@ -666,10 +669,10 @@
       "slug": "framer-motion-designer",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "framer, web-design, motion, prototyping, animation",
       "file": "apps/framer-motion-designer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-146.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-031",
@@ -678,10 +681,10 @@
       "slug": "framer-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "framer, design, prototyping, interactive, motion, no-code",
       "file": "apps/framer-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-031.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-108",
@@ -690,10 +693,10 @@
       "slug": "fullstory-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "fullstory, session-replay, behavioral-analytics, product, digital-experience, enterprise",
       "file": "apps/fullstory-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-108.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-197",
@@ -702,10 +705,10 @@
       "slug": "fullstory-product-analyst",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "fullstory, digital-experience, session-replay, analytics, ux-analytics",
       "file": "apps/fullstory-product-analyst.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-197.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-032",
@@ -714,10 +717,10 @@
       "slug": "ghost-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "ghost, publishing, membership, independent-media, cms, newsletter",
       "file": "apps/ghost-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-032.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-104",
@@ -726,10 +729,10 @@
       "slug": "gitbook-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "gitbook, documentation, developer-experience, technical-writing, api-docs",
       "file": "apps/gitbook-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-104.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-119",
@@ -738,10 +741,10 @@
       "slug": "github-open-source-maintainer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "github, open-source, maintainer, community, contributions",
       "file": "apps/github-open-source-maintainer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-119.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-033",
@@ -750,10 +753,10 @@
       "slug": "github-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "github, engineering, code-review, open-source, collaboration",
       "file": "apps/github-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-033.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-145",
@@ -762,10 +765,10 @@
       "slug": "gitlab-devops-engineer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "gitlab, devops, cicd, version-control, devsecops",
       "file": "apps/gitlab-devops-engineer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-145.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-095",
@@ -774,10 +777,10 @@
       "slug": "gitlab-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "gitlab, devops, cicd, pipelines, self-hosted, enterprise, deployment",
       "file": "apps/gitlab-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-095.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-181",
@@ -786,10 +789,10 @@
       "slug": "google-analytics-marketer",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "google-analytics, marketing, analytics, attribution, ga4",
       "file": "apps/google-analytics-marketer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-181.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-034",
@@ -798,10 +801,10 @@
       "slug": "google-analytics-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "google-analytics, analytics, marketing, ga4, traffic, reporting",
       "file": "apps/google-analytics-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-034.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-161",
@@ -810,10 +813,10 @@
       "slug": "grammarly-content-writer",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "grammarly, writing, content, editing, communication",
       "file": "apps/grammarly-content-writer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-161.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-035",
@@ -822,10 +825,10 @@
       "slug": "grammarly-primary-user",
       "type": "ux",
       "category": "education",
-      "tags": "",
+      "folder": "apps",
+      "tags": "grammarly, writing, professional, non-native-english, communication",
       "file": "apps/grammarly-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-035.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-036",
@@ -834,10 +837,10 @@
       "slug": "greenhouse-primary-user",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "greenhouse, recruiting, ats, hiring, talent, hr",
       "file": "apps/greenhouse-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-036.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-141",
@@ -846,10 +849,10 @@
       "slug": "greenhouse-recruiter",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "greenhouse, recruiting, hiring, ats, hr",
       "file": "apps/greenhouse-recruiter.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-141.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-178",
@@ -858,10 +861,10 @@
       "slug": "gusto-payroll-admin",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "gusto, payroll, hr, small-business, benefits",
       "file": "apps/gusto-payroll-admin.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-178.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-037",
@@ -870,10 +873,10 @@
       "slug": "gusto-primary-user",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "gusto, payroll, hr, small-business, benefits, compliance",
       "file": "apps/gusto-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-037.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-165",
@@ -882,10 +885,10 @@
       "slug": "harvest-freelancer",
       "type": "ux",
       "category": "finance",
-      "tags": "",
+      "folder": "apps",
+      "tags": "harvest, time-tracking, freelance, invoicing, billing",
       "file": "apps/harvest-freelancer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-165.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-097",
@@ -894,10 +897,10 @@
       "slug": "harvest-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "harvest, time-tracking, invoicing, freelance, agency, billing",
       "file": "apps/harvest-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-097.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-111",
@@ -906,10 +909,10 @@
       "slug": "height-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "height, project-management, engineering, tasks, sprints, linear-alternative",
       "file": "apps/height-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-111.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-187",
@@ -918,10 +921,10 @@
       "slug": "height-product-team",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "height, project-management, ai, autonomous, product",
       "file": "apps/height-product-team.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-187.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-188",
@@ -930,10 +933,10 @@
       "slug": "hex-data-analyst",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "hex, data-analysis, notebooks, sql, collaboration",
       "file": "apps/hex-data-analyst.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-188.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-038",
@@ -942,10 +945,10 @@
       "slug": "hex-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "hex, data, notebooks, sql, python, analytics, collaboration",
       "file": "apps/hex-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-038.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-093",
@@ -954,10 +957,10 @@
       "slug": "hotjar-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "hotjar, session-recording, heatmaps, ux-research, product, analytics",
       "file": "apps/hotjar-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-093.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-144",
@@ -966,10 +969,10 @@
       "slug": "hotjar-ux-researcher",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "hotjar, ux-research, heatmaps, session-recording, user-behavior",
       "file": "apps/hotjar-ux-researcher.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-144.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-039",
@@ -978,10 +981,10 @@
       "slug": "hubspot-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "hubspot, marketing, crm, smb, email-marketing, demand-gen",
       "file": "apps/hubspot-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-039.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-117",
@@ -990,10 +993,10 @@
       "slug": "hubspot-sales-rep",
       "type": "ux",
       "category": "marketing",
-      "tags": "",
+      "folder": "apps",
+      "tags": "hubspot, sales, crm, pipeline, deals",
       "file": "apps/hubspot-sales-rep.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-117.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-040",
@@ -1002,10 +1005,10 @@
       "slug": "intercom-primary-user",
       "type": "ux",
       "category": "customer-support",
-      "tags": "",
+      "folder": "apps",
+      "tags": "intercom, customer-success, support, live-chat, saas, onboarding",
       "file": "apps/intercom-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-040.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-128",
@@ -1014,10 +1017,10 @@
       "slug": "intercom-support-lead",
       "type": "ux",
       "category": "customer-support",
-      "tags": "",
+      "folder": "apps",
+      "tags": "intercom, support, customer-success, inbox, automation",
       "file": "apps/intercom-support-lead.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-128.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-121",
@@ -1026,10 +1029,10 @@
       "slug": "jira-engineering-manager",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "jira, engineering, management, sprints, agile, reporting",
       "file": "apps/jira-engineering-manager.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-121.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-041",
@@ -1038,10 +1041,10 @@
       "slug": "jira-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "jira, project-management, agile, sprint, engineering",
       "file": "apps/jira-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-041.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-191",
@@ -1050,10 +1053,10 @@
       "slug": "kajabi-course-creator",
       "type": "ux",
       "category": "content",
-      "tags": "",
+      "folder": "apps",
+      "tags": "kajabi, online-courses, creator-economy, digital-products, education",
       "file": "apps/kajabi-course-creator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-191.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-042",
@@ -1062,10 +1065,10 @@
       "slug": "kajabi-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "kajabi, courses, online-business, creator, membership, coaching",
       "file": "apps/kajabi-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-042.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-043",
@@ -1074,10 +1077,10 @@
       "slug": "linear-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "linear, engineering, startup, issues, sprint, craft",
       "file": "apps/linear-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-043.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-125",
@@ -1086,10 +1089,10 @@
       "slug": "linear-product-manager",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "linear, product-management, roadmap, planning, issues",
       "file": "apps/linear-product-manager.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-125.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-044",
@@ -1098,10 +1101,10 @@
       "slug": "linear-projects-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "linear, engineering-manager, roadmap, projects, planning, teams",
       "file": "apps/linear-projects-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-044.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-045",
@@ -1110,10 +1113,10 @@
       "slug": "liveblocks-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "liveblocks, realtime, collaboration, multiplayer, developer, yjs",
       "file": "apps/liveblocks-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-045.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-184",
@@ -1122,10 +1125,10 @@
       "slug": "liveblocks-realtime-dev",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "liveblocks, real-time, collaboration, multiplayer, websockets",
       "file": "apps/liveblocks-realtime-dev.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-184.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-176",
@@ -1134,10 +1137,10 @@
       "slug": "logseq-academic",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "logseq, pkm, research, knowledge-graph, academic",
       "file": "apps/logseq-academic.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-176.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-110",
@@ -1146,10 +1149,10 @@
       "slug": "logseq-primary-user",
       "type": "ux",
       "category": "knowledge",
-      "tags": "",
+      "folder": "apps",
+      "tags": "logseq, pkm, local-first, open-source, outliner, daily-notes, privacy",
       "file": "apps/logseq-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-110.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-046",
@@ -1158,10 +1161,10 @@
       "slug": "loom-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "loom, async, video, remote, communication, feedback",
       "file": "apps/loom-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-046.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-140",
@@ -1170,10 +1173,10 @@
       "slug": "loom-team-communicator",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "loom, async, video, communication, remote-work",
       "file": "apps/loom-team-communicator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-140.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-047",
@@ -1182,10 +1185,10 @@
       "slug": "mailchimp-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "mailchimp, email-marketing, small-business, newsletter, list",
       "file": "apps/mailchimp-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-047.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-169",
@@ -1194,10 +1197,10 @@
       "slug": "make-automator",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "make, automation, integration, workflow, no-code",
       "file": "apps/make-automator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-169.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-048",
@@ -1206,10 +1209,10 @@
       "slug": "make-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "make, integromat, automation, no-code, power-user, integration, workflows",
       "file": "apps/make-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-048.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-100",
@@ -1218,10 +1221,10 @@
       "slug": "maze-primary-user",
       "type": "ux",
       "category": "research",
-      "tags": "",
+      "folder": "apps",
+      "tags": "maze, ux-research, usability-testing, unmoderated, figma, testing",
       "file": "apps/maze-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-100.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-182",
@@ -1230,10 +1233,10 @@
       "slug": "maze-ux-tester",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "maze, usability-testing, ux-research, design-validation, prototyping",
       "file": "apps/maze-ux-tester.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-182.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-172",
@@ -1242,10 +1245,10 @@
       "slug": "midjourney-creative",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "midjourney, ai-art, generative-ai, design, creative",
       "file": "apps/midjourney-creative.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-172.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-049",
@@ -1254,10 +1257,10 @@
       "slug": "midjourney-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "midjourney, ai-image, creative-direction, design, visual, generative",
       "file": "apps/midjourney-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-049.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-183",
@@ -1266,10 +1269,10 @@
       "slug": "mintlify-devrel",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "mintlify, documentation, developer-experience, api-docs, devrel",
       "file": "apps/mintlify-devrel.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-183.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-112",
@@ -1278,10 +1281,10 @@
       "slug": "mintlify-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "mintlify, documentation, developer-experience, api-docs, mdx, devrel",
       "file": "apps/mintlify-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-112.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-142",
@@ -1290,10 +1293,10 @@
       "slug": "miro-facilitator",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "miro, whiteboard, collaboration, workshops, facilitation",
       "file": "apps/miro-facilitator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-142.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-050",
@@ -1302,10 +1305,10 @@
       "slug": "miro-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "miro, facilitation, workshop, remote, whiteboard, collaboration",
       "file": "apps/miro-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-050.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-051",
@@ -1314,10 +1317,10 @@
       "slug": "mixpanel-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "mixpanel, analytics, product-manager, retention, funnel, growth",
       "file": "apps/mixpanel-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-051.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-132",
@@ -1326,10 +1329,10 @@
       "slug": "mixpanel-product-analyst",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "mixpanel, analytics, product-analytics, data, funnels, retention",
       "file": "apps/mixpanel-product-analyst.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-132.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-052",
@@ -1338,10 +1341,10 @@
       "slug": "monday-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "monday, project-management, team-lead, workflow, visibility",
       "file": "apps/monday-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-052.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-139",
@@ -1350,10 +1353,10 @@
       "slug": "monday-team-lead",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "monday, project-management, team, workflow, collaboration",
       "file": "apps/monday-team-lead.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-139.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-053",
@@ -1362,10 +1365,10 @@
       "slug": "notion-ai-primary-user",
       "type": "ux",
       "category": "knowledge",
-      "tags": "",
+      "folder": "apps",
+      "tags": "notion-ai, ai, writing, knowledge-management, productivity, summarization",
       "file": "apps/notion-ai-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-053.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-167",
@@ -1374,10 +1377,10 @@
       "slug": "notion-ai-writer",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "notion, ai, writing, content-strategy, knowledge-management",
       "file": "apps/notion-ai-writer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-167.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-054",
@@ -1386,10 +1389,10 @@
       "slug": "notion-calendar-primary-user",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "notion, calendar, scheduling, time-management, integration, knowledge",
       "file": "apps/notion-calendar-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-054.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-055",
@@ -1398,10 +1401,10 @@
       "slug": "notion-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "notion, productivity, knowledge-management, solo-founder, pm",
       "file": "apps/notion-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-055.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-115",
@@ -1410,10 +1413,10 @@
       "slug": "notion-team-admin",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "notion, admin, workspace, knowledge-management, governance",
       "file": "apps/notion-team-admin.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-115.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-129",
@@ -1422,10 +1425,10 @@
       "slug": "obsidian-plugin-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "obsidian, plugins, developer, pkm, markdown, community",
       "file": "apps/obsidian-plugin-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-129.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-056",
@@ -1434,10 +1437,10 @@
       "slug": "obsidian-primary-user",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "obsidian, pkm, notes, knowledge-management, markdown, linked-thinking",
       "file": "apps/obsidian-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-056.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-103",
@@ -1446,10 +1449,10 @@
       "slug": "pagerduty-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "pagerduty, on-call, incident-management, devops, alerting, reliability",
       "file": "apps/pagerduty-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-103.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-057",
@@ -1458,10 +1461,10 @@
       "slug": "pendo-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "pendo, product-analytics, in-app-guidance, adoption, onboarding, pm",
       "file": "apps/pendo-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-057.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-152",
@@ -1470,10 +1473,10 @@
       "slug": "pendo-product-manager",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "pendo, product-analytics, user-onboarding, feature-adoption, in-app-guides",
       "file": "apps/pendo-product-manager.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-152.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-058",
@@ -1482,10 +1485,10 @@
       "slug": "perplexity-primary-user",
       "type": "ux",
       "category": "knowledge",
-      "tags": "",
+      "folder": "apps",
+      "tags": "perplexity, search, ai, research, knowledge-worker, citations",
       "file": "apps/perplexity-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-058.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-164",
@@ -1494,10 +1497,10 @@
       "slug": "perplexity-researcher",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "perplexity, ai-search, research, knowledge, analysis",
       "file": "apps/perplexity-researcher.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-164.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-059",
@@ -1506,10 +1509,10 @@
       "slug": "photoshop-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "photoshop, graphic-design, production, print, creative",
       "file": "apps/photoshop-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-059.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-198",
@@ -1518,10 +1521,10 @@
       "slug": "pika-motion-creator",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "pika, ai-video, generative, motion-graphics, creative",
       "file": "apps/pika-motion-creator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-198.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-060",
@@ -1530,10 +1533,10 @@
       "slug": "pika-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "pika, ai-video, generative, social, marketing, content-creator",
       "file": "apps/pika-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-060.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-061",
@@ -1542,10 +1545,10 @@
       "slug": "pitch-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "pitch, decks, presentations, startup, sales, collaboration",
       "file": "apps/pitch-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-061.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-175",
@@ -1554,10 +1557,10 @@
       "slug": "pitch-startup-founder",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "pitch, presentations, startup, design, collaboration",
       "file": "apps/pitch-startup-founder.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-175.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-134",
@@ -1566,10 +1569,10 @@
       "slug": "posthog-growth-engineer",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "posthog, analytics, growth, experimentation, product-analytics",
       "file": "apps/posthog-growth-engineer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-134.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-062",
@@ -1578,10 +1581,10 @@
       "slug": "posthog-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "posthog, analytics, product-engineer, events, feature-flags, open-source",
       "file": "apps/posthog-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-062.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-151",
@@ -1590,10 +1593,10 @@
       "slug": "prisma-backend-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "prisma, orm, database, typescript, backend",
       "file": "apps/prisma-backend-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-151.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-063",
@@ -1602,10 +1605,10 @@
       "slug": "prisma-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "prisma, orm, typescript, database, schema, backend",
       "file": "apps/prisma-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-063.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-064",
@@ -1614,10 +1617,10 @@
       "slug": "quickbooks-primary-user",
       "type": "ux",
       "category": "finance",
-      "tags": "",
+      "folder": "apps",
+      "tags": "quickbooks, accounting, small-business, bookkeeping, taxes",
       "file": "apps/quickbooks-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-064.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-148",
@@ -1626,10 +1629,10 @@
       "slug": "ramp-finance-lead",
       "type": "ux",
       "category": "finance",
-      "tags": "",
+      "folder": "apps",
+      "tags": "ramp, finance, expense-management, corporate-cards, spend-management",
       "file": "apps/ramp-finance-lead.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-148.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-065",
@@ -1638,10 +1641,10 @@
       "slug": "ramp-primary-user",
       "type": "ux",
       "category": "finance",
-      "tags": "",
+      "folder": "apps",
+      "tags": "ramp, finance, corporate-card, expenses, spend-management, accounting",
       "file": "apps/ramp-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-065.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-157",
@@ -1650,10 +1653,10 @@
       "slug": "raycast-power-user",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "raycast, launcher, automation, productivity, mac",
       "file": "apps/raycast-power-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-157.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-066",
@@ -1662,10 +1665,10 @@
       "slug": "raycast-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "raycast, productivity, launcher, developer, mac, workflow",
       "file": "apps/raycast-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-066.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-170",
@@ -1674,10 +1677,10 @@
       "slug": "readwise-knowledge-builder",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "readwise, reading, highlights, knowledge-management, learning",
       "file": "apps/readwise-knowledge-builder.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-170.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-099",
@@ -1686,10 +1689,10 @@
       "slug": "readwise-primary-user",
       "type": "ux",
       "category": "knowledge",
-      "tags": "",
+      "folder": "apps",
+      "tags": "readwise, highlights, reading, ebooks, spaced-repetition, pkm",
       "file": "apps/readwise-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-099.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-155",
@@ -1698,10 +1701,10 @@
       "slug": "replit-educator",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "replit, education, coding, browser-ide, teaching",
       "file": "apps/replit-educator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-155.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-067",
@@ -1710,10 +1713,10 @@
       "slug": "replit-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "replit, coding, browser, learning, non-traditional, student, indie-dev",
       "file": "apps/replit-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-067.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-068",
@@ -1722,10 +1725,10 @@
       "slug": "resend-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "resend, email, transactional, developer, api, react-email",
       "file": "apps/resend-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-068.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-133",
@@ -1734,10 +1737,10 @@
       "slug": "retool-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "retool, internal-tools, low-code, developer, admin-panels",
       "file": "apps/retool-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-133.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-069",
@@ -1746,10 +1749,10 @@
       "slug": "retool-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "retool, internal-tools, developer, admin-panel, low-code",
       "file": "apps/retool-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-069.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-166",
@@ -1758,10 +1761,10 @@
       "slug": "rippling-hr-admin",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "rippling, hr, payroll, employee-management, onboarding",
       "file": "apps/rippling-hr-admin.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-166.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-070",
@@ -1770,10 +1773,10 @@
       "slug": "rippling-primary-user",
       "type": "ux",
       "category": "hr",
-      "tags": "",
+      "folder": "apps",
+      "tags": "rippling, hr, it, people-ops, device-management, onboarding, automation",
       "file": "apps/rippling-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-070.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-190",
@@ -1782,10 +1785,10 @@
       "slug": "rive-interactive-designer",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "rive, animation, interactive, motion-design, state-machines",
       "file": "apps/rive-interactive-designer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-190.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-102",
@@ -1794,10 +1797,10 @@
       "slug": "rive-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "rive, animation, interactive, state-machine, design, developer-handoff",
       "file": "apps/rive-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-102.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-071",
@@ -1806,10 +1809,10 @@
       "slug": "riverside-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "riverside, podcast, recording, remote, audio, video, studio-quality",
       "file": "apps/riverside-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-071.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-195",
@@ -1818,10 +1821,10 @@
       "slug": "roam-networked-thinker",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "roam, pkm, networked-thought, research, knowledge-graph",
       "file": "apps/roam-networked-thinker.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-195.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-098",
@@ -1830,10 +1833,10 @@
       "slug": "roam-primary-user",
       "type": "ux",
       "category": "knowledge",
-      "tags": "",
+      "folder": "apps",
+      "tags": "roam, pkm, bidirectional-links, zettelkasten, networked-thought, daily-notes",
       "file": "apps/roam-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-098.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-109",
@@ -1842,10 +1845,10 @@
       "slug": "runway-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "runway, ai-video, video-editing, creative, generative, visual-effects",
       "file": "apps/runway-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-109.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-192",
@@ -1854,10 +1857,10 @@
       "slug": "runway-video-producer",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "runway, ai-video, generative-ai, video-production, creative",
       "file": "apps/runway-video-producer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-192.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-127",
@@ -1866,10 +1869,10 @@
       "slug": "salesforce-admin",
       "type": "ux",
       "category": "marketing",
-      "tags": "",
+      "folder": "apps",
+      "tags": "salesforce, admin, crm, configuration, automation, flows",
       "file": "apps/salesforce-admin.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-127.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-072",
@@ -1878,10 +1881,10 @@
       "slug": "salesforce-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "salesforce, crm, sales, enterprise, data-entry",
       "file": "apps/salesforce-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-072.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-186",
@@ -1890,10 +1893,10 @@
       "slug": "sanity-content-architect",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "sanity, cms, content-modeling, structured-content, api",
       "file": "apps/sanity-content-architect.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-186.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-073",
@@ -1902,10 +1905,10 @@
       "slug": "sanity-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "sanity, cms, structured-content, headless, studio, groq",
       "file": "apps/sanity-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-073.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-153",
@@ -1914,10 +1917,10 @@
       "slug": "segment-data-engineer",
       "type": "ux",
       "category": "analytics",
-      "tags": "",
+      "folder": "apps",
+      "tags": "segment, data-pipeline, cdp, analytics-infrastructure, data-engineering",
       "file": "apps/segment-data-engineer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-153.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-074",
@@ -1926,10 +1929,10 @@
       "slug": "segment-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "segment, cdp, data-engineering, integrations, events, pipeline",
       "file": "apps/segment-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-074.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-136",
@@ -1938,10 +1941,10 @@
       "slug": "sentry-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "sentry, error-tracking, monitoring, debugging, observability",
       "file": "apps/sentry-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-136.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-094",
@@ -1950,10 +1953,10 @@
       "slug": "sentry-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "sentry, error-monitoring, developer, production, debugging, observability",
       "file": "apps/sentry-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-094.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-118",
@@ -1962,10 +1965,10 @@
       "slug": "shopify-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "shopify, developer, apps, api, e-commerce",
       "file": "apps/shopify-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-118.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-075",
@@ -1974,10 +1977,10 @@
       "slug": "shopify-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "shopify, ecommerce, dtc, small-business, founder",
       "file": "apps/shopify-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-075.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-076",
@@ -1986,10 +1989,10 @@
       "slug": "slack-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "slack, messaging, knowledge-work, notifications, remote",
       "file": "apps/slack-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-076.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-113",
@@ -1998,10 +2001,10 @@
       "slug": "slack-team-admin",
       "type": "ux",
       "category": "communication",
-      "tags": "",
+      "folder": "apps",
+      "tags": "slack, admin, workspace, governance, communication",
       "file": "apps/slack-team-admin.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-113.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-179",
@@ -2010,10 +2013,10 @@
       "slug": "spline-3d-designer",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "spline, 3d, web-design, interactive, creative",
       "file": "apps/spline-3d-designer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-179.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-101",
@@ -2022,10 +2025,10 @@
       "slug": "spline-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "spline, 3d, web, motion, design, no-code, interactive",
       "file": "apps/spline-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-101.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-156",
@@ -2034,10 +2037,10 @@
       "slug": "squarespace-entrepreneur",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "squarespace, website-builder, small-business, ecommerce, template",
       "file": "apps/squarespace-entrepreneur.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-156.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-077",
@@ -2046,10 +2049,10 @@
       "slug": "squarespace-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "squarespace, website, small-business, portfolio, ecommerce, non-technical",
       "file": "apps/squarespace-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-077.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-171",
@@ -2058,10 +2061,10 @@
       "slug": "storybook-design-system",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "storybook, design-system, components, frontend, documentation",
       "file": "apps/storybook-design-system.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-171.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-078",
@@ -2070,10 +2073,10 @@
       "slug": "storybook-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "storybook, components, design-system, frontend, documentation, ui",
       "file": "apps/storybook-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-078.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-116",
@@ -2082,16 +2085,10 @@
       "slug": "stripe-platform-builder",
       "type": "ux",
       "category": "finance",
-      "tags": [
-        "stripe",
-        "payments",
-        "platform",
-        "connect",
-        "marketplace"
-      ],
+      "folder": "apps",
+      "tags": "stripe, payments, platform, connect, marketplace",
       "file": "apps/stripe-platform-builder.md",
-      "has_comments": false,
-      "comment_file": null
+      "has_comments": false
     },
     {
       "pid": "APP-079",
@@ -2100,10 +2097,10 @@
       "slug": "stripe-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "stripe, payments, developer, api, integration, saas",
       "file": "apps/stripe-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-079.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-080",
@@ -2112,10 +2109,10 @@
       "slug": "substack-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "substack, newsletter, writer, publishing, audience, monetization",
       "file": "apps/substack-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-080.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-149",
@@ -2124,10 +2121,10 @@
       "slug": "substack-publisher",
       "type": "ux",
       "category": "content",
-      "tags": "",
+      "folder": "apps",
+      "tags": "substack, newsletter, publishing, writing, independent-media",
       "file": "apps/substack-publisher.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-149.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-130",
@@ -2136,10 +2133,10 @@
       "slug": "supabase-indie-hacker",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "supabase, indie-hacker, backend, postgres, auth, startup",
       "file": "apps/supabase-indie-hacker.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-130.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-081",
@@ -2148,10 +2145,10 @@
       "slug": "supabase-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "supabase, backend, postgres, auth, storage, realtime, fullstack",
       "file": "apps/supabase-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-081.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-163",
@@ -2160,10 +2157,10 @@
       "slug": "superhuman-exec",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "superhuman, email, productivity, inbox-zero, executive",
       "file": "apps/superhuman-exec.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-163.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-082",
@@ -2172,10 +2169,10 @@
       "slug": "superhuman-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "superhuman, email, executive, founder, inbox-zero, productivity",
       "file": "apps/superhuman-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-082.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-083",
@@ -2184,10 +2181,10 @@
       "slug": "tally-primary-user",
       "type": "ux",
       "category": "research",
-      "tags": "",
+      "folder": "apps",
+      "tags": "tally, forms, no-code, lightweight, simple, data-collection",
       "file": "apps/tally-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-083.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-084",
@@ -2196,10 +2193,10 @@
       "slug": "todoist-primary-user",
       "type": "ux",
       "category": "personal-productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "todoist, tasks, gtd, productivity, personal, inbox",
       "file": "apps/todoist-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-084.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-143",
@@ -2208,10 +2205,10 @@
       "slug": "todoist-productivity-nerd",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "todoist, task-management, productivity, gtd, personal-organization",
       "file": "apps/todoist-productivity-nerd.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-143.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-107",
@@ -2220,10 +2217,10 @@
       "slug": "toggl-primary-user",
       "type": "ux",
       "category": "personal-productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "toggl, time-tracking, freelance, focus, personal, billable-hours",
       "file": "apps/toggl-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-107.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-138",
@@ -2232,10 +2229,10 @@
       "slug": "twilio-developer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "twilio, communications, sms, voice, api",
       "file": "apps/twilio-developer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-138.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-085",
@@ -2244,10 +2241,10 @@
       "slug": "twilio-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "twilio, sms, communications, api, developer, notifications",
       "file": "apps/twilio-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-085.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-086",
@@ -2256,10 +2253,10 @@
       "slug": "typeform-primary-user",
       "type": "ux",
       "category": "research",
-      "tags": "",
+      "folder": "apps",
+      "tags": "typeform, forms, research, survey, lead-generation, data-collection",
       "file": "apps/typeform-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-086.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-158",
@@ -2268,10 +2265,10 @@
       "slug": "typeform-researcher",
       "type": "ux",
       "category": "productivity",
-      "tags": "",
+      "folder": "apps",
+      "tags": "typeform, surveys, forms, research, user-feedback",
       "file": "apps/typeform-researcher.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-158.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-124",
@@ -2280,10 +2277,10 @@
       "slug": "vercel-agency-deployer",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "vercel, agency, deployment, hosting, multi-project",
       "file": "apps/vercel-agency-deployer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-124.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-087",
@@ -2292,10 +2289,10 @@
       "slug": "vercel-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "vercel, deployment, frontend, next-js, developer-experience, ci-cd",
       "file": "apps/vercel-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-087.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-088",
@@ -2304,10 +2301,10 @@
       "slug": "vscode-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "vscode, developer, full-stack, ide, extensions",
       "file": "apps/vscode-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-088.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-137",
@@ -2316,10 +2313,10 @@
       "slug": "webflow-designer",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "webflow, web-design, no-code, cms, responsive",
       "file": "apps/webflow-designer.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-137.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-089",
@@ -2328,10 +2325,10 @@
       "slug": "webflow-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "webflow, no-code, designer, marketing-site, web-design",
       "file": "apps/webflow-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-089.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-105",
@@ -2340,10 +2337,10 @@
       "slug": "whimsical-primary-user",
       "type": "ux",
       "category": "creative",
-      "tags": "",
+      "folder": "apps",
+      "tags": "whimsical, diagrams, flowcharts, wireframes, product, fast, lightweight",
       "file": "apps/whimsical-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-105.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-177",
@@ -2352,10 +2349,10 @@
       "slug": "whimsical-product-thinker",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "whimsical, wireframes, flowcharts, mind-maps, product-thinking",
       "file": "apps/whimsical-product-thinker.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-177.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-090",
@@ -2364,10 +2361,10 @@
       "slug": "wix-primary-user",
       "type": "ux",
       "category": "commerce",
-      "tags": "",
+      "folder": "apps",
+      "tags": "wix, website, non-technical, small-business, drag-and-drop, first-website",
       "file": "apps/wix-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-090.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-174",
@@ -2376,10 +2373,10 @@
       "slug": "wix-small-business",
       "type": "ux",
       "category": "design",
-      "tags": "",
+      "folder": "apps",
+      "tags": "wix, website-builder, small-business, templates, drag-and-drop",
       "file": "apps/wix-small-business.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-174.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-123",
@@ -2388,10 +2385,10 @@
       "slug": "zapier-power-automator",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "zapier, automation, integration, no-code, workflows",
       "file": "apps/zapier-power-automator.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-123.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-091",
@@ -2400,10 +2397,10 @@
       "slug": "zapier-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "zapier, automation, no-code, ops, workflow",
       "file": "apps/zapier-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-091.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-120",
@@ -2412,10 +2409,10 @@
       "slug": "zoom-event-host",
       "type": "ux",
       "category": "communication",
-      "tags": "",
+      "folder": "apps",
+      "tags": "zoom, events, webinar, virtual-events, hosting",
       "file": "apps/zoom-event-host.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-120.yml"
+      "has_comments": true
     },
     {
       "pid": "APP-092",
@@ -2424,10 +2421,226 @@
       "slug": "zoom-primary-user",
       "type": "ux",
       "category": "technical",
-      "tags": "",
+      "folder": "apps",
+      "tags": "zoom, remote, meetings, manager, video-calls",
       "file": "apps/zoom-primary-user.md",
-      "has_comments": true,
-      "comment_file": "comments/APP-092.yml"
+      "has_comments": true
+    },
+    {
+      "pid": "",
+      "name": "The Accountability Partner",
+      "app": "",
+      "slug": "accountability-partner",
+      "type": "coach",
+      "category": "coaching",
+      "folder": "coaching",
+      "tags": "coach, accountability, goals, habits, productivity",
+      "file": "coaching/accountability-partner.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Angry Customer",
+      "app": "",
+      "slug": "angry-customer",
+      "type": "behavioral",
+      "category": "customer-support",
+      "folder": "customer-support",
+      "tags": "customer, angry, frustrated, support, escalation",
+      "file": "customer-support/angry-customer.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Burned Freelancer",
+      "app": "",
+      "slug": "burned-freelancer",
+      "type": "behavioral",
+      "category": "creative",
+      "folder": "creative",
+      "tags": "freelancer, creative, burned, contracts, clients, self-employed",
+      "file": "creative/burned-freelancer.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Compliance Officer",
+      "app": "",
+      "slug": "compliance-officer",
+      "type": "ux",
+      "category": "legal",
+      "folder": "legal",
+      "tags": "compliance, legal, risk, enterprise, regulated-industry",
+      "file": "legal/compliance-officer.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Dungeon Master",
+      "app": "",
+      "slug": "dungeon-master",
+      "type": "character",
+      "category": "gaming",
+      "folder": "gaming",
+      "tags": "gaming, dnd, tabletop, dungeon-master, narrative, rpg",
+      "file": "gaming/dungeon-master.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Elementary School Teacher",
+      "app": "",
+      "slug": "elementary-school-teacher",
+      "type": "ux",
+      "category": "education",
+      "folder": "education",
+      "tags": "teacher, education, elementary, classroom, edtech, k-5",
+      "file": "education/elementary-school-teacher.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The ER Nurse",
+      "app": "",
+      "slug": "er-nurse",
+      "type": "ux",
+      "category": "healthcare",
+      "folder": "healthcare",
+      "tags": "nurse, emergency, healthcare, clinical, high-stakes",
+      "file": "healthcare/er-nurse.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The First-Time Investor",
+      "app": "",
+      "slug": "first-time-investor",
+      "type": "behavioral",
+      "category": "finance",
+      "folder": "finance",
+      "tags": "investor, first-time, personal-finance, beginner, anxiety, money",
+      "file": "finance/first-time-investor.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Hiring Manager",
+      "app": "",
+      "slug": "hiring-manager",
+      "type": "interviewer",
+      "category": "hr",
+      "folder": "hr",
+      "tags": "hiring, interview, hr, recruitment, behavioral-interview",
+      "file": "hr/hiring-manager.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Medieval Guild Master",
+      "app": "",
+      "slug": "medieval-guild-master",
+      "type": "historical",
+      "category": "creative",
+      "folder": "creative",
+      "tags": "historical, medieval, guild, craft, trade, 14th-century, europe",
+      "file": "creative/medieval-guild-master.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Overwhelmed Parent",
+      "app": "",
+      "slug": "overwhelmed-parent",
+      "type": "behavioral",
+      "category": "education",
+      "folder": "education",
+      "tags": "parent, overwhelmed, time-poor, education, family",
+      "file": "education/overwhelmed-parent.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Reluctant Mentor",
+      "app": "",
+      "slug": "reluctant-mentor",
+      "type": "character",
+      "category": "creative",
+      "folder": "creative",
+      "tags": "character, mentor, reluctant, narrative, fiction, archetype",
+      "file": "creative/reluctant-mentor.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Renaissance Merchant",
+      "app": "",
+      "slug": "renaissance-merchant",
+      "type": "historical",
+      "category": "creative",
+      "folder": "creative",
+      "tags": "historical, renaissance, merchant, trade, 15th-century, italy",
+      "file": "creative/renaissance-merchant.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Senior Engineer Skeptic",
+      "app": "",
+      "slug": "senior-engineer-skeptic",
+      "type": "antagonist",
+      "category": "technical",
+      "folder": "technical",
+      "tags": "engineer, skeptic, antagonist, technical-review, architecture",
+      "file": "technical/senior-engineer-skeptic.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "Senior Software Developer",
+      "app": "",
+      "slug": "senior-software-developer",
+      "type": "professional",
+      "category": "technical",
+      "folder": "technical",
+      "tags": "development, engineering, code, system-design, testing, security",
+      "file": "technical/senior-software-developer.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Solo Founder",
+      "app": "",
+      "slug": "solo-founder",
+      "type": "ux",
+      "category": "coaching",
+      "folder": "coaching",
+      "tags": "founder, solo, startup, entrepreneur, bootstrapped",
+      "file": "coaching/solo-founder.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The UX Researcher",
+      "app": "",
+      "slug": "ux-researcher",
+      "type": "interviewer",
+      "category": "research",
+      "folder": "research",
+      "tags": "ux, research, interviewer, discovery, qualitative",
+      "file": "research/ux-researcher.md",
+      "has_comments": false
+    },
+    {
+      "pid": "",
+      "name": "The Venture Critic",
+      "app": "",
+      "slug": "venture-critic",
+      "type": "antagonist",
+      "category": "finance",
+      "folder": "finance",
+      "tags": "investor, critic, antagonist, startup, pitch, venture",
+      "file": "finance/venture-critic.md",
+      "has_comments": false
     }
   ]
 }

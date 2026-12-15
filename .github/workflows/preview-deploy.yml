@@ -3,9 +3,12 @@ name: Preview Deploy
 on:
   pull_request:
     types: [opened, synchronize, reopened]
+    paths:
+      - 'site/**'
 
 jobs:
   deploy-preview:
+    if: hashFiles('site/package.json') != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,7 +28,6 @@ jobs:
         working-directory: site
         run: npm run build
 
-      # Vercel deployment (requires VERCEL_TOKEN secret)
       - name: Deploy to Vercel Preview
         if: env.VERCEL_TOKEN != ''
         uses: amondnet/vercel-action@v25

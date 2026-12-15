@@ -2,7 +2,7 @@
 
 An open-source library of deep persona profiles for the tools that run modern work. Community-validated. Exportable. Open for contribution.
 
-**112 app personas** across 12 categories, with a community comment system for real-user validation.
+**218 personas** (200 app personas + 18 domain personas) across 12 categories, with a community comment system for real-user validation.
 
 ---
 
@@ -82,8 +82,8 @@ This is the difference between:
 
 ```bash
 # Clone the repo
-git clone https://github.com/persona-library/personas.git
-cd personas
+git clone https://github.com/AriyaSrfZ/haross-persona-library.git
+cd haross-persona-library
 
 # Browse personas
 ls personas/apps/
@@ -119,7 +119,7 @@ persona-library/
 │       ├── build-index.yml
 │       └── preview-deploy.yml
 ├── personas/
-│   ├── apps/              # 112 app personas
+│   ├── apps/              # 200 app personas
 │   ├── comments/           # Community contributions
 │   ├── index.json          # Generated — do not edit
 │   ├── INDEX.md            # Generated — do not edit
@@ -187,4 +187,4 @@ Three GitHub Actions:
 
 ## License
 
-CC0 — All personas are public domain. Use them however you want.
+MIT License for repository tooling and scripts (see [LICENSE](LICENSE)); individual persona profiles are CC0 (public domain).
