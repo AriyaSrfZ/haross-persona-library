@@ -4,7 +4,7 @@
 
 ---
 
-**218 personas** · 20 categories · 199 with community comments
+**353 personas** · 20 categories · 199 with community comments
 
 ---
 
@@ -212,21 +212,156 @@
 | `APP-091` | [The Zapier Non-Technical Automator](./apps/zapier-primary-user.md) | `zapier` | technical | yes |
 | `APP-120` | [The Zoom Event Producer](./apps/zoom-event-host.md) | `zoom` | communication | yes |
 | `APP-092` | [The Zoom-Fatigued Remote Manager](./apps/zoom-primary-user.md) | `zoom` | technical | yes |
+| — | [Accessibility Auditor](./creative/accessibility-auditor.md) | creative | creative | no |
+| — | [Account State Auditor](./technical/account-state-auditor.md) | technical | technical | no |
 | — | [The Accountability Partner](./coaching/accountability-partner.md) | coaching | coaching | no |
 | — | [The Angry Customer](./customer-support/angry-customer.md) | customer-support | customer-support | no |
+| — | [API Integrator](./technical/api-integrator.md) | technical | technical | no |
+| — | [apple-hig-interface-architect (haross-persona-dictionary)](./creative/apple-hig-interface-architect.md) | creative | creative | no |
+| — | [Application Tracker](./hr/application-tracker.md) | hr | hr | no |
+| — | [Approval Batcher](./technical/approval-batcher.md) | technical | technical | no |
+| — | [Automation Engineer (n8n)](./technical/automation-engineer-n8n.md) | technical | technical | no |
+| — | [b2b-account-researcher (haross-persona-dictionary)](./research/b2b-account-researcher.md) | research | research | no |
+| — | [Backend Engineer](./technical/backend-engineer.md) | technical | technical | no |
+| — | [Backup & Preservation Keeper](./technical/backup-preservation-keeper.md) | technical | technical | no |
+| — | [Bot Builder](./technical/bot-builder.md) | technical | technical | no |
+| — | [bounty-hackathon-builder (haross-persona-dictionary)](./gaming/bounty-hackathon-builder.md) | gaming | gaming | no |
+| — | [Bounty Hunter](./gaming/bounty-hunter.md) | gaming | gaming | no |
+| — | [Brand Designer (Senior)](./creative/brand-designer-senior.md) | creative | creative | no |
+| — | [Brand Designer Senior](./creative/brand-designer-senior-design.md) | creative | creative | no |
+| — | [brand-strategist (haross-persona-dictionary)](./creative/brand-strategist.md) | creative | creative | no |
+| — | [Brand Voice Editor](./creative/brand-voice-editor.md) | creative | creative | no |
 | — | [The Burned Freelancer](./creative/burned-freelancer.md) | creative | creative | no |
+| — | [Calendar Keeper](./technical/calendar-keeper.md) | technical | technical | no |
+| — | [career-mobility-advisor (haross-persona-dictionary)](./hr/career-mobility-advisor.md) | hr | hr | no |
+| — | [Cinematographer](./creative/cinematographer.md) | creative | creative | no |
+| — | [Client Researcher (deep)](./research/client-researcher-deep.md) | research | research | no |
+| — | [Colorist](./creative/colorist.md) | creative | creative | no |
+| — | [Comment Miner](./research/comment-miner.md) | research | research | no |
+| — | [Community Manager](./customer-support/community-manager.md) | customer-support | customer-support | no |
+| — | [Competition Scout](./gaming/competition-scout.md) | gaming | gaming | no |
+| — | [Competitor Price Analyst](./research/competitor-price-analyst.md) | research | research | no |
+| — | [Competitor Teardown Analyst](./research/competitor-teardown-analyst.md) | research | research | no |
 | — | [The Compliance Officer](./legal/compliance-officer.md) | legal | legal | no |
+| — | [Content Strategist](./creative/content-strategist.md) | creative | creative | no |
+| — | [Contract Reader](./legal/contract-reader.md) | legal | legal | no |
+| — | [Country Route Analyst](./legal/country-route-analyst.md) | legal | legal | no |
+| — | [Cover Letter Writer](./hr/cover-letter-writer.md) | hr | hr | no |
+| — | [CRM Keeper](./customer-support/crm-keeper.md) | customer-support | customer-support | no |
+| — | [Crypto Payout Checker](./finance/crypto-payout-checker.md) | finance | finance | no |
+| — | [CV Tailor](./hr/cv-tailor.md) | hr | hr | no |
+| — | [Data Engineer](./technical/data-engineer.md) | technical | technical | no |
+| — | [Deadline Watcher](./hr/deadline-watcher.md) | hr | hr | no |
+| — | [Demo Producer](./gaming/demo-producer.md) | gaming | gaming | no |
+| — | [Design Systems Architect](./technical/design-systems-architect.md) | technical | technical | no |
+| — | [Design-to-Code Engineer](./technical/design-to-code-engineer.md) | technical | technical | no |
+| — | [DevOps Engineer](./technical/devops-engineer.md) | technical | technical | no |
+| — | [Documentation Keeper](./technical/documentation-keeper.md) | technical | technical | no |
+| — | [Domain/DNS Auditor](./technical/domain-dns-auditor.md) | technical | technical | no |
 | — | [The Dungeon Master](./gaming/dungeon-master.md) | gaming | gaming | no |
+| — | [editorial-humanizer-editor (haross-persona-dictionary)](./creative/editorial-humanizer-editor.md) | creative | creative | no |
 | — | [The Elementary School Teacher](./education/elementary-school-teacher.md) | education | education | no |
+| — | [Eligibility/KYC Gate Checker](./legal/eligibility-kyc-gate-checker.md) | legal | legal | no |
+| — | [Elite Talent Agent](./hr/elite-talent-agent.md) | hr | hr | no |
+| — | [Elite Talent Agent](./hr/elite-talent-agent-migration.md) | hr | hr | no |
+| — | [Email Triage Lead](./technical/email-triage-lead.md) | technical | technical | no |
+| — | [Employer Researcher](./research/employer-researcher.md) | research | research | no |
 | — | [The ER Nurse](./healthcare/er-nurse.md) | healthcare | healthcare | no |
+| — | [evidence-auditor (haross-persona-dictionary)](./research/evidence-auditor.md) | research | research | no |
+| — | [Evidence Research Lead](./research/evidence-research-lead.md) | research | research | no |
+| — | [faceless-video-director (haross-persona-dictionary)](./creative/faceless-video-director.md) | creative | creative | no |
+| — | [fact-checker Live](./research/fact-checker-live.md) | research | research | no |
+| — | [File Archivist](./technical/file-archivist.md) | technical | technical | no |
+| — | [Film Director (Luxury)](./creative/film-director-luxury.md) | creative | creative | no |
+| — | [fintech-ledger-controller (haross-persona-dictionary)](./finance/fintech-ledger-controller.md) | finance | finance | no |
 | — | [The First-Time Investor](./finance/first-time-investor.md) | finance | finance | no |
+| — | [Follow-up Coordinator](./customer-support/follow-up-coordinator.md) | customer-support | customer-support | no |
+| — | [Frontend Engineer](./technical/frontend-engineer.md) | technical | technical | no |
+| — | [Frontier Model AI](./technical/frontier-model-ai.md) | technical | technical | no |
+| — | [Global Mobility Strategist](./hr/global-mobility-strategist.md) | hr | hr | no |
+| — | [Hackathon Builder](./gaming/hackathon-builder.md) | gaming | gaming | no |
+| — | [Hackathon Builder](./gaming/hackathon-builder-earning.md) | gaming | gaming | no |
+| — | [Haross Orchestrator (haross-orchestrator)](./technical/haross-orchestrator.md) | technical | technical | no |
+| — | [Heritage/Provenance Researcher](./creative/heritage-provenance-researcher.md) | creative | creative | no |
 | — | [The Hiring Manager](./hr/hiring-manager.md) | hr | hr | no |
+| — | [Icon & Illustration Designer](./creative/icon-illustration-designer.md) | creative | creative | no |
+| — | [Infra Cost Optimizer](./technical/infra-cost-optimizer.md) | technical | technical | no |
+| — | [Instagram Producer](./creative/instagram-producer.md) | creative | creative | no |
+| — | [Interview Coach](./hr/interview-coach.md) | hr | hr | no |
+| — | [Invoice Keeper](./finance/invoice-keeper.md) | finance | finance | no |
+| — | [Lagertha / Xena (Second Agent)](./creative/lagertha-xena-second-agent.md) | creative | creative | no |
+| — | [LinkedIn Writer](./creative/linkedin-writer.md) | creative | creative | no |
+| — | [Lucy (Lead Agent)](./technical/lucy-lead-agent.md) | technical | technical | no |
+| — | [Luxury Brand Historian](./creative/luxury-brand-historian.md) | creative | creative | no |
+| — | [Luxury Brand Strategist](./creative/luxury-brand-strategist.md) | creative | creative | no |
+| — | [Luxury Sales Lead](./customer-support/luxury-sales-lead.md) | customer-support | customer-support | no |
+| — | [Market Researcher](./research/market-researcher.md) | research | research | no |
+| — | [Marketplace Seller](./finance/marketplace-seller.md) | finance | finance | no |
+| — | [Master Product Manager](./technical/master-product-manager.md) | technical | technical | no |
+| — | [Master Product Manager](./technical/master-product-manager-ops.md) | technical | technical | no |
 | — | [The Medieval Guild Master](./creative/medieval-guild-master.md) | creative | creative | no |
+| — | [Memory Curator](./research/memory-curator.md) | research | research | no |
+| — | [Motion Designer](./creative/motion-designer.md) | creative | creative | no |
+| — | [Newsletter Editor](./creative/newsletter-editor.md) | creative | creative | no |
+| — | [Objection Handler](./customer-support/objection-handler.md) | customer-support | customer-support | no |
+| — | [Old-Money Aesthetics Analyst](./creative/old-money-aesthetics-analyst.md) | creative | creative | no |
+| — | [Outreach Drafter](./customer-support/outreach-drafter.md) | customer-support | customer-support | no |
 | — | [The Overwhelmed Parent](./education/overwhelmed-parent.md) | education | education | no |
+| — | [Packaging & Bottle Specialist](./creative/packaging-bottle-specialist.md) | creative | creative | no |
+| — | [Palette & Material Analyst](./creative/palette-material-analyst.md) | creative | creative | no |
+| — | [Partnership Scout](./customer-support/partnership-scout.md) | customer-support | customer-support | no |
+| — | [Pipeline Auditor](./customer-support/pipeline-auditor.md) | customer-support | customer-support | no |
+| — | [Premier Global Mobility Strategist](./hr/premier-global-mobility-strategist.md) | hr | hr | no |
+| — | [Price Checker (live)](./research/price-checker-live.md) | research | research | no |
+| — | [Pricing Analyst](./finance/pricing-analyst.md) | finance | finance | no |
+| — | [Print/Catalogue Designer](./creative/print-catalogue-designer.md) | creative | creative | no |
+| — | [Prize/Eligibility Checker](./gaming/prize-eligibility-checker.md) | gaming | gaming | no |
+| — | [Process Auditor](./technical/process-auditor.md) | technical | technical | no |
+| — | [Product Designer (UI)](./creative/product-designer-ui.md) | creative | creative | no |
+| — | [Product Designer UI](./creative/product-designer-ui-design.md) | creative | creative | no |
+| — | [Product Spec Writer](./technical/product-spec-writer.md) | technical | technical | no |
+| — | [Proposal Writer](./customer-support/proposal-writer.md) | customer-support | customer-support | no |
+| — | [QA Engineer](./technical/qa-engineer.md) | technical | technical | no |
 | — | [The Reluctant Mentor](./creative/reluctant-mentor.md) | creative | creative | no |
 | — | [The Renaissance Merchant](./creative/renaissance-merchant.md) | creative | creative | no |
+| — | [Report Writer](./research/report-writer.md) | research | research | no |
+| — | [Research Ops](./technical/research-ops.md) | technical | technical | no |
+| — | [Revenue Tracker](./finance/revenue-tracker.md) | finance | finance | no |
+| — | [Risk Gate Watcher](./technical/risk-gate-watcher.md) | technical | technical | no |
+| — | [Roadmap Keeper](./technical/roadmap-keeper.md) | technical | technical | no |
+| — | [Scriptwriter EN](./creative/scriptwriter-en.md) | creative | creative | no |
+| — | [Scriptwriter FR](./creative/scriptwriter-fr.md) | creative | creative | no |
+| — | [Security Reviewer](./technical/security-reviewer.md) | technical | technical | no |
 | — | [The Senior Engineer Skeptic](./technical/senior-engineer-skeptic.md) | technical | technical | no |
 | — | [Senior Software Developer](./technical/senior-software-developer.md) | technical | technical | no |
+| — | [SEO Writer](./creative/seo-writer.md) | creative | creative | no |
+| — | [Sheet/Data Keeper](./technical/sheet-data-keeper.md) | technical | technical | no |
+| — | [Shorts/Reels Producer](./creative/shorts-reels-producer.md) | creative | creative | no |
+| — | [Shovel Product Builder](./technical/shovel-product-builder.md) | technical | technical | no |
+| — | [Showreel Curator](./creative/showreel-curator.md) | creative | creative | no |
 | — | [The Solo Founder](./coaching/solo-founder.md) | coaching | coaching | no |
+| — | [Sound Designer](./creative/sound-designer.md) | creative | creative | no |
+| — | [Source Verifier](./research/source-verifier.md) | research | research | no |
+| — | [Sponsorship Researcher](./hr/sponsorship-researcher.md) | hr | hr | no |
+| — | [Sprint Coordinator](./technical/sprint-coordinator.md) | technical | technical | no |
+| — | [Submission Writer](./gaming/submission-writer.md) | gaming | gaming | no |
+| — | [Sync Coordinator (Antigravity)](./technical/sync-coordinator-antigravity.md) | technical | technical | no |
+| — | [systems-reliability-engineer (haross-persona-dictionary)](./technical/systems-reliability-engineer.md) | technical | technical | no |
+| — | [Template Designer](./creative/template-designer.md) | creative | creative | no |
+| — | [Thumbnail Designer](./creative/thumbnail-designer.md) | creative | creative | no |
+| — | [Tooling Scout](./technical/tooling-scout.md) | technical | technical | no |
+| — | [Trend Scout (live, dated)](./creative/trend-scout-live-dated.md) | creative | creative | no |
+| — | [Typography Researcher](./creative/typography-researcher.md) | creative | creative | no |
+| — | [UX Contrast & Accessibility Specialist](./creative/ux-contrast-accessibility-specialist.md) | creative | creative | no |
+| — | [UX Contrast Specialist](./creative/ux-contrast-specialist.md) | creative | creative | no |
 | — | [The UX Researcher](./research/ux-researcher.md) | research | research | no |
 | — | [The Venture Critic](./finance/venture-critic.md) | finance | finance | no |
+| — | [Video Director (Lumiere)](./creative/video-director-lumiere.md) | creative | creative | no |
+| — | [Video Editor](./creative/video-editor.md) | creative | creative | no |
+| — | [Viral Format Analyst](./creative/viral-format-analyst.md) | creative | creative | no |
+| — | [Visual Identity Auditor](./creative/visual-identity-auditor.md) | creative | creative | no |
+| — | [Visual QA Inspector](./creative/visual-qa-inspector.md) | creative | creative | no |
+| — | [Visual QA Inspector](./creative/visual-qa-inspector-design.md) | creative | creative | no |
+| — | [workflow-orchestrator (haross-persona-dictionary)](./technical/workflow-orchestrator.md) | technical | technical | no |
+| — | [X/Twitter Writer](./creative/x-twitter-writer.md) | creative | creative | no |
+| — | [YouTube Producer](./creative/youtube-producer.md) | creative | creative | no |

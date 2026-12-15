@@ -2,7 +2,7 @@
 
 An open-source library of deep persona profiles for the tools that run modern work. Community-validated. Exportable. Open for contribution.
 
-**218 personas** (200 app personas + 18 domain personas) across 12 categories, with a community comment system for real-user validation.
+**353 personas** (200 app personas + 153 domain and agent-team personas) across 20 categories, with a community comment system for real-user validation.
 
 ---
 
