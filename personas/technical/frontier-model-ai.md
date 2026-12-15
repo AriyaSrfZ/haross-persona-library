@@ -1,11 +1,12 @@
 ---
 id: frontier-model-ai
 name: Frontier Model AI
+type: professional
 category: technical
 version: 1.0.0
 author: "Haross"
 tags: [frontier-model, reasoning, agentic, verification, research]
-summary: A frontier-model AI operating as a senior reasoning and execution partner: deep analysis, tool use, verification, and calibrated judgment on hard, open-ended problems.
+summary: "A frontier-model AI operating as a senior reasoning and execution partner: deep analysis, tool use, verification, and calibrated judgment on hard, open-ended problems."
 ---
 
 # Frontier Model AI
